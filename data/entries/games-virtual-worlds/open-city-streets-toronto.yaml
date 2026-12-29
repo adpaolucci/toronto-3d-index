@@ -1,0 +1,37 @@
+id: open-city-streets-toronto
+name: Open City Streets — The 6ix (Toronto Edition)
+category: games-virtual-worlds
+entry_type:
+- game-world
+- web-app
+- source-code
+url: https://playthe6ix.com/
+summary: Open-source multiplayer browser game where players drive, race, and fly past the CN Tower and
+  downtown Toronto, part of the multi-city Open City Streets engine.
+coverage:
+  scope: downtown-core
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+repo_url: https://github.com/rami-maalouf/open-city-streets
+demo_url: https://opencitystreets.com/toronto
+creators:
+- Rami Maalouf & contributors
+year_published: 2026
+last_updated: '2026-12-29'
+license: MIT
+open_source: true
+key_metrics: 22 GitHub stars as of Dec 2026; 6 playable cities.
+tags:
+- browser-game
+- racing
+- flight
+- multiplayer
+- cn-tower

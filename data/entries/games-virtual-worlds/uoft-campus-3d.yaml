@@ -1,0 +1,49 @@
+id: uoft-campus-3d
+name: U of T St. George Campus 3D
+category: games-virtual-worlds
+entry_type:
+- game-world
+- web-app
+- source-code
+url: https://github.com/BillyBilly1/UofT-Campus-3D
+summary: Interactive, offline-playable Three.js (WebGPU / WebGL2) 3D reconstruction of the University
+  of Toronto St. George campus and Chinatown built from City of Toronto 3D Massing, featuring walking,
+  route previews, weather/lighting presets, and an FPV drone mode.
+coverage:
+  scope: landmark-site
+  area_notes: U of T St. George campus (528 destinations) and adjacent Chinatown (38 destinations).
+access: free-open
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- BillyBilly1
+year_published: 2026
+last_updated: '2026-12-28'
+license: MIT
+open_source: true
+tech_stack:
+- Three.js
+- WebGPU
+- WebGL2
+- Web Workers
+- Node.js
+- Rollup
+data_sources:
+- City of Toronto 3D Massing
+key_metrics: 528 campus destinations + 38 Chinatown destinations; offline ZIP release v9.2.0; bilingual
+  EN/ZH UI.
+tags:
+- uoft
+- campus
+- threejs
+- webgpu
+- fpv-drone
+- chinatown
+notes: Download UofT-Campus-3D.zip from GitHub Releases to run locally offline without a server.

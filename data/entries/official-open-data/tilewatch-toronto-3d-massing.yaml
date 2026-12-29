@@ -1,0 +1,44 @@
+id: tilewatch-toronto-3d-massing
+name: Tilewatch (City of Toronto 3D Massing Freshness Monitor)
+category: official-open-data
+entry_type:
+- web-app
+- source-code
+url: https://tilewatch.notdedyet.com
+summary: Unofficial nightly monitor checking the real file-modification date and footprint-level staleness
+  of all 165 City of Toronto 3D Massing SketchUp and AutoCAD tiles, plus open development applications
+  and building permits.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+repo_url: https://github.com/winterweken/tilewatch
+year_published: 2026
+last_updated: '2026-12-27'
+related_urls:
+- label: 'Origin Post: The 2025 Tile Is From 2021'
+  url: https://notdedyet.com/posts/the-2025-tile-is-from-2021/
+- label: Methods Page
+  url: https://tilewatch.notdedyet.com/methods/
+open_source: true
+data_sources:
+- City of Toronto 3D Massing
+- Development Applications
+- Building Permits
+key_metrics: Monitors all 165 SketchUp/AutoCAD 3D Massing tiles nightly via HTTP HEAD + footprint diffs.
+tags:
+- 3d-massing
+- data-quality
+- monitoring
+- rss
+- open-data
+notes: Explains why many tiles inside annual folders carry older modification dates; classifies tiles
+  as current, old-unchanged, or stale.

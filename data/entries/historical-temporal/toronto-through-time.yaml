@@ -4,6 +4,7 @@ category: historical-temporal
 entry_type:
 - web-app
 - digital-twin
+- source-code
 url: https://torontothroughtime.com/
 summary: Free 3D historical map tracking Toronto from 1793 to today with 100k+ dated buildings, computer-extracted
   lost buildings from Goad's fire insurance plans (1880–1924), evolving shorelines, ~26k archive/Wikimedia
@@ -18,6 +19,8 @@ last_verified: '2026-12-28'
 verification:
   method: fetched-page
   confidence: high
+  notes: Website methodology fetched and GitHub repo (andreas-duess/toronto-through-time) verified via
+    REST API.
 provenance:
   discovered_via: web-search
   added_by: antigravity-agent
@@ -25,7 +28,7 @@ provenance:
 creators:
 - Andreas Duess
 year_published: 2026
-last_updated: '2026-11-12'
+last_updated: '2026-12-28'
 related_urls:
 - label: Methodology & Data Sources
   url: https://torontothroughtime.com/methodology
@@ -52,3 +55,6 @@ tags:
 - live-data
 notes: Includes a 12-minute narrated tour and a 'Data quality' color mode distinguishing recorded vs estimated
   construction years.
+repo_url: https://github.com/andreas-duess/toronto-through-time
+license: MIT
+open_source: true
