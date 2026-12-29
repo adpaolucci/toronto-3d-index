@@ -1,0 +1,46 @@
+id: itchio-pixclay-toronto-in-miniature
+name: Toronto in Miniature — 3D City Map & 421 Models (pixclay, itch.io)
+category: asset-models-3d-printing
+entry_type:
+- mesh-model
+- digital-twin
+url: https://itch.io/s/250487/tokyo-toronto-in-miniature-two-cities-one-ticket
+summary: Commercial Blender/GLB miniature city kit by pixclay covering 158 Toronto neighbourhoods across
+  1,212 tiles and 421 reusable models (including an articulated streetcar, railway turntable, and retractable
+  stadium roof) plus an offline map tool.
+coverage:
+  scope: city-of-toronto
+  area_notes: 158 Toronto neighbourhoods organized into 1,212 map tiles.
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- pixclay
+related_urls:
+- label: itch.io 3D Toronto Assets Tag
+  url: https://itch.io/game-assets/tag-3d/tag-toronto
+formats:
+- BLEND
+- GLB
+- ZIP
+tech_stack:
+- Blender
+key_metrics: 1,212 tiles, 421 independent models, 7 Blender scenes; US$10 standalone or US$18 with Tokyo
+  pack (Dec 2026).
+tags:
+- itch-io
+- blender
+- glb
+- city-tiles
+- streetcar
+- miniature
+notes: Tagged as using AI-assisted graphics on itch.io. Primary URL points to the bundle page listing
+  both standalone ($10) and bundled ($18) packs; original artwork allows commercial finished projects
+  without source resale.

@@ -1,0 +1,46 @@
+id: tesa-transit-equity-simulator
+name: TESA (Transit Equity Scenario Analyzer)
+category: simulations
+entry_type:
+- simulation
+- web-app
+- source-code
+url: https://github.com/AnitraRoy/TESA
+demo_url: https://transitequityscenarioanalyzer.streamlit.app/
+summary: Interactive Streamlit transit scenario dashboard built for the Transit Data Challenge 2026
+  that layers TTC infrastructure over Toronto neighbourhood census data and lets users sketch proposed
+  freehand line extensions to estimate community equity impacts.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: research-prototype
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Inspected GitHub metadata and README via gh api (created May 14, 2026; pushed May 31, 2026; no
+    license declared). Demo URL returned HTTP 303 redirect to Streamlit Cloud auth/login endpoint.
+provenance:
+  discovered_via: github
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- AnitraRoy
+year_published: 2026
+last_updated: '2026-05-31'
+open_source: true
+tech_stack:
+- Python
+- Streamlit
+data_sources:
+- TTC transit infrastructure
+- Toronto neighbourhood census data
+key_metrics: 0 GitHub stars as of Dec 2026.
+tags:
+- ttc
+- transit
+- equity
+- scenario
+- streamlit
+notes: Can be run locally via Python 3.10+ and Streamlit; hosted Streamlit Community Cloud demo redirects
+  unauthenticated HEAD requests to sign-in/wake. No explicit license declared in the repository.

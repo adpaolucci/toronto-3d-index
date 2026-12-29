@@ -5,15 +5,17 @@ entry_type:
 - dataset
 - point-cloud
 url: https://geohub.lio.gov.on.ca/maps/mnrf::ontario-classified-point-cloud-lidar-derived/about
-summary: Provincial classified aerial LiDAR point cloud covering Toronto/GTA and other Ontario regions,
-  forming the primary source data behind Ontario's DTM and DSM elevation products.
+summary: Provincial classified airborne LiDAR point cloud covering Toronto, the GTA (including the
+  985 GB GTA 2023 project), and southern/northern Ontario in non-overlapping 1 km × 1 km LAZ tiles,
+  forming the source data behind Ontario's DTM and DSM products.
 coverage:
   scope: ontario-provincial
+  area_notes: Covers Toronto and the GTA via GTA 2014/2015, Peel/Brampton, Halton/Milton, CLOCA 2018, York-Lake Simcoe 2019, Hamilton-Niagara 2021, and GTA 2023 blocks.
 access: free-open
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
 provenance:
   discovered_via: open-data-portal
@@ -21,11 +23,27 @@ provenance:
   added_date: '2026-12-28'
 creators:
 - Government of Ontario — MNRF / Geospatial Ontario
+year_published: 2019-2026
 last_updated: '2026-06-09'
+related_urls:
+- label: Ontario Elevation Mapping Program Hub
+  url: https://geohub.lio.gov.on.ca/pages/ontario-elevation-mapping-program
+- label: NRCan CanElevation LiDAR Point Clouds (Bulk Download)
+  url: https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947
 license: Open Government Licence – Ontario
+formats:
+- LAZ
+- SHP
+key_metrics: 1 km × 1 km LAZ tiles; GTA 2023 is 985 GB, Hamilton-Niagara 2021 is 660 GB; minimum
+  classes include Unclassified, Ground, Water, High/Low Noise (some blocks add vegetation/buildings).
 tags:
 - point-cloud
 - lidar
 - elevation
 - ontario
 - gta
+- laz
+notes: 'Package sizes: GTA 2014 (57.6 GB), GTA 2015 (63.4 GB), Brampton 2015 (5.9 GB), Peel 2016 (49.2
+  GB), Milton 2017 (15.3 GB), Halton 2018 (73 GB), CLOCA 2018 (36.2 GB), York-Lake Simcoe 2019 (75 GB),
+  Hamilton-Niagara 2021 (660 GB), GTA 2023 (985 GB). Bulk downloads mirrored via NRCan CanElevation;
+  single tiles via GeoHub pop-ups; unpublished blocks via GEO Support.'

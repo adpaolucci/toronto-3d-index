@@ -1,0 +1,35 @@
+id: xplane-scenery-gateway-cyzd
+name: 'X-Plane Scenery Gateway: CYZD Downsview Airport (Historical)'
+category: games-virtual-worlds
+entry_type:
+- flight-sim
+url: https://gateway.x-plane.com/airports/CYZD/show
+summary: Free community-authored 3D default airport scenery preserving Toronto's now-closed Downsview
+  Airport (CYZD) and Bombardier factory site inside X-Plane 12.
+coverage:
+  scope: landmark-site
+  area_notes: Former Downsview Airport (43.742, -79.466, North York).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Julian Lockwood
+- goodmaw
+- X-Plane Gateway Contributors
+last_updated: '2023-08-06'
+key_metrics: Approved 3D Scenery ID 97568 (WED 2.5.2r1); shipped in X-Plane 12.0.8 through 12.4.4-r2.
+tags:
+- x-plane
+- flight-sim
+- cyzd
+- downsview
+- historical
+notes: Downsview Airport has permanently closed IRL; this Gateway package preserves its pre-redevelopment
+  runway/taxiway footprint.

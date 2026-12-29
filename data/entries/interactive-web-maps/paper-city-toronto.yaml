@@ -1,0 +1,49 @@
+id: paper-city-toronto
+name: Paper City (Toronto Housing 3D Field Guide)
+category: interactive-web-maps
+entry_type:
+  - web-app
+  - source-code
+url: https://github.com/MenuuTUX/paper-city
+summary: >-
+  Browser-based interactive 3D map and four-chapter housing field guide built
+  for Hack the Valley 11 tracking Toronto planning, approvals, construction, and
+  occupied housing counts with local Tesseract.js screenshot OCR and an
+  optional Google Photorealistic 3D Tiles toggle.
+coverage:
+  scope: city-of-toronto
+access: source-build-only
+status: research-prototype
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - MenuuTUX
+year_published: 2026
+last_updated: '2026-11-07'
+open_source: true
+tech_stack:
+  - Next.js
+  - React
+  - TypeScript
+  - MapLibre GL
+  - Tesseract.js
+  - Bun
+data_sources:
+  - City of Toronto planning and construction open data
+  - Google Photorealistic 3D Tiles (optional)
+tags:
+  - housing
+  - urban-planning
+  - maplibre
+  - hackathon
+  - 3d-tiles
+notes: >-
+  No explicit license detected in repo metadata as of Dec 2026. Paper map works
+  without API keys; optional photorealistic Google 3D view requires setting
+  NEXT_PUBLIC_GOOGLE_MAPS_API_KEY.

@@ -1,0 +1,59 @@
+id: toronto-city-pulse-daredev256
+name: Toronto City Pulse (Toronto Open Data 3D Map)
+category: digital-twins
+entry_type:
+  - web-app
+  - digital-twin
+  - source-code
+url: https://toronto-parking-viz.vercel.app
+repo_url: https://github.com/DareDev256/toronto-open-data-map
+summary: >-
+  Zero-API-key Next.js, deck.gl 9, and MapLibre GL 3D city dashboard combining
+  11,311 downtown Toronto 3D buildings (20 m+) with 10+ municipal and live
+  layers: 2024 parking ticket 3D columns, Green P occupancy, live TTC vehicles,
+  Bike Share stations, road closures, cameras, KSI collisions, and fire
+  stations.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Verified HTTP 200 on live Vercel app, MIT LICENSE, and data counts via GitHub API README.
+provenance:
+  discovered_via: github
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - James Olusoga (DareDev256)
+year_published: 2026
+last_updated: '2026-11-17'
+license: MIT
+open_source: true
+tech_stack:
+  - Next.js
+  - TypeScript
+  - deck.gl
+  - MapLibre GL
+  - Vercel
+data_sources:
+  - City of Toronto 3D Building Massing
+  - City of Toronto Open Data (parking tickets, cameras, KSI collisions, fire stations)
+  - Toronto Parking Authority (Green P occupancy)
+  - TTC NextBus live API
+  - Bike Share Toronto GBFS
+key_metrics: >-
+  11,311 building footprints (20 m+); 456,367 parking tickets (2024, 491
+  locations); 444 Green P lots; ~900 live TTC vehicles; 1,031 Bike Share
+  stations; 336 traffic cameras; 296 red light cameras; 198 speed cameras;
+  20,457 KSI collisions; 85 fire stations.
+tags:
+  - dashboard
+  - deckgl
+  - maplibre
+  - live-transit
+  - parking
+  - open-data
+notes: Distinct project from raztronaut/torontopulse and mwjoffe/toronto-traffic-pulse.

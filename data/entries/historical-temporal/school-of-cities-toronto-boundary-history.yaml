@@ -1,0 +1,59 @@
+id: school-of-cities-toronto-boundary-history
+name: Toronto Boundary History (1834–Present)
+category: historical-temporal
+entry_type:
+- web-app
+- dataset
+- source-code
+url: https://schoolofcities.github.io/toronto-boundary-history/
+repo_url: https://github.com/schoolofcities/toronto-boundary-history
+summary: Interactive timeline and complete topological GIS dataset from U of T's School of Cities mapping all 61 historical Toronto annexations and amalgamations from 1834 through 1998, downloadable as WGS84 GeoJSON and TopoJSON.
+coverage:
+  scope: city-of-toronto
+  area_notes: Covers all 61 areas annexed or amalgamated into the modern City of Toronto (636.5 km² computed land area).
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Repository metadata and full README fetched via gh api (MIT license, created Dec 4 2026, pushed Dec 8 2026); live GitHub Pages URL was not directly fetchable via browse tool.
+provenance:
+  discovered_via: github
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- School of Cities (University of Toronto)
+year_published: 2026
+last_updated: '2026-12-08'
+related_urls:
+- label: U of T MDL Annexation Boundaries (1834–1967)
+  url: https://mdl-data.library.utoronto.ca/items/show/123
+- label: City of Toronto Archives 1967 Annexation Map
+  url: https://www.toronto.ca/ext/archives/s0727/s0727_it0122.jpg
+- label: City of Toronto Open Data Regional Boundary
+  url: https://open.toronto.ca/dataset/regional-municipal-boundary/
+license: MIT
+open_source: true
+tech_stack:
+- Svelte
+- D3.js
+- MapLibre GL
+formats:
+- GeoJSON
+- TopoJSON
+data_sources:
+- U of T MDL Historical Annexation Boundaries (1834–1967)
+- CCRI 1951 Census subdivision boundaries
+- Borealis 1971/1981 census geography (doi:10.5683/SP4/5OJM21, SP4/DBVK6Q, SP4/VBANX1)
+- City of Toronto Regional Municipal Boundary (1998)
+- OpenStreetMap (2026 Lake Ontario shoreline)
+key_metrics: 61 annexation/amalgamation polygons; 50 annexations (1834–1967) + Metro/1998 amalgamation; 636.5 km² land area.
+tags:
+- historical-gis
+- annexation
+- amalgamation
+- timeline
+- school-of-cities
+- maplibre
+notes: 2D topological boundary timeline (not a 3D building model); directly bridges the missing U of T MDL 1834–1967 annexation dataset DOI and frames temporal urban-growth visualizations. README discloses AI-assisted code/map parsing, double-checked by authors.

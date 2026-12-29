@@ -1,0 +1,34 @@
+id: applied-precision-ttc-vaughan-3d-scan
+name: TTC Toronto–York Spadina Subway Extension 3D LiDAR As-Built Scans
+category: underground-indoor-transit
+entry_type:
+- point-cloud
+- mesh-model
+url: https://www.appliedprecision.ca/how-advanced-3d-technology-and-expertise-helped-bring-the-ttc-subway-to-vaughan/
+summary: Case study documenting 3D LiDAR laser scanning, laser trackers, and as-built 3D structural modelling performed by Applied Precision 3D for contractors building six TTC Line 1 extension stations from Downsview Park to Vaughan Metropolitan Centre (opened Dec 17, 2017).
+coverage:
+  scope: gta-gtha
+  area_notes: Downsview Park, Finch West, York University, Pioneer Village, Highway 407, and Vaughan Metropolitan Centre stations.
+access: archived-offline
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Applied Precision 3D case study fetched directly confirming six station names, LiDAR/laser tracker workflow, and Dec 17, 2017 opening.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Applied Precision 3D
+- Toronto Transit Commission (contractor assignment)
+year_published: 2017
+tags:
+- ttc
+- subway
+- vaughan
+- downsview-park
+- lidar
+- scan-to-bim
+notes: Internal contractor as-built metrology deliverables (steel, concrete, custom glass); raw scans/models are not publicly downloadable.

@@ -1,0 +1,33 @@
+id: hamilton-city-dem
+name: Hamilton City DEM (Shaded Relief & Contour Model)
+category: official-open-data
+entry_type:
+- dataset
+url: https://open.hamilton.ca/documents/afd91c591b034aef98701111881f442d
+summary: Open Hamilton city-wide digital elevation document providing a combined shaded relief and
+  contour model of the City of Hamilton in the western GTHA.
+coverage:
+  scope: gta-gtha
+  area_notes: City of Hamilton (western GTHA).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: ArcGIS Hub document shell loaded on browse without rendering file format, size, or update
+    metadata; description verified via search snippet.
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- City of Hamilton — Open Hamilton
+tags:
+- hamilton
+- gtha
+- dem
+- shaded-relief
+- elevation
+notes: Open Hamilton's document record does not expose file size/resolution statically; for high-resolution
+  modern LiDAR raster terrain, pair with Ontario GeoHub's Hamilton-Niagara 2021 DTM.

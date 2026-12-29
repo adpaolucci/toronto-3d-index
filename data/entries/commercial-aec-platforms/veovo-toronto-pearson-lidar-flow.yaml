@@ -1,0 +1,52 @@
+id: veovo-toronto-pearson-lidar-flow
+name: Toronto Pearson LiDAR Passenger Flow Management (Veovo)
+category: commercial-aec-platforms
+entry_type:
+- digital-twin
+- platform
+url: https://veovo.com/insights/news/veovo-selected-for-lidar-powered-passenger-flow-management-at-toronto-pearson
+summary: Operational LiDAR-based spatial analytics and passenger flow management system
+  selected by Toronto Pearson International Airport (Oct 2026) under the Pearson LIFT
+  modernization program to track real-time movement, wait times, and queues across
+  security and border control.
+coverage:
+  scope: landmark-site
+  area_notes: Security and border control terminal processing areas at Toronto Pearson
+    International Airport (YYZ), Mississauga / GTA.
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified directly via Veovo Oct 28, 2026 press release and Future Travel
+    Experience coverage.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Veovo
+- Greater Toronto Airports Authority (GTAA)
+year_published: 2026
+last_updated: '2026-10-28'
+related_urls:
+- label: Future Travel Experience Coverage (Oct 2026)
+  url: https://www.futuretravelexperience.com/2026/10/toronto-pearson-selects-veovo-for-next-generation-lidar-powered-passenger-flow-intelligence/
+- label: Veovo & Emu Analytics Airport Digital Twin Partnership
+  url: https://veovo.com/insights/news/veovo-and-emu-analytics-partnership-spatial-intelligence-airport-operations-digital-twin
+tech_stack:
+- Veovo Passenger Predictability
+- Privacy-Preserving LiDAR Sensors
+key_metrics: Deployed as part of Pearson LIFT modernization; Veovo reports 90+ airport
+  deployments globally.
+tags:
+- pearson-airport
+- gtaa
+- yyz
+- lidar
+- passenger-flow
+- airport-operations
+- digital-twin
+notes: Privacy-preserving LiDAR tracks people, staff, children, and objects without
+  video identification. Operational airport system, not a publicly accessible 3D viewer.

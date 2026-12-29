@@ -1,0 +1,51 @@
+id: pcl-gta-robotics-reality-capture
+name: PCL Construction — Limberlost Place & GTA Tower Robotics / Reality Capture Pilots
+category: commercial-aec-platforms
+entry_type:
+- point-cloud
+- digital-twin
+url: https://www.pcl.com/us/en/insights/leveraging-advanced-construction-technology-to-better-serve-clients
+summary: Field robotics and BIM reality-capture pilots published by PCL Construction
+  in Toronto and the GTA, including early HP SitePrint robotic BIM layout at George
+  Brown College's Limberlost Place (Waterfront) and Boston Dynamics Spot + Intel laser
+  scanning on a large GTA commercial tower.
+coverage:
+  scope: gta-gtha
+  area_notes: George Brown College Limberlost Place (185 Queens Quay East, Toronto
+    waterfront) plus an unnamed large commercial tower in the GTA.
+access: paid-commercial
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified directly on pcl.com feature story (Feb 6, 2023).
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- PCL Construction
+- Intel
+- Boston Dynamics
+- HP
+year_published: 2023
+last_updated: '2023-02-06'
+tech_stack:
+- HP SitePrint
+- Boston Dynamics Spot
+- Laser Scanning & 360 Cameras
+- PCL Job Site Insights (JSI)
+key_metrics: HP SitePrint prints up to 5,000 sq ft/hr of BIM floor layout (~5x manual
+  speed); Limberlost Place is 10 storeys / 225,000 sq ft exposed mass timber.
+tags:
+- limberlost-place
+- waterfront
+- pcl
+- robotics
+- laser-scanning
+- bim
+- mass-timber
+notes: Vendor/contractor feature story; commercial tower address for the Spot pilot
+  is not publicly named. Pairs with PCL's Job Site Insights (JSI) IoT platform (also
+  deployed at 16 York office building in Toronto for smart water monitoring).

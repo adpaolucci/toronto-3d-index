@@ -1,0 +1,41 @@
+id: kpconv-pytorch-toronto3d
+name: KPConv-PyTorch Toronto-3D Training Script
+category: lidar-photogrammetry
+entry_type:
+- source-code
+- point-cloud
+url: https://github.com/HuguesTHOMAS/KPConv-PyTorch/blob/master/train_Toronto3D.py
+repo_url: https://github.com/HuguesTHOMAS/KPConv-PyTorch
+summary: Official PyTorch implementation of Kernel Point Convolution (KPConv) featuring dedicated
+  training and evaluation support for the Toronto-3D mobile LiDAR urban roadway dataset.
+coverage:
+  scope: neighbourhood-corridor
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Hugues Thomas
+last_updated: '2025-10-17'
+license: MIT
+open_source: true
+tech_stack:
+- PyTorch
+- Python
+- KPConv
+data_sources:
+- WeikaiTan/Toronto-3D
+key_metrics: 898 GitHub stars on parent KPConv-PyTorch repository as of Dec 2026.
+tags:
+- mobile-lidar
+- kpconv
+- pytorch
+- semantic-segmentation
+- toronto-3d
+notes: Primary URL points directly to train_Toronto3D.py inside the broader KPConv-PyTorch library.

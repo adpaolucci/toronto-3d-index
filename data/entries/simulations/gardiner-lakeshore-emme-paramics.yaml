@@ -1,0 +1,44 @@
+id: gardiner-lakeshore-emme-paramics
+name: Gardiner Expressway & Lake Shore Blvd East Traffic Simulation Report (EMME / Paramics)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://www.waterfrontoronto.ca/sites/default/files/documents/appendix-k---transportation-planning-technical-report-2016-11-07.pdf
+summary: Waterfront Toronto and City of Toronto transportation planning technical report (Appendix K)
+  for the Gardiner Expressway and Lake Shore Boulevard East reconfiguration, extracting a subarea from
+  the regional EMME model and applying Synchro and Paramics traffic microsimulation.
+coverage:
+  scope: waterfront-portlands
+  area_notes: Gardiner Expressway and Lake Shore Boulevard East corridor, Toronto waterfront.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Confirmed HTTP 200 (5.29 MB PDF, dated Nov 7, 2016); EMME/Synchro/Paramics usage confirmed
+    via search snippet only (full PDF not parsed).
+provenance:
+  discovered_via: web-search
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Waterfront Toronto
+- City of Toronto
+year_published: 2016
+last_updated: '2016-11-07'
+tech_stack:
+- EMME
+- Paramics
+- Synchro
+formats:
+- PDF
+tags:
+- traffic
+- gardiner
+- paramics
+- emme
+- waterfront
+- municipal
+notes: PDF technical report only; underlying regional EMME and Paramics network files are not published.

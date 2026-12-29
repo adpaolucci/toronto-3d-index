@@ -30,6 +30,8 @@ related_urls:
   url: https://terraprinter.com/landmarks/casa-loma/
 - label: Rogers Centre 3D Landmark Model
   url: https://terraprinter.com/landmarks/rogers-centre/
+- label: CN Tower on Real Terrain (map-only, trademark)
+  url: https://terraprinter.com/landmarks/cn-tower/
 formats:
 - STL
 - 3MF

@@ -1,0 +1,49 @@
+id: blwtl-cn-tower-wind-tunnel
+name: BLWTL Wind Tunnel Studies — CN Tower & Toronto Towers (Western University)
+category: simulations
+entry_type:
+- simulation
+- physical-model
+- research-paper
+url: https://blwtl.ca/projects/
+summary: Boundary Layer Wind Tunnel Laboratory (Western University) archive documenting physical 3D boundary-layer
+  wind tunnel simulations of Toronto landmarks and towers, including the landmark 1970–1974 CN Tower
+  pressure, aeroelastic, damper-design, and pedestrian-level wind tests.
+coverage:
+  scope: city-of-toronto
+  area_notes: CN Tower, CIBC Building, 25 York Street, Crystal Blu, 90 Harbour Street, 90 Eastdale Avenue,
+    and Absolute Towers (Mississauga).
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched BLWTL project table (304 entries) and Western University Heritage Plaque timeline (both
+    HTTP 200) verifying CN Tower (1970–1974) and listed Toronto/GTA tower studies.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Alan G. Davenport
+- Boundary Layer Wind Tunnel Laboratory (Western University)
+year_published: '1969-2019'
+related_urls:
+- label: Western University BLWTL Heritage Timeline
+  url: https://www.uwo.ca/projects/heritage/heritage4/
+tech_stack:
+- Boundary Layer Wind Tunnel I & II
+- Pressure Models
+- Aeroelastic Models
+key_metrics: "CN Tower (1970–1974): pressure model, aeroelastic model, pedestrian-level wind study, and
+  damper design; 304 catalogued laboratory projects overall."
+tags:
+- wind-tunnel
+- wind
+- cn-tower
+- pedestrian-comfort
+- structural
+- historical
+notes: Physical scale-model aerodynamic testing rather than open digital downloads; feature sheets are
+  linked from the BLWTL projects table.

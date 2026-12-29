@@ -1,0 +1,59 @@
+id: isometric-toronto-3d
+name: Isometric Toronto 3D
+category: digital-twins
+entry_type:
+  - web-app
+  - digital-twin
+url: https://iso3d.sloptoronto.ca/
+summary: >-
+  Full-city rotatable Three.js 3D companion to Isometric Toronto rendering every
+  City of Toronto 3D Massing (2025) building on Ontario GTA 2023 LiDAR terrain
+  and trees, with live TTC GTFS-Realtime buses/streetcars, GO/UP Express trains,
+  traffic, Billy Bishop flights/ferries, live ECCC weather, and solar lighting.
+coverage:
+  scope: city-of-toronto
+  area_notes: Full City of Toronto (Etobicoke to Scarborough), plus Billy Bishop Airport and Lake Ontario shoreline.
+access: free-open
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified full credits, live layers, and MIT Slop Toronto engine license directly from iso3d.sloptoronto.ca HTML.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - John Fewell
+year_published: 2026
+related_urls:
+  - label: Illustrated Companion (Isometric Toronto)
+    url: https://iso.sloptoronto.ca/
+  - label: CN Tower Base Mesh (C.J..Goldman, CC BY 4.0)
+    url: https://sketchfab.com/3d-models/cn-tower-low-poly-model-base-mesh-da7bbf4926de434cb5ef8d0e0bea9d59
+  - label: Slop Toronto Repository
+    url: https://github.com/johnfewell/slop-toronto
+tech_stack:
+  - Three.js
+  - Cesium ion
+data_sources:
+  - City of Toronto 3D Massing (2025)
+  - Ontario GTA 2023 LiDAR (DTM & DSM)
+  - OpenStreetMap / Overture Maps base water
+  - TTC GTFS-Realtime
+  - GO Transit and UP Express GTFS (Metrolinx)
+  - City of Toronto traffic volumes & turning counts
+  - PortsToronto Billy Bishop flight board & ferries
+  - Environment and Climate Change Canada / NOAA CYTZ METAR
+tags:
+  - threejs
+  - digital-twin
+  - live-transit
+  - lidar
+  - weather
+  - billy-bishop
+notes: >-
+  Reuses MIT-licensed Slop Toronto engine and data; includes an "Only models"
+  toggle for ShapingToronto.ca modelled proposals. Boats and planes are placed
+  from timetables/boards rather than ADS-B/AIS tracks.

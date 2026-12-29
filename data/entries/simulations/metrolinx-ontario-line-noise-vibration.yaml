@@ -1,0 +1,43 @@
+id: metrolinx-ontario-line-noise-vibration
+name: Ontario Line — Lakeshore East Joint Corridor Noise & Vibration Report
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://assets.metrolinx.com/image/upload/v1669908220/Images/Metrolinx/RPT_2021-11-02_OL-OnCorr_LSE_NV_60611173_Optimized_unlocked.pdf
+summary: Metrolinx and AECOM operational rail noise and vibration modelling report for the Ontario
+  Line and GO Transit Lakeshore East Joint Corridor (Don Yard to Jones Avenue), applying the US FTA
+  Transit Noise and Vibration Impact Assessment Manual and MOEE/GO & MOEE/TTC protocols.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: Union Station Rail Corridor / Don Yard east to Jones Avenue and Gerrard/Carlaw portal.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+  notes: Confirmed HTTP 200 (11.18 MB PDF) and verified executive summary, study boundaries, FTA/MOEE
+    methods, and mitigation findings across Metrolinx and Canada Commons search snippets.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- AECOM
+- Metrolinx
+year_published: 2021
+last_updated: '2021-11-02'
+formats:
+- PDF
+key_metrics: Vibration mitigation flagged at 9 receptor locations requiring 2–8 dB reductions under
+  MOEE/GO or MOEE/TTC protocols.
+tags:
+- noise
+- vibration
+- acoustics
+- rail
+- ontario-line
+- metrolinx
+notes: Evaluates shielding loss where existing buildings are removed along the north corridor edge,
+  plus noise barriers and vibration mitigation options. PDF report only (no open acoustic model files).

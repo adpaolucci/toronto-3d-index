@@ -1,0 +1,35 @@
+id: the-well-interactive-scale-models
+name: The Well — Interactive Illuminated Scale Models & 3D App (Pureblink)
+category: physical-scale-models
+entry_type:
+- physical-model
+- digital-twin
+url: https://pureblink.digital/project/the-well-interactive/
+summary: Award-winning presentation-centre installation built by Pureblink for Tridel's The Well (Front, Spadina & Wellington), pairing two architectural physical scale models with iPad-controlled unit illumination alongside a real-time touchscreen 3D downtown Toronto model.
+coverage:
+  scope: downtown-core
+  area_notes: 7.8-acre, 3.1M sq ft mixed-use site at Front St W, Spadina Ave, and Wellington St W plus surrounding downtown context.
+access: archived-offline
+status: archived
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Pureblink case study page fetched directly confirming dual scale models, integrated unit lighting, real-time 3D app, and 2019–2021 awards.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Pureblink
+- Tridel
+year_published: '2019-2021'
+key_metrics: 2 physical scale models with integrated lighting; 2 4K video walls; 7.8-acre / 3.1M sq ft site.
+tags:
+- architectural-model
+- physical-model
+- interactive
+- the-well
+- unreal-engine
+- archived
+notes: Historical sales-centre installation combining physical architectural models with real-time digital unit highlighting; site construction has progressed past presentation-centre phase.

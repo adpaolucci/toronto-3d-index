@@ -1,0 +1,38 @@
+id: maple-leaf-tracks-gta
+name: Maple Leaf Tracks — Greater Toronto Area v1.5 (MSTS / Open Rails)
+category: games-virtual-worlds
+entry_type:
+- game-world
+- simulation
+url: https://mapleleaftracks.com/Store/index.php?route=product/product&product_id=59
+summary: Classic commercial MSTS/Open Rails railway route covering 230+ miles across 8 GTA subdivisions,
+  43 passenger stations, and the Union Station Rail Corridor with a custom Toronto skyline—originally
+  developed in 2006–07 for GO Transit operator training via Bombardier/TCS.
+coverage:
+  scope: gta-gtha
+  area_notes: 'Greater Toronto Area: Union Station Rail Corridor, Oakville Sub, 8 subdivisions, 43 stations.'
+access: paid-commercial
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Maple Leaf Tracks
+year_published: 2009
+related_urls:
+- label: Metrolinx GO Trainset 2024 Pack
+  url: https://mapleleaftracks.com/Store/index.php?route=product/product&product_id=109
+key_metrics: 230+ mi main track, 8 subdivisions, 43 passenger stations, 20 activities; USD $25.00.
+tags:
+- open-rails
+- msts
+- go-transit
+- union-station
+- train-sim
+- commercial
+notes: Requires Microsoft Train Simulator or free Open Rails simulator plus Xtracks (Windows).

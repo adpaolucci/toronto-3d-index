@@ -1,0 +1,54 @@
+id: tmu-litrans-vire-front-street-vr
+name: LiTrans VIRE — Front Street West / Union Station Immersive VR Pedestrian Simulator
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://arxiv.org/html/2408.11769
+summary: Toronto Metropolitan University (LiTrans) room-scale 3D virtual reality simulation of Toronto's
+  Front Street West near Union Station built in Unity to study pedestrian crossing behaviour and physiological
+  stress (EDA/GSR) across 171 GTA participants interacting with human-driven vehicles, AV eHMIs, and
+  weather conditions.
+coverage:
+  scope: landmark-site
+  area_notes: Front Street West near Union Station, downtown Toronto (10 m × 10 m room-scale VR capture).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched full arXiv HTML preprint (arXiv:2408.11769v2, Oct 20, 2024; HTTP 200) and confirmed
+    companion downtown Toronto VIRE CAV study (arXiv:1901.07151, HTTP 200).
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Mohsen Nazemi
+- Bara Rababah
+- Daniel Ramos
+- Tangxu Zhao
+- Bilal Farooq
+- LiTrans (Toronto Metropolitan University)
+year_published: 2024
+last_updated: '2024-10-20'
+related_urls:
+- label: Earlier VIRE Downtown Toronto CAV Driving Study (arXiv:1901.07151)
+  url: https://arxiv.org/pdf/1901.07151
+tech_stack:
+- Unity
+- Valve Index VR
+- Shimmer3 GSR+ (EDA)
+- MATLAB (Ledalab)
+key_metrics: 171 GTA participants; 300 selected scenarios (from 1,152 combinations); 10 Hz VR trajectory
+  & 100 Hz EDA logging across clear, rain, and snow conditions.
+tags:
+- virtual-reality
+- pedestrian
+- autonomous-vehicles
+- union-station
+- front-street
+- academic
+notes: Builds on LiTrans's VIRE platform (also used in an earlier downtown Toronto CAV routing simulator
+  experiment, arXiv:1901.07151). Research paper / lab apparatus rather than a downloadable public VR build.

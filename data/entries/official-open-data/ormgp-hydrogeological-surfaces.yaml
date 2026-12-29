@@ -1,0 +1,44 @@
+id: ormgp-hydrogeological-surfaces
+name: ORMGP Hydrogeological Surfaces, Conditioned DEM & 3D Cross-Sections
+category: official-open-data
+entry_type:
+- dataset
+- web-app
+- platform
+url: https://owrc.github.io/interpolants/
+summary: Oak Ridges Moraine Groundwater Program (ORMGP) open-data hub covering south-central Ontario
+  (including Toronto, Peel, York, and Durham) with a hydrologically corrected 30 m PDEM, 2021 Quaternary
+  and bedrock geological layer surfaces, borehole picks, Clip 'n Ship exports, and interactive subsurface
+  cross-section and 3D groundwater particle-tracking tools.
+coverage:
+  scope: gta-gtha
+  area_notes: South-central Ontario Oak Ridges Moraine jurisdiction including Toronto, Peel, York, and
+    Durham watersheds.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Oak Ridges Moraine Groundwater Program (ORMGP)
+year_published: 2021-2022
+data_sources:
+- Ontario PDEM (30 m CGVD2013)
+- 2006 OMNR 10 m DEM v2.0.0
+- Ontario Hydro Network (OHN)
+- OGS Surficial Geology / SOLRIS v3.0
+tags:
+- subsurface
+- geology
+- dem
+- hydrogeology
+- boreholes
+- watersheds
+- gta
+notes: One of the few openly documented regional subsurface 3D layer datasets covering Toronto and the
+  GTA; also hosts a Numerical Model Custodianship Program with >100 maintained models for consultants.

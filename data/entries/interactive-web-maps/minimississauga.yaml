@@ -1,0 +1,48 @@
+id: minimississauga
+name: MiniMississauga
+category: interactive-web-maps
+entry_type:
+  - web-app
+url: https://minimississauga.pages.dev/
+summary: >-
+  AI-painted isometric pixel-art city explorer of Mississauga spanning Square
+  One (Absolute World Towers, Civic Centre, Kariya Park) and Port Credit
+  (Lighthouse, Snug Harbour, Port Credit GO), with day-to-night lighting
+  controls and Streetsville planned.
+coverage:
+  scope: gta-gtha
+  area_notes: >-
+    Mississauga (Peel Region, immediately west of Toronto); Square One and Port
+    Credit active, Streetsville marked coming soon.
+access: free-open
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: medium
+  notes: >-
+    Verified HTTP 200 and inspected client bundle strings for active/planned
+    districts and landmarks; creator attribution (Ishan Vaid) sourced from
+    Isometric Cities directory.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - Ishan Vaid
+year_published: 2026
+last_updated: 2026-12
+related_urls:
+  - label: Isometric Cities — Canada Directory
+    url: https://isometriccities.com/countries/canada/
+data_sources:
+  - OpenStreetMap
+tags:
+  - isometric
+  - mississauga
+  - pixel-art
+  - ai-generated
+notes: >-
+  Single-page web app with no public GitHub repository or standalone methodology
+  page observed as of Dec 2026; distinct from Little Mississauga
+  (sauga.mohameda.li).

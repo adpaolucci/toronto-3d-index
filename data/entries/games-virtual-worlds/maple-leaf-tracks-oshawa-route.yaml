@@ -1,0 +1,35 @@
+id: maple-leaf-tracks-oshawa-route
+name: Maple Leaf Tracks — Free Oshawa Route (Scarborough–Oshawa, Open Rails)
+category: games-virtual-worlds
+entry_type:
+- game-world
+- simulation
+url: https://mapleleaftracks.com/Store/index.php?route=product/product&product_id=74
+summary: Freeware MSTS/Open Rails sample rail corridor from Scarborough to Oshawa originally created as
+  a standalone GO Transit leg for Bombardier/TCS.
+coverage:
+  scope: gta-gtha
+  area_notes: Lakeshore East corridor segment from Scarborough to Oshawa.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Maple Leaf Tracks
+formats:
+- ZIP
+key_metrics: Free download (OshawaRoute.zip, Product Code MLTF07).
+tags:
+- open-rails
+- msts
+- go-transit
+- scarborough
+- oshawa
+- train-sim
+notes: Sample activity references rolling stock from the paid GTA route pack; requires Open Rails or MSTS.

@@ -1,0 +1,38 @@
+id: town-of-york-1837-scale-model
+name: Toronto in 1837 — Physical Scale Model (Toronto's First Post Office)
+category: physical-scale-models
+entry_type:
+- physical-model
+url: https://www.townofyork.com/exhibits
+summary: Large permanent physical scale model of Toronto as it stood in 1837 (three years after incorporation), commissioned by the Town of York Historical Society and displayed inside Toronto's First Post Office National Historic Site (260 Adelaide St E), paired with a 1995 book and 2025 StoryMap.
+coverage:
+  scope: old-toronto
+  area_notes: 1837 Old Town Toronto / St. Lawrence core, early harbourfront, and Taddle Creek; displayed at 260 Adelaide St E.
+access: in-person-free
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Town of York Exhibits page and companion StoryMap fetched directly; plan-your-visit snippet confirms "Tickets not required. Admission by donation."
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Town of York Historical Society
+related_urls:
+- label: Virtual Interactive Map (ArcGIS StoryMaps, Jan 2025)
+  url: https://storymaps.arcgis.com/stories/c34c31ca097a40ac80295a8a81c8e800
+- label: Plan Your Visit (Admission by Donation)
+  url: https://www.townofyork.com/plan-your-visit
+- label: TheBulletin.ca Feature (2011)
+  url: https://thebulletin.ca/torontos-first-post-office-was-a-gift-to-us/
+tags:
+- town-of-york
+- '1837'
+- physical-model
+- miniature
+- museum
+- heritage
+notes: Tickets are not required (admission by donation; National Historic Site operating year-round 7 days/week). Companion interactive ArcGIS StoryMap is indexed separately in historical-temporal/toronto-1837-model-city-storymap.yaml.

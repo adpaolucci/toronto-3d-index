@@ -1,0 +1,33 @@
+id: msfs-romandesign-cyoo-oshawa
+name: Roman Design CYOO Oshawa Executive Airport (MSFS)
+category: games-virtual-worlds
+entry_type:
+- flight-sim
+url: https://flightsim.to/store/product/cyoo-oshawa-executive-airport
+summary: Commercial hand-crafted MSFS scenery of Oshawa Executive Airport (CYOO) in the eastern GTA featuring
+  50+ custom buildings, 4 open interior-modeled hangars, sloped runways, custom PBR pavement, and dynamic
+  parking.
+coverage:
+  scope: gta-gtha
+  area_notes: Oshawa Executive Airport (CYOO, Durham Region / eastern GTA).
+access: paid-commercial
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Roman Design
+year_published: 2023
+last_updated: '2023-03-16'
+key_metrics: Version 1.3.0; 432 MB disk space; 50+ handcrafted buildings; €16.12 on Flightsim.to Store.
+tags:
+- msfs
+- flight-sim
+- cyoo
+- oshawa
+- commercial

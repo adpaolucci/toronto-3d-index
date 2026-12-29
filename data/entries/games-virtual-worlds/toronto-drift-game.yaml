@@ -1,0 +1,45 @@
+id: toronto-drift-game
+name: Toronto Drift (Open-World Snowy Toronto Browser Game)
+category: games-virtual-worlds
+entry_type:
+- game-world
+- web-app
+url: https://torontodrift.gg/
+summary: Free solo and multiplayer (up to 8 players) open-world browser driving game set in snowy Toronto,
+  derived from City of Toronto 3D Massing, terrain, and railway surveys—featuring 71 drivable streetcars,
+  GO trains, subways, drivable PATH tunnels, Billy Bishop aircraft, ferries, and food deliveries.
+coverage:
+  scope: downtown-core
+  area_notes: Downtown Toronto, Yonge St, waterfront/Billy Bishop, PATH tunnels, 7 streetcar routes, GO
+    & subway corridors.
+access: free-open
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Toronto Drift (r/aigamedev creator)
+year_published: 2026
+last_updated: 2026-12
+related_urls:
+- label: Reddit Release Post (Dec 2026)
+  url: https://www.reddit.com/r/aigamedev/comments/1yrfjvl/torontodrift_drive_through_a_snowy_11_recreation/
+data_sources:
+- City of Toronto 3D Massing & Address Points
+- City of Toronto Railway Survey & Pole Inventory
+- OpenStreetMap (PATH, subway, trees, harbour, ferry)
+key_metrics: 71 streetcars across 7 routes; up to 8-player private multiplayer rooms.
+tags:
+- browser-game
+- open-world
+- 3d-massing
+- path
+- ttc
+- multiplayer
+notes: Requires WebGL/JavaScript hardware acceleration; credits Open Government Licence – Toronto and
+  ODbL 1.0. Multiplayer uses peer rooms where players may see each other's IP addresses.

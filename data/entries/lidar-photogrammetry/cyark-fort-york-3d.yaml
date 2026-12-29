@@ -33,6 +33,8 @@ related_urls:
   url: https://www.cyark.org/about/iron-mountain-and-cyark-join-forces-to-digitally-preserve-fort-york-for-generations-to-come
 - label: CyArk Project Video
   url: https://www.cyark.org/projects/fort-york-national-historic-site/video
+- label: Google Arts & Culture Story (Brick Magazine 3D Model)
+  url: https://artsandculture.google.com/story/fort-york-national-historic-site-canada-cyark/mAXhJDfgARvbLQ?hl=en
 key_metrics: 8 original War of 1812 buildings plus surrounding earthworks documented in 2017.
 tags:
 - heritage
@@ -41,5 +43,6 @@ tags:
 - photogrammetry
 - drone
 - laser-scan
-notes: Publicly viewable in browser via CyArk's 3D Explorer; source data access is linked through CyArk
-  Open Heritage on the project page.
+notes: Publicly viewable in browser via CyArk's 3D Explorer; source data is freely available via Open
+  Heritage 3D for education, research, and other non-commercial uses (data helped confirm the location
+  of a historic ammunition magazine).
