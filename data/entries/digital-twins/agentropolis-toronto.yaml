@@ -1,0 +1,64 @@
+id: agentropolis-toronto
+name: Agentropolis
+category: digital-twins
+entry_type:
+  - web-app
+  - digital-twin
+  - simulation
+  - source-code
+url: https://agentropolis-one.vercel.app
+repo_url: https://github.com/Kaibo-Huang/Agentropolis
+summary: >-
+  Real-time multi-agent society simulation and 3D digital twin grounded in
+  Toronto neighbourhoods and work districts, built with Mapbox GL 3D buildings
+  and terrain, FastAPI, WebSockets, and two-layer LLM agents reacting to
+  user-injected events such as transit strikes, heat waves, or pandemics.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: research-prototype
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: >-
+    Verified via Devpost submission page, GitHub repository README/API, and HTTP
+    200 check on agentropolis-one.vercel.app.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - Daniel Pu
+  - Kaibo Huang
+  - Patrick Wei
+  - Fiona Cai
+year_published: 2026
+last_updated: '2026-08-21'
+open_source: true
+related_urls:
+  - label: Devpost Submission (GenAI Genesis 2026)
+    url: https://devpost.com/software/agentropolis
+  - label: Demo Video (YouTube)
+    url: https://youtu.be/0X3I7BSO3s8
+tech_stack:
+  - Next.js
+  - React
+  - TypeScript
+  - Zustand
+  - Mapbox GL JS
+  - Python
+  - FastAPI
+  - PostgreSQL (Neon)
+  - WebSockets
+  - Railtracks
+tags:
+  - agent-based
+  - llm-agents
+  - mapbox
+  - hackathon
+  - society-simulation
+notes: >-
+  Winner of [Sponsored] Google Best AI for Community Impact at GenAI Genesis
+  2026. No explicit license detected in GitHub repo metadata as of Dec 2026.
+  Requires backend/LLM services for live simulation ticks.

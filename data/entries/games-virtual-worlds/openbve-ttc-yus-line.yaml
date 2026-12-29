@@ -1,0 +1,39 @@
+id: openbve-ttc-yus-line
+name: OpenBVE — TTC Yonge-University-Spadina Line v2.0 (BVEStation)
+category: games-virtual-worlds
+entry_type:
+- game-world
+- simulation
+url: https://www.bvestation.com/download/77/
+summary: Classic free community BVE/OpenBVE subway route recreating Toronto's TTC Line 1 Yonge-University-Spadina
+  corridor from Finch to Wilson (midday) and Finch to St. Clair West (morning peak short-turn).
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: TTC Line 1 Yonge-University-Spadina (Finch to Wilson, pre-Downsview/VMC extension).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Dave Reage
+- Phantom909
+related_urls:
+- label: 'Transit Toronto: T2P Films Sheppard Line OpenBVE (2015)'
+  url: https://transittoronto.ca/archives/weblog/2015/10/05-ttc_sheppa.shtml
+formats:
+- ZIP
+key_metrics: 10.3 MB archive (v2.0).
+tags:
+- openbve
+- ttc
+- line-1
+- subway
+- train-sim
+notes: Legacy community archive provided 'as is' for BVE/OpenBVE; does not include extensions north of
+  Wilson (1996 Downsview / 2017 VMC).

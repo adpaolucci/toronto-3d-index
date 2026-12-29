@@ -13,10 +13,10 @@ access: free-open
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: medium
-  notes: Confirmed rollout via Wikipedia and iDropNews/9to5Mac coverage; requires Apple device/app to
-    inspect directly.
+  notes: Confirmed March 24, 2022 Toronto rollout across Wikipedia, 9to5Mac, MacRumors, and iDropNews;
+    kept medium confidence because Apple Maps client 3D rendering was not visually inspected.
 provenance:
   discovered_via: web-search
   added_by: antigravity-agent
@@ -27,8 +27,19 @@ year_published: 2022
 related_urls:
 - label: 'Coverage: Apple DCE in Canada (Mar 2022)'
   url: https://www.idropnews.com/news/apples-detailed-city-experience-rolls-out-in-canada/183323/
+- label: '9to5Mac: Apple Maps DCE Expansion (Jul 2023)'
+  url: https://9to5mac.com/2023/07/28/apple-maps-detailed-city-experience/
+- label: 'MacRumors: Apple Maps DCE Landmarks (Mar 2023)'
+  url: https://www.macrumors.com/2023/03/16/apple-maps-detailed-city-experience-boston/
+- label: Apple Maps Web App
+  url: https://maps.apple.com/
+- label: Wikipedia — Apple Maps
+  url: https://en.wikipedia.org/wiki/Apple_Maps
 tags:
 - landmarks
 - apple-maps
 - navigation
 - mobile
+notes: Apple Maps became available on the web at maps.apple.com in July 2024; Apple also released an overhauled
+  Flyover 3D experience with iOS 27 on September 14, 2026 (per Wikipedia). Apple's iOS 27 Feature Availability
+  page (apple.com/ios/feature-availability/) lists current regional availability.

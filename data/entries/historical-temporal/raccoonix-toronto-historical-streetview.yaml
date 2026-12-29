@@ -1,0 +1,36 @@
+id: raccoonix-toronto-historical-streetview
+name: Raccoonix — Toronto Historical Streetview
+category: historical-temporal
+entry_type:
+- web-app
+url: https://raccoonix.jacobfilipp.com/
+summary: Independent revival of Sidewalk Labs' open-source OldTO geocoded photo map launched in March 2026 by Jacob Filipp, combining City of Toronto Archives photos with Toronto Public Library images absent from oldto.org.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Author's launch post (jacobfilipp.com/historical-streetview/) fetched directly; app URL observed in search snippets and linked from the post.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Jacob Filipp
+year_published: 2026
+last_updated: '2026-03-02'
+related_urls:
+- label: Creator Write-Up
+  url: https://jacobfilipp.com/historical-streetview/
+data_sources:
+- City of Toronto Archives
+- Toronto Public Library (Digital Archive Ontario)
+tags:
+- historical-photos
+- oldto
+- archive
+- geocoded
+notes: Primarily a 2D geocoded historical photo viewer rather than a 3D model, complementing oldto.org with additional Toronto Public Library archival images for historical research and streetscape reconstruction.

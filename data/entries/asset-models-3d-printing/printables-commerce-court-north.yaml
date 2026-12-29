@@ -1,0 +1,36 @@
+id: printables-commerce-court-north
+name: CIBC Commerce Court North Tower (Printables)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://www.printables.com/model/1323246-cibc-building-commerce-court-toronto-ontario
+summary: Public-domain 3D-printable miniature replica of the 1931 Art Deco CIBC Commerce Court North Tower
+  in Toronto's Financial District, highlighting its setbacks, crown, and facade relief.
+coverage:
+  scope: landmark-site
+  area_notes: Commerce Court North (25 King St W / Jordan St).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- charlieizsocool turpin
+year_published: 2025
+last_updated: '2025-06-09'
+license: Public Domain (CC0)
+formats:
+- STL
+key_metrics: 1 file; 34 downloads, 157 views as of Dec 2026.
+tags:
+- 3d-print
+- printables
+- commerce-court
+- art-deco
+- financial-district

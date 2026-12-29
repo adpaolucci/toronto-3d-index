@@ -1,0 +1,33 @@
+id: cities-skylines-gulas-cn-tower
+name: 'Cities: Skylines — Gula''s CN Tower Monument'
+category: games-virtual-worlds
+entry_type:
+- game-world
+url: https://steamcommunity.com/sharedfiles/filedetails/?id=433547732
+summary: 'One of the most-subscribed Toronto landmarks on Cities: Skylines I Steam Workshop—a 5×5 monument
+  model of the CN Tower updated for After Dark with custom LOD.'
+coverage:
+  scope: landmark-site
+  area_notes: CN Tower (290 Bremner Blvd).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Gula
+year_published: 2015
+last_updated: '2015-09-24'
+key_metrics: 3.124 MB; 3,386 tris (792 LOD); 133,527 subscribers, 2,991 favorites, 722 ratings as of Dec
+  2026.
+tags:
+- cities-skylines
+- steam-workshop
+- cn-tower
+- landmark
+notes: 'Requires Cities: Skylines (2015); older asset with limited night illumination.'

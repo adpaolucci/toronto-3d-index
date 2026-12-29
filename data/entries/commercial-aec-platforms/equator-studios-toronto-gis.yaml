@@ -5,16 +5,19 @@ entry_type:
 - platform
 - dataset
 url: https://gis.equatorstudios.com/gis/canada/ontario_city_of_toronto/
-summary: AEC-focused GIS platform packaging City of Toronto parcels, contours, and LiDAR layers into CAD/BIM-friendly
-  exports for Civil 3D, Revit, SketchUp, and Bentley MicroStation.
+summary: AEC-focused web mapping portal packaging City of Toronto parcels, contours,
+  building footprints, DEMs, water courses, and LiDAR point clouds for export into
+  CAD and GIS workflows.
 coverage:
   scope: city-of-toronto
 access: freemium
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
-  confidence: medium
+  method: fetched-page
+  confidence: high
+  notes: Verified live export table and layer listing directly on gis.equatorstudios.com;
+    noted minor template caption artifact.
 provenance:
   discovered_via: web-search
   added_by: antigravity-agent
@@ -23,13 +26,18 @@ creators:
 - Equator Studios
 formats:
 - DWG
-- RVT
-- SKP
-- DGN
-- DEM
+- SHP
+- DXF
+- GeoJSON
+- LAZ
+- SVG
+- GPKG
 tags:
 - aec
 - cad
 - bim
 - contours
 - lidar
+notes: Page displays icons for Civil 3D, CAD, Revit, SketchUp, and Bentley MicroStation;
+  LandXML, TIN, and XYZ point cloud exports are listed as "Coming Soon". Sample preview
+  captions on the page contain an apparent template typo referencing "Gwinnett County".

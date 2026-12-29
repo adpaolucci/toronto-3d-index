@@ -1,0 +1,41 @@
+id: xplane-skyline-cytz-xp12
+name: Skyline Simulations CYTZ Billy Bishop & City Pack (X-Plane 12)
+category: games-virtual-worlds
+entry_type:
+- flight-sim
+url: https://store.x-plane.org/CYTZ--Billy-Bishop-Toronto-City-Airport-XP12_p_1785.html
+summary: Commercial X-Plane 12 airport and downtown scenery package recreating Billy Bishop Toronto City
+  Airport (CYTZ), Toronto Islands, and surrounding OSM-based city buildings with 7 km ultra-high-resolution
+  orthoimagery, PBR materials, and animated radar.
+coverage:
+  scope: waterfront-portlands
+  area_notes: Billy Bishop Airport (CYTZ), Toronto Islands, and adjacent downtown skyline.
+access: paid-commercial
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Skyline Simulations
+year_published: 2023
+last_updated: '2023-07-16'
+related_urls:
+- label: Steam Store (XP12)
+  url: https://store.steampowered.com/app/2970670/XPlane_12_Addon_Skyline_Simulations_Billy_Bishop_Toronto_City_Airport/
+- label: Steam Store (XP11)
+  url: https://store.steampowered.com/app/991069/XPlane_11_Addon_Skyline_Simulations_CYTZ_Billy_Bishop_Toronto_City_Airport/
+data_sources:
+- OpenStreetMap
+key_metrics: XP12 v1.0; 1.2 GB download; USD $25.55; 7 km custom orthoimagery.
+tags:
+- x-plane
+- flight-sim
+- cytz
+- billy-bishop
+- commercial
+notes: Compatible with Windows, macOS, and Linux (XP12 only; 45% upgrade discount noted for XP11 owners).

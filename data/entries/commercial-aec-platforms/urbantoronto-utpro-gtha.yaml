@@ -1,0 +1,47 @@
+id: urbantoronto-utpro-gtha
+name: UrbanToronto Pro (UTPro) GTHA Development Intelligence Platform
+category: commercial-aec-platforms
+entry_type:
+- platform
+- web-app
+- dataset
+url: https://urbantoronto.ca/Pro/
+summary: Commercial real estate development mapping and intelligence SaaS tracking
+  building proposals through completion across 73 GTHA municipalities, featuring an
+  updated interactive map with zoom-in 3D tilt view, clustered project hotspots, custom
+  area reports, and zoning/transit layers.
+coverage:
+  scope: gta-gtha
+  area_notes: Greater Toronto and Hamilton Area (GTHA) spanning 73 municipalities.
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified pricing, project counts, and map capabilities directly on urbantoronto.ca/Pro/
+    and Nov 2024 map launch article.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- UrbanToronto
+last_updated: '2024-11-04'
+related_urls:
+- label: UrbanToronto Launches New Map Experience (Nov 2024)
+  url: https://urbantoronto.ca/news/2024/11/urbantoronto-launches-new-map-experience-explore-new-features-today.57285
+key_metrics: 6,635 projects, 5,999 companies, 144 fields/project, 73 municipalities;
+  Instant Reports $199, Lite $599/mo (5 reports/mo, 38 fields), All Access/Enterprise
+  custom annual.
+tags:
+- real-estate
+- prop-tech
+- development-tracker
+- gta
+- gtha
+- zoning
+- saas
+notes: Basic map view and project database are publicly browsable; UTPro unlocks downloadable
+  spreadsheets, custom polygon area reports, and full 144-field project records. Zooming
+  in supports Shift+Up 3D tilt view of buildings (noted in launch discussion).

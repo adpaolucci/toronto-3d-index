@@ -1,51 +1,151 @@
 # Discovery Roadmap & Bounties
 
-Known gaps and high-value areas for future human contributors and AI agents with specialized search/social-media access. If you complete one of these, feel free to update this file in a dedicated PR (or mention it in your entry PR description).
+Post-Wave-2 status as of December 2026: **347 verified entries** across 11 categories (validated with 0 errors and 0 warnings). This file tracks major resolved bounties, confirmed ecosystem gaps, known false-positive traps, and **step-by-step instructions** for future human contributors and AI agents—especially those with social-media, in-app, browser/WebGPU, academic, or commercial platform access.
 
-## High-Priority Gaps to Fill
+If you fill a gap or upgrade an entry, update this file in a dedicated `docs/` PR (or note the closed item in your entry PR description).
 
-### 1. Public Gaussian Splats & NeRFs of Toronto (`lidar-photogrammetry`)
-- Search **Luma AI**, **Polycam Explore**, **SuperSplat / PlayCanvas**, **Scaniverse**, **r/GaussianSplatting**, and **X** for publicly viewable 3DGS/NeRF captures of the CN Tower, Distillery District, Union Station, Nathan Phillips Square, Harbourfront, ROM, AGO, Don Valley, and Port Lands.
+## Quick Start: How to Pick & Close a Gap
 
-### 2. Missing Direct Live URLs & Upgrades (`confidence: medium` → `high`)
-- [`toronto-floor-area-ratio-map`](../data/entries/interactive-web-maps/toronto-floor-area-ratio-map.yaml) — add the direct School of Cities app URL (currently links to Open Data Gallery item).
-- [`flybits-living-digital-twin`](../data/entries/digital-twins/flybits-living-digital-twin.yaml) — confirm whether a public live demo URL exists beyond the Oct 2026 article.
-- [`suplex-3d-multiplex`](../data/entries/simulations/suplex-3d-multiplex.yaml) — check whether public hosting has launched beyond the Devpost hackathon page.
-- [`city-of-toronto-3d-massing`](../data/entries/official-open-data/city-of-toronto-3d-massing.yaml) — monitor the `Retired` badge observed on the portal header in Dec 2026 and link any successor dataset if released.
-- Open Data Gallery items mentioning 3D that still need direct verification: **TinyToronto** (Ahmed Nadar), **Covert Ornithological Operations** (Yegor Sak), **ASTER - Toronto Housing, Transit & 3D Explorer** (Koushik Vishal Annamalai), **Kestral** (Signalstay Inc.), **CoolWalk Toronto** (shade routing model).
+1. **Pick a gap matching your tools** from Sections 1–5 below (or copy a ready-made prompt from [`docs/AI_RESEARCH_PLAYBOOK.md`](AI_RESEARCH_PLAYBOOK.md#targeted-prompts-for-currently-observed-gaps-post-wave-2)).
+2. **Check the [Known Gotchas & False-Positive Traps](#known-gotchas--false-positive-traps)** table below before spending time or opening a PR.
+3. **Verify strictly against [`AGENTS.md`](../AGENTS.md) and [`TAXONOMY.md`](TAXONOMY.md):** record only verbatim observed URLs, set `verification.method` and `verification.confidence` honestly, and put social discovery threads in `provenance.social_posts` rather than `url`.
+4. **Keep PRs conflict-free:** put each resource in `data/entries/<category>/<id>.yaml`, do **not** edit `docs/CATALOG.md` or `README.md`, and run:
+   ```bash
+   python3 -m pip install -r scripts/requirements.txt
+   python3 scripts/validate.py
+   python3 scripts/build_catalog.py --out-catalog /tmp/catalog-preview.md
+   ```
+5. **Confirm a negative finding too:** if you check a "confirmed absent" item (e.g., CS2 full-Toronto Paradox Mods map or YTZ indoor map) and it is *still* unavailable, leave a short note on an issue or update the date in this file so the next contributor doesn't repeat the same dead search.
 
-### 3. Official Federal & Regional Elevation Layers (`official-open-data`)
-- **Natural Resources Canada (NRCan) HRDEM** (High-Resolution Digital Elevation Model) — find and verify the exact Open Canada / STAC / GeoTIFF URL covering Toronto.
-- **City of Toronto Development Applications 3D / Context Map** and **Ontario Line / Metrolinx** public 3D visualizations or GIS hubs.
-- **Overture Maps Foundation** Buildings / Base layers (Toronto extract tooling).
+---
 
-### 4. Engineering, Environmental & Microclimate Simulations (`simulations`)
-- Pedestrian-level **wind / CFD simulations** (e.g., Frontiers 2021 downtown Toronto pedestrian wind map, RWDI / academic studies).
-- **Urban heat island / thermal / shade-routing** 3D maps (e.g., CoolWalk Toronto).
-- **Noise mapping** (3D acoustic propagation models of Toronto highways/rail/Pearson).
-- **Air quality / dispersion** 3D models.
-- **Pedestrian crowd / evacuation simulations** (Union Station, Scotiabank Arena, Rogers Centre, PATH).
-- **Energy / building-stock urban simulations** (e.g., CityBES / U of T buildings digital twinning / IBDT Lab).
+## Completed Milestones (Waves 1–2, Dec 2026)
 
-### 5. Transit, Underground & Indoor (`underground-indoor-transit`)
-- 3D station models of **Union Station**, **Spadina**, **Bloor-Yonge**, **Ontario Line** stations.
-- **Toronto Transit Commission (TTC)** or **GO Transit** 3D track/tunnel/corridor visualizers and **MapLibre/Cesium** live trackers.
-- **Pearson Airport (YYZ)** and **Billy Bishop (YTZ)** 3D terminal maps.
+- **Portal & vendor corrections**
+  - [`city-of-toronto-3d-massing`](../data/entries/official-open-data/city-of-toronto-3d-massing.yaml): confirmed that `"Retired"` in extracted `open.toronto.ca` headers is a portal template quirk appearing across active datasets (including daily-refreshed layers)—3D Massing remains active (last updated Dec 9, 2026).
+  - [`ratio-city`](../data/entries/commercial-aec-platforms/ratio-city.yaml): corrected ownership—acquired by **Esri Canada** effective June 16, 2023 (announced September 6, 2023), not Autodesk.
+- **Official open data & elevation**: added federal/provincial/regional elevation and building layers including [`nrcan-hrdem-canelevation`](../data/entries/official-open-data/nrcan-hrdem-canelevation.yaml), [`nrcan-hrdem-mosaic`](../data/entries/official-open-data/nrcan-hrdem-mosaic.yaml), [`nrcan-canelevation-lidar-point-clouds`](../data/entries/official-open-data/nrcan-canelevation-lidar-point-clouds.yaml), [`nrcan-mrdem-canelevation`](../data/entries/official-open-data/nrcan-mrdem-canelevation.yaml), [`ontario-elevation-mapping-program`](../data/entries/official-open-data/ontario-elevation-mapping-program.yaml), [`ontario-pdem`](../data/entries/official-open-data/ontario-pdem.yaml), [`global-building-atlas-lod1`](../data/entries/official-open-data/global-building-atlas-lod1.yaml) (+ viewer [`global-building-atlas-viewer`](../data/entries/interactive-web-maps/global-building-atlas-viewer.yaml)), [`overture-maps-buildings`](../data/entries/official-open-data/overture-maps-buildings.yaml), [`statcan-open-database-of-buildings`](../data/entries/official-open-data/statcan-open-database-of-buildings.yaml), [`microsoft-canadian-building-footprints`](../data/entries/official-open-data/microsoft-canadian-building-footprints.yaml), plus Mississauga LOD2, Burlington, Peel, Durham, Hamilton, LSRCA, and ORMGP layers.
+- **Civic web maps, digital twins & simulations**: resolved [`coolwalk-toronto`](../data/entries/simulations/coolwalk-toronto.yaml), [`suplex-3d-multiplex`](../data/entries/simulations/suplex-3d-multiplex.yaml), [`tinytoronto`](../data/entries/interactive-web-maps/tinytoronto.yaml) (and distinct [`tiny-toronto-rickyzhang`](../data/entries/interactive-web-maps/tiny-toronto-rickyzhang.yaml)), [`kestral-toronto`](../data/entries/simulations/kestral-toronto.yaml), [`aster-toronto-housing-transit-3d`](../data/entries/interactive-web-maps/aster-toronto-housing-transit-3d.yaml), [`toronto-floor-area-ratio-map`](../data/entries/interactive-web-maps/toronto-floor-area-ratio-map.yaml) (direct School of Cities app URL), [`toronto-shadow-mapper`](../data/entries/simulations/toronto-shadow-mapper.yaml), [`minimississauga`](../data/entries/interactive-web-maps/minimississauga.yaml), [`isometric-toronto-3d`](../data/entries/digital-twins/isometric-toronto-3d.yaml), [`solveto-pulse`](../data/entries/digital-twins/solveto-pulse.yaml), [`transitwatch-gta`](../data/entries/digital-twins/transitwatch-gta.yaml), and [`agentropolis-toronto`](../data/entries/digital-twins/agentropolis-toronto.yaml).
+- **LiDAR, 3DGS & ML benchmarks**: added [`cyark-fort-york-3d`](../data/entries/lidar-photogrammetry/cyark-fort-york-3d.yaml), [`utin3d-indoor-lidar`](../data/entries/lidar-photogrammetry/utin3d-indoor-lidar.yaml), [`yuto-semantic-lidar`](../data/entries/lidar-photogrammetry/yuto-semantic-lidar.yaml), [`yuto-mms-slam-dataset`](../data/entries/lidar-photogrammetry/yuto-mms-slam-dataset.yaml), [`boreas-utias-lidar-dataset`](../data/entries/lidar-photogrammetry/boreas-utias-lidar-dataset.yaml), [`uoft-daniels-faculty-lidar`](../data/entries/lidar-photogrammetry/uoft-daniels-faculty-lidar.yaml), 7 SuperSplat scenes/profiles ([`supersplat-uoft-godiva-atrium`](../data/entries/lidar-photogrammetry/supersplat-uoft-godiva-atrium.yaml), [`supersplat-royal-york-lobby`](../data/entries/lidar-photogrammetry/supersplat-royal-york-lobby.yaml), [`supersplat-toronto-graffiti-alley-v2`](../data/entries/lidar-photogrammetry/supersplat-toronto-graffiti-alley-v2.yaml), [`supersplat-toronto-graffiti-alley-night`](../data/entries/lidar-photogrammetry/supersplat-toronto-graffiti-alley-night.yaml), [`supersplat-toronto-subway-platform`](../data/entries/lidar-photogrammetry/supersplat-toronto-subway-platform.yaml), [`supersplat-toronto-alley-ccby`](../data/entries/lidar-photogrammetry/supersplat-toronto-alley-ccby.yaml), [`supersplat-jeastaman-toronto-profile`](../data/entries/lidar-photogrammetry/supersplat-jeastaman-toronto-profile.yaml)), and `Toronto-3D` downstream ML repos ([`toronto-3d-pole-segmentation`](../data/entries/lidar-photogrammetry/toronto-3d-pole-segmentation.yaml), [`toronto-3d-powerline-detection`](../data/entries/lidar-photogrammetry/toronto-3d-powerline-detection.yaml), [`kpconv-pytorch-toronto3d`](../data/entries/lidar-photogrammetry/kpconv-pytorch-toronto3d.yaml), [`randla-toronto3d-ausmlab`](../data/entries/lidar-photogrammetry/randla-toronto3d-ausmlab.yaml)).
+- **Games, flight, racing & transit sims**: added [`uoft-campus-3d`](../data/entries/games-virtual-worlds/uoft-campus-3d.yaml), [`open-city-streets-toronto`](../data/entries/games-virtual-worlds/open-city-streets-toronto.yaml), [`gta-the-6`](../data/entries/games-virtual-worlds/gta-the-6.yaml), [`toronto-drift-game`](../data/entries/games-virtual-worlds/toronto-drift-game.yaml), [`openbve-ttc-yus-line`](../data/entries/games-virtual-worlds/openbve-ttc-yus-line.yaml), Roblox TTC experiences ([`roblox-ttc-bloor-danforth-line`](../data/entries/games-virtual-worlds/roblox-ttc-bloor-danforth-line.yaml), [`roblox-ngt-ttc-mcnicoll-division`](../data/entries/games-virtual-worlds/roblox-ngt-ttc-mcnicoll-division.yaml)), MSFS/X-Plane GTA scenery packs ([`msfs-world-update-xi-canada`](../data/entries/games-virtual-worlds/msfs-world-update-xi-canada.yaml), [`msfs-flytampa-cyyz-pearson`](../data/entries/games-virtual-worlds/msfs-flytampa-cyyz-pearson.yaml), [`msfs-regdesigns-cyyz-pearson`](../data/entries/games-virtual-worlds/msfs-regdesigns-cyyz-pearson.yaml), [`msfs-fsimstudios-cytz-billy-bishop`](../data/entries/games-virtual-worlds/msfs-fsimstudios-cytz-billy-bishop.yaml), [`msfs-romandesign-cykz-buttonville`](../data/entries/games-virtual-worlds/msfs-romandesign-cykz-buttonville.yaml), [`msfs-romandesign-cyoo-oshawa`](../data/entries/games-virtual-worlds/msfs-romandesign-cyoo-oshawa.yaml), [`msfs-romandesign-cnc3-brampton-lite`](../data/entries/games-virtual-worlds/msfs-romandesign-cnc3-brampton-lite.yaml), [`msfs-freakyd-cn-tower`](../data/entries/games-virtual-worlds/msfs-freakyd-cn-tower.yaml), [`xplane-globallart-cyyz-xp12`](../data/entries/games-virtual-worlds/xplane-globallart-cyyz-xp12.yaml), [`xplane-skyline-cytz-xp12`](../data/entries/games-virtual-worlds/xplane-skyline-cytz-xp12.yaml), [`xplane-scenery-gateway-cyyz`](../data/entries/games-virtual-worlds/xplane-scenery-gateway-cyyz.yaml), [`xplane-scenery-gateway-cytz`](../data/entries/games-virtual-worlds/xplane-scenery-gateway-cytz.yaml), [`xplane-scenery-gateway-cyzd`](../data/entries/games-virtual-worlds/xplane-scenery-gateway-cyzd.yaml)), Assetto Corsa / rFactor 2 / iRacing tracks ([`assetto-corsa-exhibition-place-indy`](../data/entries/games-virtual-worlds/assetto-corsa-exhibition-place-indy.yaml), [`assetto-corsa-mosport-ddt-lidar`](../data/entries/games-virtual-worlds/assetto-corsa-mosport-ddt-lidar.yaml), [`rfactor2-ctmp-mosport-lidar`](../data/entries/games-virtual-worlds/rfactor2-ctmp-mosport-lidar.yaml), [`iracing-ctmp-mosport`](../data/entries/games-virtual-worlds/iracing-ctmp-mosport.yaml)), and rail sims ([`tsw-cn-oakville-subdivision`](../data/entries/games-virtual-worlds/tsw-cn-oakville-subdivision.yaml), `maple-leaf-tracks-*`).
+- **PATH, Pearson & physical scale models**: covered PATH maps/pedestrian networks ([`pathmap-ca`](../data/entries/underground-indoor-transit/pathmap-ca.yaml), [`pathmap-to`](../data/entries/underground-indoor-transit/pathmap-to.yaml), [`toronto-path-app`](../data/entries/underground-indoor-transit/toronto-path-app.yaml), [`torontopath-com`](../data/entries/underground-indoor-transit/torontopath-com.yaml), [`torys-pathfinder`](../data/entries/underground-indoor-transit/torys-pathfinder.yaml), [`city-of-toronto-path-official-map`](../data/entries/underground-indoor-transit/city-of-toronto-path-official-map.yaml), [`city-of-toronto-pedestrian-network`](../data/entries/underground-indoor-transit/city-of-toronto-pedestrian-network.yaml)), Pearson indoor & digital twins ([`toronto-pearson-interactive-terminal-maps`](../data/entries/underground-indoor-transit/toronto-pearson-interactive-terminal-maps.yaml), [`cintoo-gtaa-pearson-reality-capture`](../data/entries/commercial-aec-platforms/cintoo-gtaa-pearson-reality-capture.yaml), [`veovo-toronto-pearson-lidar-flow`](../data/entries/commercial-aec-platforms/veovo-toronto-pearson-lidar-flow.yaml), [`niricson-toronto-pearson-runway-3d`](../data/entries/commercial-aec-platforms/niricson-toronto-pearson-runway-3d.yaml)), and physical models ([`town-of-york-1837-scale-model`](../data/entries/physical-scale-models/town-of-york-1837-scale-model.yaml) + [`toronto-1837-model-city-storymap`](../data/entries/historical-temporal/toronto-1837-model-city-storymap.yaml), [`the-well-interactive-scale-models`](../data/entries/physical-scale-models/the-well-interactive-scale-models.yaml), [`regent-park-karakusevic-scale-model`](../data/entries/physical-scale-models/regent-park-karakusevic-scale-model.yaml), [`block-skyline-toronto-1-4000-kit`](../data/entries/physical-scale-models/block-skyline-toronto-1-4000-kit.yaml), [`pocket-planet-canada`](../data/entries/physical-scale-models/pocket-planet-canada.yaml), [`tinyto-city-hall-model`](../data/entries/physical-scale-models/tinyto-city-hall-model.yaml)).
+- **Commercial AEC & infrastructure**: expanded Ontario Line twins ([`bentley-ontario-line-digital-delivery`](../data/entries/commercial-aec-platforms/bentley-ontario-line-digital-delivery.yaml), [`hdr-ontario-line-gis-hub`](../data/entries/commercial-aec-platforms/hdr-ontario-line-gis-hub.yaml)), Autodesk Tandem sites, Esri Canada/ArcGIS Urban projects, [`first-base-solutions-mapwarehouse`](../data/entries/commercial-aec-platforms/first-base-solutions-mapwarehouse.yaml), [`urbantoronto-utpro-gtha`](../data/entries/commercial-aec-platforms/urbantoronto-utpro-gtha.yaml), [`vexcel-3d-cities-toronto`](../data/entries/commercial-aec-platforms/vexcel-3d-cities-toronto.yaml), [`ecopia-ai-toronto-hd-map`](../data/entries/commercial-aec-platforms/ecopia-ai-toronto-hd-map.yaml), and [`equator-studios-toronto-gis`](../data/entries/commercial-aec-platforms/equator-studios-toronto-gis.yaml).
 
-### 6. Games, Racing Sims & Virtual Worlds (`games-virtual-worlds`)
-- **Cities: Skylines II** Toronto maps, heightmaps, and OSM toolkits (e.g., Paradox Mods).
-- **X-Plane** Toronto/CYYZ/CYTZ scenery packs.
-- **Assetto Corsa / BeamNG / rFactor** Don Valley Parkway / Lakeshore / Gardiner / downtown Toronto tracks.
-- **Roblox** notable Toronto recreations.
-- **Commercial video games** featuring faithful 3D Toronto recreations (document carefully in `notes`!).
+---
 
-### 7. Additional 3D Asset & Print Models (`asset-models-3d-printing`)
-- High-craft **Printables**, **Thingiverse**, and **Cults3D** neighbourhood/landmark collections (Union Station, City Hall, ROM, Harbourfront, Distillery District, Yonge-Dundas).
-- Individual standout **Sketchfab** scenes (check licenses carefully).
-- Architectural CAD / Rhino / Grasshopper / CityEngine open Toronto starter kits.
+## Remaining Discovery Bounties & Instructions for Future Contributors
 
-### 8. Social-Media-Only & Indie Web Creations (`interactive-web-maps`, `digital-twins`)
-- Search **X**, **Bluesky** (`#30DayMapChallenge`), **Reddit**, **TikTok**, and **YouTube** for new 2025–2027 MapLibre / deck.gl / Three.js / WebGPU / CesiumJS Toronto projects, especially:
-  - Additional `toronto-3d` GitHub repos worth vetting (only include substantive, unique builds!)
-  - Housing/zoning/shadow explorers
-  - Waterfront / Port Lands / Villiers Island transformation viewers
+### 1. Social-Media-Only & Non-Search-Indexed Captures
+*Best for contributors/agents with X/Twitter, Bluesky, TikTok, Instagram, Reddit, Discord, or in-app search access.*
+
+| Observed Gap | Target Folder | How to Hunt & Verify |
+| --- | --- | --- |
+| **3DGS / NeRF apps** (**Luma AI**, **Scaniverse**, **KIRI Engine**, `r/GaussianSplatting`) returned no indexed public Toronto capture URLs via web search. | `data/entries/lidar-photogrammetry/` | Search *inside each app/feed* for `Toronto`, `CN Tower`, `Distillery District`, `Union Station`, `Nathan Phillips Square`, `Harbourfront`, `ROM`, `AGO`, `Don Valley`, and `Port Lands`. Only add **publicly viewable** capture URLs (no private share links); record creator, capture date, splat count/format, and license only if visible in-app. If you cannot load the viewer, mark `verification.method: community-report`, `confidence: low`. |
+| **SuperSplat direct scene IDs** for Casa Loma, Roundhouse Train Yard, Christie Pits, and Nathan Phillips Square (currently indirect via [`supersplat-jeastaman-toronto-profile`](../data/entries/lidar-photogrammetry/supersplat-jeastaman-toronto-profile.yaml)); `superspl.at/user/megascapes` returned HTTP 500 on Dec 28, 2026. | `data/entries/lidar-photogrammetry/` | Retry `superspl.at/user/megascapes` and browse `jeastaman`'s profile in a real browser. Add individual scenes only if high-craft & distinct from existing 7 SuperSplat entries; otherwise add scene links to `related_urls` on the profile entry. |
+| **`#30DayMapChallenge` & indie showcases** on **X**, **Bluesky**, **TikTok / Instagram**, and **Discord** (2025–2027 MapLibre / deck.gl / Three.js / WebGPU / CesiumJS builds, housing/shadow explorers, Port Lands / Villiers Island transformations). | `interactive-web-maps/`, `digital-twins/`, or `simulations/` | Follow reply threads and video descriptions to find the **canonical live URL or GitHub repo** for `url:`, and save the social post permalink in `provenance.social_posts`. Skip pure screen-recordings with no link, repo, or documented artifact unless it is a major historical/landmark reconstruction. |
+
+**Suggested PR naming:** `add/3dgs-<landmark>`, `add/social-<slug>`, or `update/supersplat-jeastaman-toronto-profile`.
+
+---
+
+### 2. Standalone Open & Public Gaps
+*Confirmed unavailable or unfound as of Dec 2026—high-value bounties if newly released.*
+
+| Observed Gap | Target Folder | How to Hunt & Verify |
+| --- | --- | --- |
+| **Cities: Skylines II** full-Toronto playable map on Paradox Mods (individual building assets are already indexed). | `data/entries/games-virtual-worlds/` | Search Paradox Mods (`mods.paradoxplaza.com`) directly for `Toronto` + filter `Maps`. Verify playable scale, creator, map bounds, and required DLC/mods before adding; skip WIP threads with no download link. |
+| **Assetto Corsa / BeamNG** Gardiner Expressway, Don Valley Parkway, or Lake Shore free-roam tracks. | `data/entries/games-virtual-worlds/` | Check OverTake.gg (formerly RaceDepartment), BeamNG repository, and AC community Discords/YouTube descriptions. Only include publicly downloadable tracks (no pirated rips or Patreon-paywalled unverified teasers). |
+| **Billy Bishop Airport (YTZ)** interactive multi-level indoor terminal / pedestrian-tunnel map or 3D tour. | `data/entries/underground-indoor-transit/` | Check PortsToronto (`portstoronto.com`), Billy Bishop official site, and Mappedin/LocusLabs directories. Keep separate from [`toronto-pearson-interactive-terminal-maps`](../data/entries/underground-indoor-transit/toronto-pearson-interactive-terminal-maps.yaml). |
+| **PATH & downtown office tower indoor data**: no public City GIS/SHP/IMDF vector or 3D CAD dataset for the PATH exists, and individual towers (TD Centre, Brookfield Place, First Canadian Place, Scotia Plaza, Royal Bank Plaza) lack public interactive 3D indoor maps. | `data/entries/underground-indoor-transit/` (or `official-open-data/` for a GIS dataset) | Watch `open.toronto.ca/catalogue/` for any new PATH vector/IMDF/indoor dataset, and check tower tenant portals (e.g., Cadillac Fairview, Brookfield, Oxford) for interactive multi-level maps—do **not** add static PDF copies of the City PATH map. |
+| **Standalone TTC station & historic district browser 3D views**: Bloor-Yonge, Bay Lower, Spadina; The Ward, Sunnyside Amusement Park, Distillery District, Ontario Place/Cinesphere. | `underground-indoor-transit/`, `historical-temporal/`, or `lidar-photogrammetry/` | Retry Sketchfab's Distillery District listing (errored on Dec 2026 browse) and check Sketchfab / museum / university portals. Skip generic single-object street props. |
+| **Open municipal traffic/microsimulation networks**: no downloadable Aimsun, Vissim, or Paramics corridor files (existing entries reflect studies/PDF reports). | `data/entries/simulations/` | Watch GitHub, Zenodo, Borealis, and UTTRI/TMU lab pages for actual downloadable `.inpx`, `.ang`, `.net.xml`, or OD/network archives (distinct from `TorontoSUMONetworks`). |
+| **Public UBEM web portals**: no public CityBES or Enwave-affiliated Toronto urban building energy portal confirmed. | `data/entries/simulations/` | Check City of Toronto Environment & Climate, LBNL CityBES city lists, U of T IBDT, and Enwave announcements for live interactive 3D portals. |
+| **Permanent museum & university physical scale model pages**: ROM, AGO, Gardiner Museum, Harbourfront Centre, Toronto Reference Library, U of T Daniels Faculty, Ookwemin Minising Visitor Centre. | `data/entries/physical-scale-models/` | Only add models that depict **Toronto/GTA architecture or urban fabric** (not non-Toronto historical/ship models). Confirm location, admission (`in-person-free` vs `in-person-ticketed`), and scale directly on an official page. |
+| **Standalone free 3D-print STLs**: **AGO**, **Old City Hall** (full building beyond [`sketchfab-old-city-hall-foliate-head`](../data/entries/lidar-photogrammetry/sketchfab-old-city-hall-foliate-head.yaml)), **Distillery District**, **Scarborough Bluffs**, **Harbourfront**, and **TTC Flexity Outlook** streetcar. | `data/entries/asset-models-3d-printing/` | Search **Printables**, **MakerWorld**, **Thingiverse**, **Thangs**, and **Cults3D** directly. Link the primary model page (never Yeggi/STLFinder/Etsy). Check license & printability; skip trivial keychains/coasters. |
+| **`PROJECT: Old Toronto`** (`dhandlib.org/project-old-toronto/`): review post found, no live app or GitHub URL confirmed. | `data/entries/historical-temporal/` | Check Wayback Machine / Digital Humanities lab links / creator GitHub profiles for either a live deployment or an archivable repo (`access: archived-offline`, `status: archived` if permanently down). |
+
+**Suggested PR naming:** `add/<slug>` (include `verification.notes` flagging account requirements or paywalls).
+
+---
+
+### 3. Institutional, Gated & Vendor-Only Gaps
+*Best for contributors with university library, municipal/consultant, or paid AEC/platform access.*
+
+| Observed Gap | Target Folder | How to Hunt & Verify |
+| --- | --- | --- |
+| **York Region LiDAR & elevation** (consultant-request only; `insights-york.opendata.arcgis.com` contours returned login/unavailable; partially bridged by [`lsrca-2023-dem-50cm`](../data/entries/official-open-data/lsrca-2023-dem-50cm.yaml)). | `data/entries/official-open-data/` | Check York Region Open Data Hub in a logged-out browser for newly opened DEM/contour/building-footprint items. If still request-only, document the exact official request page (`access: academic-request` or `paid-commercial`). |
+| **Halton Region** 3D building sets beyond [`burlington-3d-building-sets`](../data/entries/official-open-data/burlington-3d-building-sets.yaml). | `data/entries/official-open-data/` | Check Oakville, Milton, Halton Hills, and Halton Region Open Data portals for LOD1/LOD2 buildings, LiDAR, or DEM downloads. |
+| **Waterfront Toronto** standalone public GIS / 3D data portal (project showcases like [`waterfront-toronto-quayside-qipr-experience`](../data/entries/historical-temporal/waterfront-toronto-quayside-qipr-experience.yaml) are already indexed). | `data/entries/official-open-data/` | Check `waterfrontoronto.ca` and Open Data portals for downloadable GIS/3D assets (not PDF master-plan renders). |
+| **U of T Borealis direct DOIs** for *Toronto Historical Streetcar Routes (1861–1961)* and *Annexation Boundaries (1834–1967)* (latter partially bridged by [`school-of-cities-toronto-boundary-history`](../data/entries/historical-temporal/school-of-cities-toronto-boundary-history.yaml)). | `data/entries/historical-temporal/` | Search `borealisdata.ca` directly (or via `mdl-data.library.utoronto.ca`) for the exact dataset titles and persistent `doi.org` links; add them as `related_urls` or standalone entries with clear 2D-HGIS notes. |
+| **Ontario Line TA Planning Archive Hub** (`ontario-line-planning-archive-hdr.hub.arcgis.com`): ArcGIS login required for hosted 2022 3D Alignment & Design / Revit items (linked from [`metrolinx-open-data-transit`](../data/entries/official-open-data/metrolinx-open-data-transit.yaml)). | `data/entries/official-open-data/` or `commercial-aec-platforms/` | If you have authorized public-agency access, summarize only publicly shareable metadata (no gated credentials or restricted downloads!) and promote if any item becomes openly downloadable. |
+| **Flybits Living Digital Twin** ([`flybits-living-digital-twin`](../data/entries/digital-twins/flybits-living-digital-twin.yaml)): Oct 20, 2026 article still has no confirmed public live demo URL. | `data/entries/digital-twins/` | Check Flybits' site, LinkedIn, or press releases for a public `demo_url`; if found, add it and upgrade `verification.notes`. |
+| **Commercial vendors without verified Toronto-specific public 3D pages/specs (Dec 2026):** **EagleView Canada**, **Cyclomedia** MMS, **TomTom / HERE** HD Live Map Toronto extents, **Vu.CITY**, **RWDI Orbital Stack** (only Oakville PDF found), **HxGN Content Program** (server errors Dec 2026), **TestFit / Maket / Giraffe / Prevu3D** Toronto project case studies, and landmark-scale **Matterport** tours. | `data/entries/commercial-aec-platforms/` | **Strict rule:** do *not* add generic vendor homepages or "we scan Toronto" service pages. Only add an entry when you have a verified URL documenting **Toronto-specific coverage specs, sample mesh/map extents, or a named Toronto project case study**. |
+| **Confirmed absent product (Dec 2026):** no official **LEGO Architecture Toronto Skyline** set exists (fan MOC indexed in [`lego-toronto-skyline-atoningunifex`](../data/entries/physical-scale-models/lego-toronto-skyline-atoningunifex.yaml)). | `data/entries/physical-scale-models/` | Only add an official set if announced on `lego.com`, with the exact verified set number (never guess LEGO set numbers!). |
+
+---
+
+### 4. Browser-Verification, Freshness & Schema Follow-Ups
+*Best for contributors with a real browser/WebGPU, retry access, or maintainer PRs.*
+
+There are currently **49 entries** that are either `search-snippet` (39), `community-report` (1), or `confidence: medium` (26)—broken down as: `23` `search-snippet/high`, `16` `search-snippet/medium`, `6` `fetched-page/medium`, `3` `github-api/medium`, and `1` `community-report/medium`.
+
+**List all current verification targets dynamically** (never goes stale as PRs merge):
+
+```bash
+python3 -c "
+import glob, yaml
+for p in sorted(glob.glob('data/entries/*/*.yaml')):
+    e = yaml.safe_load(open(p))
+    m, c = e['verification']['method'], e['verification']['confidence']
+    if m in ('search-snippet', 'community-report') or c != 'high':
+        print(f'{p} | {m}/{c} | {e[\"url\"]}')
+"
+```
+
+**Priority manual / browser checks:**
+
+1. **[`oldto-historical-photo-map`](../data/entries/historical-temporal/oldto-historical-photo-map.yaml)** (`community-report/medium`): confirm whether `oldto.org` still resolves in a real browser; if defunct, mark `status: archived` and `access: archived-offline` and point `related_urls` to `sidewalklabs/oldto` / Wayback Machine.
+2. **[`polycam-museum-ttc-station`](../data/entries/lidar-photogrammetry/polycam-museum-ttc-station.yaml)** (`fetched-page/medium`): open in a WebGPU browser or the Polycam app to record creator, capture date, and license metadata.
+3. **[`suplex-3d-multiplex`](../data/entries/simulations/suplex-3d-multiplex.yaml)**: `suplex.andrewli.app` returned HTTP 503 on Dec 29, 2026 UTC with a Fly.io monthly budget pause ("back on the 1st")—re-check live hosting after the 1st of the month and update `demo_url` status notes.
+4. **Unbrowsed / client-rendered / WAF-blocked pages**: open [`city-of-toronto-centreline`](../data/entries/official-open-data/city-of-toronto-centreline.yaml), [`ontario-classified-point-cloud`](../data/entries/official-open-data/ontario-classified-point-cloud.yaml), [`apple-maps-dce-toronto`](../data/entries/interactive-web-maps/apple-maps-dce-toronto.yaml), [`minimississauga`](../data/entries/interactive-web-maps/minimississauga.yaml), [`teranet-imagery-partnership-nearmap`](../data/entries/commercial-aec-platforms/teranet-imagery-partnership-nearmap.yaml), [`hamilton-city-dem`](../data/entries/official-open-data/hamilton-city-dem.yaml), [`mygta-transit-map-3d`](../data/entries/digital-twins/mygta-transit-map-3d.yaml), [`bylaw-dev-toronto-feasibility`](../data/entries/simulations/bylaw-dev-toronto-feasibility.yaml), and WAF-blocked storefronts/journals (**Printables, Thingiverse, Cults3D, Thangs, Rebrickable, ResearchGate, OverTake.gg, Steam Workshop, Flightsim.to, X-Plane Gateway**). Respect anti-scraping terms (do **not** scrape blocked sites in bulk; verify manually in a normal browser). Upgrade `verification.method` to `hands-on-tested` (if interacted with) or `fetched-page`, set `confidence: high`, and update `last_verified` to today's ISO date.
+5. **Bing Maps for Enterprise deprecation**: retires **June 2028** with no current Toronto 3D coverage doc verified; track **Azure Maps** replacement docs before adding an entry.
+6. **Open data header monitoring**: continue monitoring `open.toronto.ca/dataset/3d-massing/` in case the portal `"Retired"` header quirk changes or a successor dataset replaces annual 3D Massing releases.
+7. **Schema taxonomy PR ([`schema/entry.schema.json`](../schema/entry.schema.json))**: `coverage.scope` has no `canada-national` enum value yet. Canada-wide / global-filtered entries ([`canada-noise-map-toronto`](../data/entries/simulations/canada-noise-map-toronto.yaml), [`swmm-canada-toronto`](../data/entries/simulations/swmm-canada-toronto.yaml), [`printables-toronto-tag`](../data/entries/asset-models-3d-printing/printables-toronto-tag.yaml), [`sketchfab-toronto-tag`](../data/entries/asset-models-3d-printing/sketchfab-toronto-tag.yaml), [`cgtrader-toronto-hub`](../data/entries/asset-models-3d-printing/cgtrader-toronto-hub.yaml), [`turbosquid-toronto-hub`](../data/entries/asset-models-3d-printing/turbosquid-toronto-hub.yaml)) currently use `global-with-toronto`. In a dedicated `tooling/add-canada-scope` PR, update `schema/entry.schema.json`, `scripts/build_catalog.py` (`SCOPE_LABELS`), and `docs/TAXONOMY.md` together, then migrate Canada-wide entries (keep global hubs on `global-with-toronto`).
+
+**Suggested PR naming:** `verify/<entry-id>` or `verify/<category>-batch`, and `tooling/add-canada-scope`.
+
+---
+
+### 5. GitHub Deep-Code Gaps
+*Best for contributors running code/topic searches on GitHub, GitLab, or Codeberg.*
+
+| Observed Gap | Target Folder | How to Hunt & Verify |
+| --- | --- | --- |
+| **Open-source Toronto LiDAR processing pipelines**: standalone Blender, PDAL, QGIS, or CloudCompare scripts/workflows for Toronto point clouds beyond [`torontogis-blender-model`](../data/entries/lidar-photogrammetry/torontogis-blender-model.yaml) and `Toronto-3D` ML repos. | `data/entries/lidar-photogrammetry/` | Search `site:github.com toronto (pdal OR cloudcompare OR qgis OR blender) (lidar OR laz OR las)` (plus GitLab/Codeberg) to avoid GitHub Search API's 30 req/min limit. Vet READMEs via `gh api repos/<owner>/<repo>` to confirm actual Toronto data/scripts (not empty coursework or generic tutorials). |
+| **Rhino / Grasshopper / CityEngine Toronto starter kits**: openly licensed parametric urban-design scripts, templates, or rule packages tailored to Toronto datasets. | `data/entries/asset-models-3d-printing/` (or `commercial-aec-platforms/` / `simulations/`) | Search GitHub/Food4Rhino for `toronto` + (`grasshopper` OR `rhino` OR `cityengine` OR `cga`). Verify actual Toronto rule files/3DM/GH scripts exist. |
+| **Substantive new `toronto-3d` repos**: unique WebGPU / deck.gl / MapLibre / CesiumJS builds. | `interactive-web-maps/`, `digital-twins/`, or `games-virtual-worlds/` | Check commits/READMEs before adding: exclude empty stubs, unmodified forks of `mrdoob/slop-newyork` / `johnfewell/slop-toronto`, and single-HTML boilerplate without unique features or data. |
+
+---
+
+## Known Gotchas & False-Positive Traps
+
+Save yourself (and your AI agent) wasted effort—these traps were already encountered and verified in Dec 2026:
+
+| Trap / Alias | Reality |
+| --- | --- |
+| `open.toronto.ca/dataset/*` shows `"Retired"` in extracted text | Portal template quirk affecting *active* daily-refreshed datasets too; do **not** mark `3D Massing` or `Pedestrian Network` as `archived`. |
+| **Ratio.City** "acquired by Autodesk" | False — acquired by **Esri Canada** (effective Jun 16, 2023). |
+| **BuildingTO.ca** vs **BuildTheEarth Canada** | Two **separate** 1:1 Minecraft Toronto projects (`BuildingTO.ca` has interiors & straightened grid; BTE Canada uses modified Dymaxion projection). |
+| **TinyToronto** vs **Tiny Toronto** | Two **separate** projects: Ahmed Nadar (`tinytoronto.ca`) and Ricky Zhang (`toronto.rickyzhang.me`). |
+| **Little Canada** | Rebranded to **Pocket Planet Canada** (`pocketplanet.ca/toronto/`). |
+| `deguzmann/ttc_3d` on GitHub | False positive — Russian text-to-CAD prototype, *not* Toronto Transit Commission. |
+| `prashkan/city-shade-router` on GitHub | Chennai, India pilot; index its Toronto fork `prashkan/city-shade-mapper` instead. |
+| Printmapper "Union Station Area" on Printables | **Denver**, not Toronto. |
+| `data.mississauga.ca/datasets/mississauga::contours-in-3d` | Resolved to an unrelated FTE staffing table on browse. |
+| `cadcd.uwaterloo.ca` | Waterloo Region, not Toronto. |
+| `r/Nerf` | Foam blaster hobby subreddit, not Neural Radiance Fields. |
+| `GrabCAD` "BED TORONTO" | Furniture model, not city/architecture. |
+| **Yeggi / STLFinder / Etsy** | Aggregator/reseller wrappers — always link primary Printables/MakerWorld/Thingiverse/Thangs/Cults3D pages. |
+| **Rebrickable** | Anti-scraping notice — verify manually in a normal browser, do not scrape. |
+| **Generic `slop-newyork` / AI timelapse clones** | Skip AI-image-slideshow timelapses and unmodified forks lacking Toronto-specific data/features. |
+| `Toronto-3D` / `yuto-mms-slam-dataset` licenses | Verify carefully — `yuto-mms-slam-dataset` had conflicting website (CC BY-NC-SA 4.0) vs Zenodo (CC BY 4.0) license metadata, so `license` was intentionally omitted. |

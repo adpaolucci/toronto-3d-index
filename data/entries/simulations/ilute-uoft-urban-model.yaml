@@ -1,0 +1,42 @@
+id: ilute-uoft-urban-model
+name: ILUTE (Integrated Land Use, Transportation, Environment Model)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://www.researchgate.net/publication/226252077_ILUTE_An_Operational_Prototype_of_a_Comprehensive_Microsimulation_Model_of_Urban_Systems
+summary: Multi-year University of Toronto (UTTRI) agent-based microsimulation system modelling the co-evolution
+  of Greater Toronto Area households, families, dwellings, firms, labour and housing markets, auto ownership,
+  and daily travel across road, transit, walk, and cycling networks.
+coverage:
+  scope: gta-gtha
+access: academic-request
+status: research-prototype
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Verified description, components, and authorship via UTTRI, ProQuest, and ResearchGate search
+    snippets; primary UTTRI pages returned HTTP 403 to curl probes.
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Eric J. Miller
+- Paul Salvini
+- UTTRI (University of Toronto)
+related_urls:
+- label: Eric J. Miller Profile (UTTRI)
+  url: https://uttri.utoronto.ca/people/eric-j-miller/
+- label: UTTRI ILUTE Archive
+  url: https://uttri.utoronto.ca/tag/ilute-integrated-land-use/
+tags:
+- urban-growth
+- land-use
+- agent-based
+- housing
+- transport
+- academic
+notes: Simulates non-equilibrium urban dynamics (e.g., auctioned owner-occupied housing sales, construction
+  lags) at the individual person, household, dwelling, and firm level.

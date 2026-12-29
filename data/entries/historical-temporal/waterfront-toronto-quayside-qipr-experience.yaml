@@ -1,0 +1,33 @@
+id: waterfront-toronto-quayside-qipr-experience
+name: Quayside Infrastructure & Public Realm (QIPR) Interactive Experience
+category: historical-temporal
+entry_type:
+- web-app
+- video-timelapse
+url: https://www.waterfrontoronto.ca/qipr-experience/
+summary: Official Waterfront Toronto interactive 3D-rendered aerial animation illustrating the transformation of Toronto's 12-acre eastern waterfront Quayside site, Parliament Slip lakefill, Queens Quay East extension, Keating Channel Pedestrian Bridge, and future Phases 1–2 connecting to Ookwemin Minising.
+coverage:
+  scope: waterfront-portlands
+  area_notes: Bonnycastle St to Victory Soya Mills Silos, Parliament Slip, Queens Quay East, Keating Channel, and Biidaasige Park / Ookwemin Minising.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Waterfront Toronto interactive experience page and descriptive transcript fetched directly confirming chapters, hotspots, and accessibility features.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Waterfront Toronto
+- West 8 / DTAH / WSP / MinoKamik Collective (public realm design credits)
+tags:
+- waterfront
+- quayside
+- port-lands
+- future-skyline
+- animation
+- lakefill
+notes: Interactive chaptered 3D aerial sweep with hotspots, before/after transitions, keyboard navigation, closed captions, and PDF transcript; conceptual renderings subject to change.

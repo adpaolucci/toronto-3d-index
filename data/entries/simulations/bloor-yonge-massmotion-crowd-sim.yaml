@@ -1,0 +1,45 @@
+id: bloor-yonge-massmotion-crowd-sim
+name: Bloor–Yonge Subway Interchange Crowd Simulation (MassMotion, 2014)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://www.researchgate.net/publication/280239546_Using_Simulation_to_Analyze_Crowd_Congestion_and_Mitigation_at_Canadian_Subway_Interchanges_Case_of_Bloor-Yonge_Station_Toronto_Ontario
+summary: 3D microscopic pedestrian simulation of the TTC's three-level Bloor–Yonge subway interchange
+  built in Oasys MassMotion from field measurements (July 2011) to test 25 train-arrival offset patterns
+  and congestion mitigation strategies during morning peak demand.
+coverage:
+  scope: landmark-site
+  area_notes: TTC Bloor–Yonge Station (Line 1 / Line 2 interchange, 3 levels).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched ResearchGate public full-text preview (Transp. Res. Record 2417(1):27–36; DOI 10.3141/2417-04).
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- David King
+- Siva Srikukenthiran
+- Amer Shalaby
+- University of Toronto
+year_published: 2014
+tech_stack:
+- Oasys MassMotion
+- CAD
+key_metrics: 25 train-arrival offset scenarios across 8:00–8:30 a.m. (~25,000 peak-hour commuters); adjusting
+  arrival patterns cut experienced congestion by up to 63%.
+tags:
+- crowd-simulation
+- pedestrian
+- ttc
+- subway
+- bloor-yonge
+- massmotion
+- academic
+notes: Calibrated to within 10% of observed stair/escalator flows from July 19–21, 2011 manual counts;
+  includes the southbound platform morning crowd-control barrier installed in 2009.

@@ -1,0 +1,30 @@
+id: cities-skylines-cn-tower-complex
+name: 'Cities: Skylines — CN Tower Complex (REV0)'
+category: games-virtual-worlds
+entry_type:
+- game-world
+url: https://steamcommunity.com/sharedfiles/filedetails/?id=855084981
+summary: 'Steam Workshop Level 5 unique building recreation of the CN Tower and surrounding base complex
+  by REV0 for Cities: Skylines I (unique props included).'
+coverage:
+  scope: landmark-site
+  area_notes: CN Tower base complex (290 Bremner Blvd).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Direct Steam page fetch failed; title, creator (REV0), and stats confirmed from search snippets.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- REV0
+tags:
+- cities-skylines
+- steam-workshop
+- cn-tower
+- landmark
+notes: 'Requires Cities: Skylines; creator notes Anarchy mod may be needed for placement.'

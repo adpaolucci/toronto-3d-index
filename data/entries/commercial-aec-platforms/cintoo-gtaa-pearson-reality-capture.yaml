@@ -1,0 +1,57 @@
+id: cintoo-gtaa-pearson-reality-capture
+name: GTAA / Toronto Pearson International Airport — Cintoo Reality Capture
+category: commercial-aec-platforms
+entry_type:
+- point-cloud
+- platform
+- digital-twin
+url: https://cintoo.com/en/customers/leveraging-reality-capture-3d-models-in-airport-workflows
+summary: Enterprise browser-based reality capture and scan-to-BIM platform used by
+  the Greater Toronto Airports Authority (GTAA) since 2019 to manage 10,000 laser scans
+  for Toronto Pearson International Airport, compressing point clouds into 3D meshes
+  for scan-vs-BIM QA/QC.
+coverage:
+  scope: landmark-site
+  area_notes: Toronto Pearson International Airport (YYZ), Mississauga / GTA.
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified directly on Cintoo airport workflows customer case study page (June
+    2025).
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Greater Toronto Airports Authority (GTAA)
+- Cintoo
+year_published: 2019
+last_updated: '2025-06-15'
+related_urls:
+- label: GTAA 2026 Airport Construction Code v11.1 PDF (BIM Mandate)
+  url: https://cdn.torontopearson.com/-/media/project/pearson/content/operators-at-pearson/construction/pdfs/airport-construction-code-v11.pdf?rev=48477f2a3ca44276b4be5420293b8ebc&modified=20260211231512
+formats:
+- RVT
+- NWD
+- NWC
+- DWG
+- IFC
+tech_stack:
+- Cintoo Cloud
+- Point Cloud to 3D Mesh
+- Autodesk Construction Cloud
+key_metrics: Client since 2019 managing 10,000 laser scans at Toronto Pearson; Cintoo
+  compresses point clouds 10-20x into streaming web meshes.
+tags:
+- pearson-airport
+- gtaa
+- yyz
+- reality-capture
+- scan-to-bim
+- point-cloud
+- digital-twin
+notes: Internal airport engineering/asset-management platform; not publicly browsable.
+  SOC 2 Type 2 and ISO 27001 certified platform.

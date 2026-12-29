@@ -1,0 +1,40 @@
+id: sketchfab-ontario-science-centre
+name: Ontario Science Centre 3D Photogrammetry Capture (Shaded.Lenz)
+category: lidar-photogrammetry
+entry_type:
+- mesh-model
+- web-app
+url: https://sketchfab.com/3d-models/2021-08-10-ontario-science-centre-mq-cef489f0f37e46a7bca2284514778e72
+summary: Pre-closure August 2021 Agisoft Metashape 3D photogrammetry capture of Toronto's iconic
+  Ontario Science Centre in Flemingdon Park (along the Don River ravine), published on Sketchfab by
+  Shaded.Lenz / M.Alex Eng.
+coverage:
+  scope: landmark-site
+  area_notes: Ontario Science Centre site, Don Mills Rd & Eglinton Ave E, North York, Toronto.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Shaded.Lenz / M.Alex Eng
+year_published: 2021
+last_updated: '2021-08-12'
+tech_stack:
+- Agisoft Metashape
+- Sketchfab
+key_metrics: 375k triangles, 189.2k vertices; 299 views.
+tags:
+- photogrammetry
+- metashape
+- ontario-science-centre
+- architecture
+- heritage
+- sketchfab
+notes: Viewable in browser on Sketchfab; no download button or Creative Commons license displayed on
+  the fetched page. Captures the museum prior to its subsequent closure.

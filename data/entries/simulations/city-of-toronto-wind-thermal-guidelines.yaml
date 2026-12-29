@@ -1,0 +1,47 @@
+id: city-of-toronto-wind-thermal-guidelines
+name: City of Toronto Pedestrian-Level Wind & Thermal Comfort Guidelines
+category: simulations
+entry_type:
+- research-paper
+url: https://www.toronto.ca/city-government/planning-development/application-forms-fees/building-toronto-together-a-development-guide/application-support-material-terms-of-reference/
+summary: Official City of Toronto City Planning Terms of Reference and technical guidelines governing
+  mandatory Pedestrian-Level Wind (CFD/wind tunnel), Sun/Shadow, Air Quality & Odour, Aeronautical, and
+  2025 outdoor Thermal Comfort (UTCI) studies for development applications and public realm planning.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched Terms of Reference portal page via google:browse and confirmed HTTP 200 on the portal
+    and all three linked PDF documents (Wind ToR Guide 2022, Thermal Comfort Guidelines 2025 Part 1,
+    Council Report 2025).
+provenance:
+  discovered_via: web-search
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- City of Toronto — City Planning
+year_published: '2022-2025'
+last_updated: '2026-12-08'
+related_urls:
+- label: Pedestrian Level Wind Study ToR Guide (PDF, 2022)
+  url: https://www.toronto.ca/wp-content/uploads/2022/03/8f9c-CityPlanning-ToR-Wind-Guide.pdf
+- label: Thermal Comfort Guidelines 2025 Part 1 (PDF)
+  url: https://www.toronto.ca/wp-content/uploads/2025/03/97c5-CityPlanning-Thermal-Comfort-Guidelines-2025-Part-1.pdf
+- label: Thermal Comfort Guidelines Council Report (PDF, 2025)
+  url: https://www.toronto.ca/legdocs/mmis/2025/ph/bgrd/backgroundfile-252013.pdf
+formats:
+- PDF
+tags:
+- wind
+- shadows
+- thermal-comfort
+- utci
+- guidelines
+- municipal
+notes: Updates Toronto's 1990 "Sun, Wind, and Pedestrian Comfort" study. Sets standardized meteorological
+  data sources (Pearson/Billy Bishop), comfort/safety criteria, Sun/Shadow Study rules (effective June
+  1, 2022), and Air Quality & Odour / Aeronautical Terms of Reference.

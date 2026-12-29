@@ -16,8 +16,8 @@ last_verified: '2026-12-28'
 verification:
   method: fetched-page
   confidence: high
-  notes: Verified project write-up and measured specs from Flybits article published Oct 20, 2026; public
-    live URL of the interactive twin itself was not linked inside the article text.
+  notes: Re-verified Oct 20, 2026 Flybits article on Dec 28, 2026; no public live URL of the interactive
+    twin is linked on the article page (only LinkedIn/YouTube video links).
 provenance:
   discovered_via: web-search
   added_by: antigravity-agent
@@ -27,6 +27,9 @@ creators:
 - Hossein Rahnama
 year_published: 2026
 last_updated: '2026-10-20'
+related_urls:
+- label: Flybits Lab Initiatives & Results
+  url: https://flybits.com/lab-results.html
 data_sources:
 - OpenStreetMap
 - City of Toronto open geographic data

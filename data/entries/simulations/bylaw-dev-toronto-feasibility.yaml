@@ -1,0 +1,38 @@
+id: bylaw-dev-toronto-feasibility
+name: bylaw.dev (Toronto By-law 569-2013 Feasibility & 2.5D Envelope Sandbox)
+category: simulations
+entry_type:
+- web-app
+- simulation
+- platform
+url: https://bylawapp.ca/
+summary: Commercial Toronto zoning feasibility platform featuring an interactive WebGL 2.5D massing and
+  By-law 569-2013 setback/FSI yield sandbox, parcel assembly calculator, Committee of Adjustment minor
+  variance auditor, and automated PDF feasibility flyer exports.
+coverage:
+  scope: city-of-toronto
+access: paid-commercial
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: medium
+  notes: Fetched marketing/pilot landing page (HTTP 200); interactive full CAD engine and CoA auditor
+    require login or paid trial and were not tested hands-on.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- bylaw.dev
+tech_stack:
+- WebGL
+tags:
+- zoning
+- feasibility
+- housing
+- massing
+- commercial
+notes: Advertised as a capped Toronto pilot (50 licenses) with Starter ($799/mo billed annually) and
+  Professional ($1,999/mo billed annually) tiers. Distinct from ratio.city (commercial-aec-platforms)
+  and open-source Suplex (suplex-3d-multiplex).

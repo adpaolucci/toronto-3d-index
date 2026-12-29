@@ -1,0 +1,50 @@
+id: wsp-toronto-york-water-digital-twin
+name: Fast Digital Twin of Water Systems — Toronto and York Region (WSP)
+category: commercial-aec-platforms
+entry_type:
+- digital-twin
+- simulation
+url: https://www.wsp.com/en-ca/projects/fast-digital-twin-of-water-systems-for-city-of-toronto-and-york-region
+summary: Calibrated transient hydraulic digital twin of Toronto Water and York Region's
+  transmission network built by WSP (with HydraTek) using Bentley HAMMER to simulate
+  water-hammer shocks, power failures, and cumulative pipe wear in near real time.
+coverage:
+  scope: gta-gtha
+  area_notes: Covers City of Toronto and York Region water transmission systems (~2,400
+    km2) north from Lake Ontario.
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+  notes: WSP page body was truncated on browse; key facts confirmed verbatim via search
+    snippets of both the WSP project page and March 2021 Q&A insight article.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- WSP
+- HydraTek
+- Toronto Water
+year_published: 2021
+last_updated: '2021-03-17'
+related_urls:
+- label: WSP Water Digital Twin Q&A (Mar 2021)
+  url: https://www.wsp.com/en-ca/insights/digital-twin-your-essential-partner-in-water-management
+tech_stack:
+- Bentley HAMMER
+- SCADA
+- IoT Pressure Sensors
+key_metrics: Largest transient model built in Bentley HAMMER; serves ~4M residents
+  across 2,400 km2; 300+ emergency scenarios calibrated with 1/100 s pressure sensors.
+tags:
+- water-infrastructure
+- digital-twin
+- hydraulic-modeling
+- york-region
+- bentley
+notes: Operational engineering twin maintained in-house by Toronto Water and York
+  Region hydraulic engineers (not a public 3D viewer). Listed as part of Toronto Water's
+  broader system supplying 7.3 million residents.

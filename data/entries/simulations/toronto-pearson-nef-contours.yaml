@@ -1,0 +1,46 @@
+id: toronto-pearson-nef-contours
+name: Toronto Pearson Airport NEF Noise Contours & Flight Tracking
+category: simulations
+entry_type:
+- dataset
+- simulation
+- web-app
+url: https://www.torontopearson.com/en/community/noise-management/noise-management-program/land-use-planning
+summary: Transport Canada Noise Exposure Forecast (NEF) cumulative aircraft noise contour model (25,
+  30, 35, and 40 NEF) and Airport Operating Area (AOA) surrounding Toronto Pearson International Airport,
+  paired with WebTrak flight tracking, InsightFull portal, and noise monitoring reports.
+coverage:
+  scope: gta-gtha
+  area_notes: Airport Operating Area spanning Toronto, Mississauga, Brampton, and Region of Peel.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched Pearson Land Use Planning and Resources & Reports pages verifying NEF contour levels,
+    municipal Official Plan integration, WebTrak, and InsightFull links.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Greater Toronto Airports Authority (GTAA)
+- Transport Canada
+related_urls:
+- label: Noise Resources, AOA/NEF PDF & WebTrak
+  url: https://www.torontopearson.com/en/community/noise-management/resources-reports
+- label: Noise Monitoring Terminals
+  url: https://www.torontopearson.com/en/community/noise-management/noise-management-program/noise-management-office/noise-monitoring
+formats:
+- PDF
+key_metrics: Models 25, 30, 35, and 40 NEF contours; annual noise management statistical reports archived
+  from 2003 through 2025.
+tags:
+- noise
+- aircraft
+- nef
+- pearson-airport
+- land-use
+notes: NEF models cumulative long-term noise annoyance based on forecasted flights (loudness, frequency,
+  duration, time of day), not individual flight decibel readings.

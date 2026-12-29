@@ -4,16 +4,16 @@ category: underground-indoor-transit
 entry_type:
 - platform
 url: https://pathmap.ca/
-summary: Mobile/web wayfinding app for downtown Toronto's underground PATH network offering destination
-  search, saved places, and 360° panoramic turn previews.
+summary: Mobile wayfinding app for downtown Toronto's underground PATH network (iOS and Android) offering destination search, saved favourites, walking route maps between buildings and Union Station concourses, and 360° corridor panoramas with directional turn markers.
 coverage:
   scope: downtown-core
 access: freemium
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
-  confidence: medium
+  method: fetched-page
+  confidence: high
+  notes: Official landing page fetched directly; confirms App Store and Google Play distribution and 360° turn previews.
 provenance:
   discovered_via: web-search
   added_by: antigravity-agent
@@ -23,3 +23,6 @@ tags:
 - underground
 - 360-panorama
 - ios
+- android
+- wayfinding
+notes: Distinct from pathmap.to (Mappedin's multi-level web map).

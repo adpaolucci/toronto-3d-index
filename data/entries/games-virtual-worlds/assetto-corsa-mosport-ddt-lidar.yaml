@@ -1,0 +1,39 @@
+id: assetto-corsa-mosport-ddt-lidar
+name: Assetto Corsa — Mosport DDT (CTMP Driver Development Track, LiDAR)
+category: games-virtual-worlds
+entry_type:
+- game-world
+- simulation
+url: https://www.overtake.gg/downloads/mosport-d-d-t-ctmp-d-d-t.50332/
+summary: Aerial-LiDAR-built Assetto Corsa model of the 2.88 km Driver Development Track at Canadian Tire
+  Motorsport Park (Mosport) near Bowmanville, commissioned and publicly released by Toronto's RCLUB.
+coverage:
+  scope: gta-gtha
+  area_notes: Canadian Tire Motorsport Park DDT, Bowmanville (~75 km east of Toronto, east edge of GTA/Durham
+    commuter shed).
+access: free-account
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Johnr777
+- RCLUB Toronto
+year_published: 2022
+last_updated: '2022-04-24'
+data_sources:
+- 2021 aerial LiDAR
+key_metrics: v0.95; 2.88 km layout; 220.4 MB; 6,997 downloads; 5.00/5 across 26 ratings as of Dec 2026.
+tags:
+- assetto-corsa
+- racing-sim
+- mosport
+- ctmp
+- lidar
+notes: GTA-adjacent (~75 km east of downtown Toronto). Requires free OverTake.gg login; no modifications
+  or conversions without author permission.

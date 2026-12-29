@@ -1,0 +1,46 @@
+id: metrolinx-open-data-transit
+name: Metrolinx Open Data (GTFS, Rapid Transit GIS & Engineering)
+category: official-open-data
+entry_type:
+- dataset
+- platform
+url: https://www.metrolinx.com/en/about-us/open-data
+summary: Official Metrolinx open data portal publishing GO Transit and UP Express GTFS feeds, Frequent
+  Rapid Transit Network GIS shapefiles (2020–2023, existing and planned 2041 lines/stations), GO Rail
+  parking stats, GO API registration, and public engineering references backing GTA 3D transit twins.
+coverage:
+  scope: gta-gtha
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Metrolinx
+related_urls:
+- label: Ontario Line 3D Underground Mapping Feature
+  url: https://www.metrolinx.com/en/discover/Mapping-Torontos-underground-in-3D-to-plan-the-Ontario-Line
+- label: Ontario Line TA Planning Archive (ArcGIS Hub, Login-Gated)
+  url: https://ontario-line-planning-archive-hdr.hub.arcgis.com/
+license: Open Government Licence – Ontario – Metrolinx
+formats:
+- GTFS
+- SHP
+- CSV
+- API
+tags:
+- metrolinx
+- go-transit
+- up-express
+- ontario-line
+- gtfs
+- transit
+- gis
+notes: GO API requires free account registration. The related Ontario Line TA Planning Archive Hub
+  lists 3D Alignment & Design and 3D Revit updates from 2022 but prompts for ArcGIS login to access
+  hosted content.

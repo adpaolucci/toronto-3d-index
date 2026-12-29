@@ -1,0 +1,39 @@
+id: printables-city-hall-nps
+name: Toronto City Hall & Nathan Phillips Square (Printables)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://www.printables.com/model/1512147-toronto-city-hall-nathan-phillips-square
+summary: 3D-printable block model of Toronto New City Hall and the Nathan Phillips Square skating rink
+  extracted from the City of Toronto 3D Massing archive and simplified for FDM printing.
+coverage:
+  scope: landmark-site
+  area_notes: Toronto City Hall and Nathan Phillips Square (100 Queen St W).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Jailenmo
+year_published: 2025
+last_updated: '2025-12-11'
+license: CC BY-SA 4.0
+formats:
+- STL
+data_sources:
+- City of Toronto 3D Massing
+key_metrics: 2 files; 40 downloads, 154 views as of Dec 2026.
+tags:
+- 3d-print
+- printables
+- city-hall
+- nathan-phillips-square
+- 3d-massing
+notes: Creator recommends tree supports for finer architectural overhangs.

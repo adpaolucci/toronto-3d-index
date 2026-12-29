@@ -1,0 +1,39 @@
+id: cities-skylines-2-toronto-townhouses
+name: 'Cities: Skylines II — Toronto Townhouses & Main Streets Pack'
+category: games-virtual-worlds
+entry_type:
+- game-world
+url: https://mods.paradoxplaza.com/mods/161230/Any
+summary: Growable Paradox Mods building pack recreating Toronto's iconic residential and mixed-use streetscapes
+  across four custom zones (Victorian Rows, Modern Towns, Main Streets, Big Houses) plus five signature
+  estates inspired by Cabbagetown, Riverdale, the Annex, Bloor/Queen, Rosedale, and Bridle Path.
+coverage:
+  scope: old-toronto
+  area_notes: Architectural styles spanning Cabbagetown, Riverdale, Leslieville, Annex, Rosedale, Bloor/Queen,
+    Forest Hill, and Bridle Path.
+access: free-account
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- crispyzeltron
+year_published: 2026
+last_updated: '2026-10-16'
+tech_stack:
+- Blender
+key_metrics: 44 designs (690 buildings, levels 1–5) + 5 estates; 112.89 MB; 32,489 subscribers, 424 likes
+  as of Dec 2026.
+tags:
+- cities-skylines-2
+- paradox-mods
+- architecture
+- townhouses
+- victorian
+notes: 'Creator explicitly notes assets were ''Created using Claude in Blender''; requires Paradox account
+  and Cities: Skylines II (no DLC required).'

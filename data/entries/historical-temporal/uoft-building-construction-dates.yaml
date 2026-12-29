@@ -1,0 +1,39 @@
+id: uoft-building-construction-dates
+name: Toronto Building Construction Dates (Pre-1901–2003)
+category: historical-temporal
+entry_type:
+- dataset
+url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/UCAWTY
+summary: Parcel-level historical GIS shapefile from U of T Map & Data Library joining building construction-era dates from a 2003 City of Toronto PDF map onto 2021 Toronto property parcel boundaries, useful for dating 3D city massing extrusions.
+coverage:
+  scope: city-of-toronto
+  area_notes: Bounding box -79.639 to -79.113 W, 43.580 to 43.855 N (City of Toronto parcel boundaries).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Borealis Dataverse dataset page fetched directly confirming DOI, CC BY-NC 4.0 license, file size, and disclaimer.
+provenance:
+  discovered_via: academic
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Marcel Fortin (University of Toronto)
+year_published: 2022
+last_updated: '2022-04-27'
+license: CC-BY-NC-4.0
+formats:
+- SHP
+data_sources:
+- City of Toronto Building Construction Date Map PDF (2003)
+- Toronto Parcels (2021)
+key_metrics: Version 1.1; 79.2 MB shapefile ZIP; 466 downloads observed Dec 2026.
+tags:
+- historical-gis
+- building-ages
+- parcels
+- utoronto
+- borealis
+notes: Not an official City of Toronto dataset; publisher explicitly cautions it is for reference, teaching, and consultation only (not official analysis). Non-commercial CC BY-NC 4.0 license.

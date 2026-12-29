@@ -1,0 +1,36 @@
+id: thingiverse-mosaic-toronto-cn-tower
+name: City of Toronto / CN Tower (Mosaic Manufacturing)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://www.thingiverse.com/thing:5856836
+summary: Multi-part 3D-printable downtown Toronto landmark kit—including the CN Tower and City Hall—published
+  on Thingiverse by Toronto-headquartered 3D printer manufacturer Mosaic Manufacturing.
+coverage:
+  scope: downtown-core
+  area_notes: Downtown Toronto landmarks including CN Tower and City Hall.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- MosaicManufacturing
+year_published: 2023
+last_updated: '2023-02-15'
+license: CC BY
+formats:
+- STL
+key_metrics: 8 files; CC BY license.
+tags:
+- 3d-print
+- thingiverse
+- cn-tower
+- city-hall
+- mosaic

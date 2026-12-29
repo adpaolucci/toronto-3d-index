@@ -5,9 +5,9 @@ entry_type:
 - simulation
 - research-paper
 url: https://web.cs.toronto.edu/news-events/news/envisioning-climate-futures
-summary: Interdisciplinary University of Toronto & OCAD research project converting hydraulic flood models
-  into 3D visualizations comparing climate action vs inaction, including the reconstructed Don River mouth
-  / Port Lands in Toronto and Little Etobicoke Creek.
+summary: Interdisciplinary University of Toronto and multi-institution research project converting hydraulic
+  flood models into 3D visualizations comparing climate action vs inaction, including the reconstructed
+  Don River mouth / Port Lands in Toronto and Little Etobicoke Creek in Mississauga.
 coverage:
   scope: waterfront-portlands
   area_notes: Port Lands / Don River mouth in Toronto and Little Etobicoke Creek in Mississauga.
@@ -17,6 +17,7 @@ last_verified: '2026-12-28'
 verification:
   method: fetched-page
   confidence: high
+  notes: Re-verified U of T CS article and linked U of T News / Arts & Science coverage.
 provenance:
   discovered_via: academic
   added_by: antigravity-agent
@@ -27,12 +28,24 @@ creators:
 - Steve Engels
 - Karan Singh
 - John Danahy
-- U of T / OCAD
+- University of Toronto
+- OCAD University
+- University of Prince Edward Island (Climate Smart Lab)
+- Vancouver Island University
+- Canadian Forest Service
 year_published: 2026
 last_updated: '2026-04-21'
+related_urls:
+- label: U of T News Coverage
+  url: https://www.utoronto.ca/news/what-will-future-without-climate-action-look-these-researchers-can-show-you
+- label: U of T Faculty of Arts & Science Article
+  url: https://www.artsci.utoronto.ca/news/researchers-visualizations-demonstrate-future-climate-action-or-inaction
 tags:
 - flood-modeling
 - climate
 - port-lands
 - don-river
 - visualization
+notes: Recreates and visualizes 2013 and 2024 major flood events on Little Etobicoke Creek (showing both
+  a new channel and new bridge are needed) and models the reconstructed Don River mouth. Expanding to
+  the 2016 Fort McMurray wildfire and coastal flooding scenarios.

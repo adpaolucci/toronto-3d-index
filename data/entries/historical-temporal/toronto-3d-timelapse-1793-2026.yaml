@@ -4,27 +4,40 @@ category: historical-temporal
 entry_type:
 - video-timelapse
 url: https://www.youtube.com/watch?v=cJkSuqSgxto
-summary: YouTube 3D urban-evolution timelapse animating Toronto from 1793 to 2026 using OpenStreetMap
-  and U of T's Historical Hydrography of Toronto (1802–1886).
+summary: Data-driven 3D urban-evolution timelapse animating 233 years of Toronto (1793–2026) in Blender from OpenStreetMap, U of T historical hydrography and Don Valley mapping GIS datasets, historic maps (1818–1924), City aerial photos, and EU GHSL satellite grids.
 coverage:
   scope: old-toronto
+  area_notes: Covers early York, harbour fills, Eastern Gap, Port Lands, Leslie Street Spit, and the Don River's new mouth.
 access: free-open
 status: static-snapshot
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
-  confidence: medium
+  method: fetched-page
+  confidence: high
+  notes: YouTube video page metadata, chapters, and source citations fetched directly (~160K views observed Dec 2026).
 provenance:
   discovered_via: youtube
   added_by: antigravity-agent
   added_date: '2026-12-28'
+creators:
+- DataShark (@datasharkyt)
 year_published: 2026
 last_updated: '2026-11-22'
+tech_stack:
+- Blender
 data_sources:
 - OpenStreetMap
 - Historical Hydrography of Toronto 1802–1886 (U of T)
+- Don Valley Historical Mapping Project (U of T)
+- City of Toronto aerial photographs (1931–2025) and georeferenced historical maps
+- EU GHSL (European Commission JRC)
+- AWS Terrain Tiles
+key_metrics: 10:01 duration; 233-year span (1793–2026); ~160K views and 869 likes observed Dec 2026.
 tags:
 - timelapse
 - youtube
 - history
 - hydrography
+- blender
+- port-lands
+notes: Custom Blender models placed at real coordinates for CN Tower, SkyDome, Fort York, and Gibraltar Point Lighthouse; description states no AI image or video generator was used.

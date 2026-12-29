@@ -1,0 +1,35 @@
+id: sidewalk-toronto-307-model
+name: A Day in the Life — Sidewalk Toronto 307 Scale Model
+category: physical-scale-models
+entry_type:
+- physical-model
+url: https://www.dailytouslesjours.com/en/work/a-day-in-life
+summary: Large-scale interactive wooden physical model commissioned by Sidewalk Labs and Waterfront Toronto for the 307 workspace's 2019 Toronto Tomorrow exhibition, integrating 18 screens and 300+ miniature figurines to illustrate proposed Quayside mass-timber buildings and urban infrastructure.
+coverage:
+  scope: waterfront-portlands
+  area_notes: Proposed Quayside neighbourhood along Toronto's eastern waterfront (307 workspace exhibition).
+access: archived-offline
+status: archived
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Designer portfolio page (Daily tous les jours) fetched directly confirming 2019 Toronto Tomorrow context, 18 screens, 300+ figurines, and Sidewalk Labs/Waterfront Toronto commission.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Daily tous les jours
+- Sidewalk Labs
+- Waterfront Toronto
+year_published: 2019
+key_metrics: 18 integrated digital screens; 300+ miniature human figurines.
+tags:
+- sidewalk-labs
+- quayside
+- waterfront
+- physical-model
+- exhibition
+- archived
+notes: Historical exhibition artifact from the cancelled Sidewalk Toronto project (Sidewalk Labs withdrew in May 2020); no longer publicly displayed at 307.

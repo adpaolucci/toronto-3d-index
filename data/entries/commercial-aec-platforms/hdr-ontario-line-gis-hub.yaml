@@ -1,0 +1,51 @@
+id: hdr-ontario-line-gis-hub
+name: Ontario Line GIS Hub (HDR / Esri Digital Twin)
+category: commercial-aec-platforms
+entry_type:
+- digital-twin
+- web-app
+- platform
+url: https://www.hdrinc.com/ca/insights/decade-data-driven-transformation-process-practice-interface-data-design
+summary: Web-based 3D GIS digital twin built by HDR on Esri ArcGIS integrating 16 km
+  of detailed point cloud scans, reality mesh, 2D CAD, 3D BIM models, stations, utilities,
+  and adjacent Toronto buildings for Metrolinx's Ontario Line subway.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: 16 km Ontario Line corridor and 15 proposed stations across Toronto.
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via HDR insights article (Sept 2023) and HDR Ontario Line portfolio
+    listing the 2022 Esri Special Achievement in GIS Award.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- HDR
+- Esri
+year_published: 2022
+last_updated: '2023-09-15'
+related_urls:
+- label: HDR Ontario Line Subway Portfolio
+  url: https://www.hdrinc.com/ca/portfolio/ontario-line-subway
+tech_stack:
+- Esri ArcGIS
+- BIM
+- CAD
+- Reality Mesh
+key_metrics: 16 km corridor with 16 km of point cloud scans across 15 proposed stations;
+  recipient of 2022 Esri Special Achievement in GIS (SAG) Award.
+tags:
+- ontario-line
+- metrolinx
+- esri
+- geobim
+- point-cloud
+- digital-twin
+notes: Distinct Esri-based 3D spatial hub complementing the Bentley ProjectWise/iTwin/SYNCHRO
+  engineering delivery stack used by the Ontario Line technical advisor JV. Internal/stakeholder
+  platform rather than a public viewer.

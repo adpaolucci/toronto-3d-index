@@ -1,0 +1,38 @@
+id: cities-skylines-ttc-srt-icts-mk1
+name: 'Cities: Skylines — TTC SRT UTDC ICTS MK1 (Line 3 Train)'
+category: games-virtual-worlds
+entry_type:
+- game-world
+url: https://steamcommunity.com/sharedfiles/filedetails/?id=2538509030
+summary: '8-car Blender-modeled Cities: Skylines metro asset recreating the Toronto Transit Commission''s
+  original UTDC ICTS MK1 rolling stock from the Scarborough RT (Line 3), with custom sounds and directional
+  lighting via Vehicle Effects.'
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: TTC Line 3 Scarborough RT rolling stock (pre-2017 livery).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Aminushki
+year_published: 2021
+last_updated: '2021-07-05'
+tech_stack:
+- Blender
+- GIMP
+key_metrics: 5.722 MB; 336 subscribers, 38 favorites; 296 passenger capacity.
+tags:
+- cities-skylines
+- steam-workshop
+- ttc
+- scarborough-rt
+- metro
+notes: Requires Harmony, Vehicle Effects, and Extra Vehicle Effects mods for sounds/lighting. Line 3 SRT
+  permanently closed in real life in 2023.

@@ -6,16 +6,22 @@ entry_type:
 - mesh-model
 - platform
 url: https://vexceldata.com/products/3d-cities/
-summary: Commercial aerial photogrammetry 3D mesh city model of Toronto packaged in the OGC 3D Tiles Community
-  Standard for digital twins, urban planning, and simulation.
+summary: Commercial aerial photogrammetry 3D textured mesh city model of Toronto and
+  60+ global metro areas, packaged in Cesium OGC 3D Tiles 1.1 for digital twins, urban
+  planning, telecom line-of-sight, and simulation workflows.
 coverage:
   scope: gta-gtha
+  area_notes: Toronto is explicitly listed in Vexcel's 3D Cities catalog; Canada Urban
+    Area aerial collection covers greater Toronto alongside Vancouver, Montreal, Calgary,
+    Edmonton, Winnipeg, and Ottawa.
 access: paid-commercial
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
+  notes: Verified specs and explicit Toronto listing directly on vexceldata.com/products/3d-cities/
+    and vexceldata.com/countries/canada/.
 provenance:
   discovered_via: web-search
   added_by: antigravity-agent
@@ -28,8 +34,13 @@ related_urls:
   url: https://vexceldata.com/countries/canada/
 formats:
 - 3D Tiles
+key_metrics: Textured mesh in Cesium 3D Tiles 1.1; 7.5 cm imagery resolution; 15 cm
+  RMSE (x/y/z); 60+ cities covering 62,000+ km2 globally.
 tags:
 - aerial-imagery
 - commercial
 - 3d-tiles
 - photogrammetry
+- textured-mesh
+notes: Delivered on-prem; complemented in Canada by Vexcel 7.5 cm TrueOrtho, 4-direction
+  Oblique imagery, Multispectral/CIR, and Elevate Digital Surface Models (DSM).

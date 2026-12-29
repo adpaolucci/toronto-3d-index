@@ -1,0 +1,38 @@
+id: durham-region-contours-2021
+name: Durham Region Contours 2021
+category: official-open-data
+entry_type:
+- dataset
+url: https://opendata.durham.ca/datasets/b97dea246de8481c9bfb3eb1b20176ee
+summary: Polyline ZM 3D elevation contour dataset covering all of Durham Region (Pickering, Ajax, Whitby,
+  Oshawa, Clarington, Uxbridge, Scugog, Brock) immediately east of Toronto, produced by First Base
+  Solutions.
+coverage:
+  scope: gta-gtha
+  area_notes: Regional Municipality of Durham (eastern GTA, bordering Scarborough/Rouge Park).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Regional Municipality of Durham
+- First Base Solutions
+year_published: 2021
+related_urls:
+- label: Durham Open Data MapServer
+  url: https://maps.durham.ca/arcgis/rest/services/Open_Data/Durham_OpenData/MapServer
+key_metrics: 413,428 polyline ZM elevation contour features.
+tags:
+- durham
+- contours
+- elevation
+- topography
+- gta
+notes: Municipal lower-tier 2021 DTMs (Ajax, Pickering, Whitby, Oshawa, Clarington, Brock, Scugog,
+  Uxbridge) are also published via Durham's Open Data MapServer.

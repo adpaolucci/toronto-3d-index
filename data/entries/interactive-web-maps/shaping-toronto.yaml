@@ -14,8 +14,9 @@ access: free-open
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
+  notes: Verified live homepage metrics on Dec 28, 2026 (Dec 23, 2026 City data release).
 provenance:
   discovered_via: news-media
   added_by: antigravity-agent
@@ -23,7 +24,7 @@ provenance:
 creators:
 - John Fewell
 year_published: 2026
-last_updated: 2026-12
+last_updated: '2026-12-23'
 related_urls:
 - label: City of Toronto Open Data Gallery
   url: https://open.toronto.ca/gallery-item/shaping-toronto/
@@ -34,11 +35,13 @@ data_sources:
 - City of Toronto Development Applications
 - Property Boundaries
 - Address Points (Municipal)
-key_metrics: 1,505 developments / 1,945 applications, with 643 3D models at Dec 2026 launch (per TorontoToday).
+key_metrics: 1,513 developments; 1,947 covered applications; 543 projects with a modelled shape; 107
+  dormant applications (Dec 23, 2026 release; Dec 2026 launch reported 1,505 / 1,945 / 643).
 tags:
 - development-proposals
 - shadows
 - urban-planning
 - civic-tech
 notes: Some proposed building models are approximations reconstructed from drawings and illustrations
-  when developer 3D submissions are unavailable.
+  when developer 3D submissions are unavailable. Place-name/postal search uses the Slop Toronto geocoder
+  (Cesium ion and Microsoft Bing).

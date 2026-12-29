@@ -1,0 +1,50 @@
+id: esri-canada-3d-city-model-resources
+name: Esri Canada 3D City Model Resources Hub
+category: commercial-aec-platforms
+entry_type:
+- platform
+- dataset
+url: https://3dcitymodels.esri.ca/
+summary: Resource repository operated by Toronto-based Esri Canada's Education & Research
+  Group hosting free CityEngine CGA rule packages, CC BY 3D urban assets (including
+  CARLA models), textures, and ArcGIS Urban/Pro/CityEngine tutorials including a North
+  York site-design workflow.
+coverage:
+  scope: ontario-provincial
+  area_notes: Canada-wide educational/AEC hub maintained in Toronto; includes Toronto/North
+    York ArcGIS Urban tutorial context (`NorthYork_SiteDesign_Scene`).
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified full rule library, models, tutorials, and North York PDF tutorial
+    via fetched page and search snippet.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Esri Canada Education and Research Group
+related_urls:
+- label: North York Site Design Tutorial PDF (ArcGIS Urban & CityEngine)
+  url: https://hed.esri.ca/resourcefinder/data/files/Site_Design_Using_ArcGIS_Urban_and_CityEngine.pdf
+- label: Esri Canada — Create Your Own 3D Model with Open Data
+  url: https://resources.esri.ca/getting-technical/create-your-own-3d-model-with-open-data
+license: CC BY 4.0 (CARLA 3D models); Esri rule packages
+tech_stack:
+- ArcGIS CityEngine
+- ArcGIS Urban
+- ArcGIS Pro
+- CGA Rules
+tags:
+- esri
+- cityengine
+- arcgis-urban
+- cga-rules
+- tutorials
+- 3d-assets
+notes: Note that rule submission Survey123 form embedded on the page displayed an
+  inaccessible/beta error during review, while rule/model downloads and tutorials
+  remained listed.

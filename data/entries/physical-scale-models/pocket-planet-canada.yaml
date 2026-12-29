@@ -4,34 +4,38 @@ category: physical-scale-models
 entry_type:
 - physical-model
 url: https://pocketplanet.ca/toronto/
-summary: North America's largest animated indoor miniature world (45,000 sq ft at 10 Dundas St E), featuring
-  a detailed miniature Toronto zone with animated trains, vehicles, boats, landmarks, and a day-to-night
-  lighting cycle.
+summary: North America's largest animated indoor miniature world (45,000 sq ft across B1/B2 at 10 Dundas St E), built primarily at 1:87 HO scale across 8 Canadian zones including Little Toronto with animated GO trains, streetcars, a retractable-roof Rogers Centre, and a 10-minute day-to-night cycle.
 coverage:
   scope: city-of-toronto
+  area_notes: Little Toronto covers downtown landmarks (CN Tower, Union Station, Rogers Centre, AGO, City Hall, Distillery District, St. Lawrence Market) within a wider Canada-wide exhibit.
 access: in-person-ticketed
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
+  notes: Verified via official Pocket Planet Toronto page, Wikipedia entry, and Toronto Life behind-the-scenes feature (Feb 2019).
 provenance:
   discovered_via: web-search
   added_by: antigravity-agent
   added_date: '2026-12-28'
 creators:
 - Pocket Planet Canada
+- Jean-Louis Brenninkmeijer (founder)
+year_published: 2021
 related_urls:
 - label: Wikipedia Entry
   url: https://en.wikipedia.org/wiki/Pocket_Planet_Canada
 - label: Destination Toronto Listing
   url: https://www.destinationtoronto.com/things-to-do/attractions/pocket-planet-canada-15251
-key_metrics: 45,000 sq ft indoor facility; 8 miniature zones.
+- label: Toronto Life Behind-the-Scenes Feature (2019)
+  url: https://torontolife.com/culture/look-inside-torontos-new-miniatures-museum-featuring-eerily-lifelike-replicas-iconic-buildings/
+key_metrics: 45,000 sq ft indoor facility; 1:87 HO scale (CN Tower capped at 14 ft / 4.3 m); 8 zones; 40,000+ figures; 30,000 LEDs in Little Toronto; 200,000+ build hours (35,000+ for Little Toronto).
 tags:
 - miniature
 - physical-model
 - animated
 - little-canada
 - yonge-dundas
-notes: Previously branded as Little Canada (and Our Home and Miniature Land) prior to rebranding to Pocket
-  Planet Canada.
+- ho-scale
+notes: Opened August 5, 2021 as Little Canada (originally Our Home and Miniature Land); acquired by UK company Pocket Planet and rebranded in 2026. Features 3D-printed buildings, a 128-camera photogrammetry booth for 1:87 Pocket Minis, Rogers Centre (5×5 ft, ~2,500 hrs, working retractable roof), Distillery District (~500 hrs), St. Lawrence Market with open interior roof, and Little Sankofa Square (renamed Aug 2025).

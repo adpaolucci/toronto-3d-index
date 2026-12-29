@@ -1,0 +1,37 @@
+id: msfs-freakyd-cn-tower
+name: CN Tower, Toronto ON — Hand-Modeled Replacement V2.0 (MSFS)
+category: games-virtual-worlds
+entry_type:
+- flight-sim
+url: https://flightsim.to/addon/41244/cn-tower-toronto-on-canada
+summary: Free Blender hand-modeled CN Tower landmark add-on for MSFS 2020 and 2024 built to replace degraded
+  World Update XI photogrammetry, with red/white night lighting, PBR textures, POI marker, and animated
+  Canadian flag.
+coverage:
+  scope: landmark-site
+  area_notes: CN Tower (290 Bremner Blvd).
+access: free-account
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- FreakyD
+year_published: 2022
+last_updated: '2025-03-02'
+tech_stack:
+- Blender
+key_metrics: V2.0 (21.29 MB); 4K downloads, 5.0/5 across 5 reviews as of Dec 2026.
+tags:
+- msfs
+- flight-sim
+- cn-tower
+- landmark
+- blender
+notes: Requires free Windy Things library for the animated flag; designed for stock MSFS Toronto photogrammetry
+  rather than third-party CN Tower packs.

@@ -1,0 +1,45 @@
+id: city-of-toronto-development-applications
+name: City of Toronto Development Applications
+category: official-open-data
+entry_type:
+- dataset
+url: https://open.toronto.ca/dataset/development-applications/
+summary: Daily-refreshed dataset of open and closed Community Planning applications in Toronto from
+  January 2008 to present, backing the Application Information Centre (AIC) and numerous third-party
+  3D skyline, housing feasibility, and shadow apps.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- City of Toronto — Development Review
+year_published: 2021
+last_updated: '2026-12-26'
+related_urls:
+- label: Application Information Centre (AIC)
+  url: https://www.toronto.ca/city-government/planning-development/application-information-centre/
+- label: Development Pipeline Dashboard
+  url: https://www.toronto.ca/city-government/data-research-maps/research-reports/planning-development/development-pipeline/development-pipeline-dashboard/
+license: Open Government Licence – Toronto
+formats:
+- CSV
+- JSON
+- XML
+key_metrics: 14.2 MB download; refreshed daily.
+tags:
+- development-applications
+- planning
+- housing
+- municipal
+- open-data
+notes: Portal notes its built-in visualization tool is incompatible with the X,Y coordinates. Portal
+  header displays the same 'Retired' label quirk seen across active open.toronto.ca datasets in Dec
+  2026.

@@ -1,0 +1,51 @@
+id: port-lands-don-mouth-hydraulic-model
+name: Port Lands Flood Protection & Don Mouth Hydraulic Modelling
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://trca.ca/conservation/infrastructure-projects/don-mouth-naturalization-port-lands-flood-protection-project/
+summary: Hydraulic flood-protection engineering programme for the renaturalized Don River mouth and
+  Toronto Port Lands, using 2D hydraulic modelling in MIKE 21 (building on earlier DHM and Delft3D models)
+  to design 1,000 m of new river channel, floodplain, and wetlands protecting 240 ha of eastern waterfront.
+coverage:
+  scope: waterfront-portlands
+  area_notes: Lower Don River mouth, Keating Channel, Villiers Island, and Toronto Port Lands.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched TRCA project page and verified HTTP 200 on Waterfront Toronto project page and the
+    2018 OFRW hydraulic modelling presentation PDF.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Toronto and Region Conservation Authority (TRCA)
+- Waterfront Toronto
+- City of Toronto
+related_urls:
+- label: Waterfront Toronto Project Page
+  url: https://www.waterfrontoronto.ca/our-projects/port-lands-flood-protection
+- label: 2018 Hydraulic Modelling Presentation (PDF)
+  url: https://trca.ca/app/uploads/2018/10/OFRW-2018-PRESENTATIONS_Toronto_Port_Lands_Flood_Protection.pdf
+- label: Don Mouth Environmental Assessment
+  url: https://trca.ca/conservation/infrastructure-projects/don-mouth-naturalization-port-lands-flood-protection-project/don-mouth-environmental-assessment/
+tech_stack:
+- MIKE 21
+- Delft3D
+- DHM
+key_metrics: 240 ha of eastern waterfront protected; 1,000 m new river channel and floodplain; 13 ha
+  new coastal wetland and 4 ha terrestrial habitat.
+tags:
+- flooding
+- hydraulic-model
+- port-lands
+- don-river
+- trca
+- waterfront
+notes: Distinct from TRCA's regulatory floodplain viewer (trca-open-data-floodplain). Construction began
+  in 2017 following 2014 EA approval and 2017 tri-government funding ($1.25B).

@@ -1,0 +1,32 @@
+id: roblox-ttc-bloor-danforth-line
+name: TTC Bloor-Danforth Line V2.7 (Roblox)
+category: games-virtual-worlds
+entry_type:
+- game-world
+url: https://www.roblox.com/games/2828991257/TTC-Bloor-Danforth-Line-V2-7
+summary: Community Roblox transit simulator recreating Toronto's TTC Line 2 (Bloor-Danforth), letting
+  players drive T1, TR, and vintage H6 subway trains in multiplayer roleplay servers.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: TTC Line 2 Bloor-Danforth subway corridor.
+access: free-account
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- '@RyzenNav'
+last_updated: '2026-01-11'
+key_metrics: 1.1M+ visits, 4,261 favorites, server size 32 as of Dec 2026.
+tags:
+- roblox
+- ttc
+- line-2
+- subway
+- transit-sim
+notes: Requires a free Roblox account; fan-made recreation not affiliated with the TTC.

@@ -1,0 +1,44 @@
+id: supersplat-toronto-graffiti-alley-night
+name: Toronto Graffiti Alley Night (SuperSplat 3DGS)
+category: lidar-photogrammetry
+entry_type:
+- web-app
+- point-cloud
+url: https://superspl.at/scene/daefd129
+summary: Nighttime 3D Gaussian Splat of Toronto's Graffiti Alley published by Megascapes on SuperSplat,
+  captured with the Omnia2 camera array and trained using spirulae-splat.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: Graffiti Alley (south of Queen Street West), downtown Toronto.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Megascapes
+year_published: 2026
+last_updated: '2026-03-17'
+related_urls:
+- label: Megascapes Stock Library (Commercial Licensing)
+  url: https://library.getmegascapes.com/
+- label: Megascapes SuperSplat Profile
+  url: https://superspl.at/user/megascapes
+tech_stack:
+- SuperSplat
+- PlayCanvas
+- Spirula Studio
+- spirulae-splat
+key_metrics: 6M splats (78.91 MB); 1.3K views.
+tags:
+- gaussian-splatting
+- 3dgs
+- supersplat
+- graffiti-alley
+- night
+notes: Free browser preview on SuperSplat; commercial downloads offered via Megascapes Library.

@@ -1,0 +1,48 @@
+id: autodesk-tandem-turner-fleischer-toronto
+name: Turner Fleischer Architects — Toronto Studio Digital Twin (Autodesk Tandem)
+category: commercial-aec-platforms
+entry_type:
+- digital-twin
+url: https://aecmag.com/features/digital-twins-tandem-at-turner-fleischer-architects/
+summary: Operational facility digital twin built by Toronto-based Turner Fleischer
+  Architects in Autodesk Tandem from its studio Revit model, streaming IoT indoor
+  air quality sensors alongside desk metadata, SharePoint O&M manuals, and Sortly
+  QR inventory tracking.
+coverage:
+  scope: landmark-site
+  area_notes: Turner Fleischer Architects open-plan studio, 67 Lesmill Road, North
+    York / Toronto.
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via AEC Magazine feature (Nov 30, 2023; updated Feb 8, 2024) covering
+    CTO Brent Mauti's Autodesk University presentation.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Turner Fleischer Architects
+year_published: 2023
+last_updated: '2024-02-08'
+tech_stack:
+- Autodesk Tandem
+- Autodesk Revit
+- Microsoft Power BI
+- SharePoint
+- Sortly
+key_metrics: IoT sensors polled every 5 minutes for temperature, humidity, pressure,
+  CO2, and particulates; tracks desk assignments, IT switch loads, and building assets.
+tags:
+- autodesk
+- tandem
+- bim
+- iot
+- facilities-management
+- digital-twin
+notes: Case study presented at Autodesk University 2023 demonstrating Revit-to-Tandem
+  facility operations for a single-studio practice, exploring future digital twin
+  client services.

@@ -1,0 +1,36 @@
+id: uoft-historical-ward-boundaries
+name: Toronto Historical Ward & Annexation Boundaries (1834–1914)
+category: historical-temporal
+entry_type:
+- dataset
+url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/J9NXFN
+summary: Historical GIS shapefile series from U of T Map & Data Library mapping City of Toronto municipal ward boundaries (1834–1908) and annexation boundary changes (1834–1914) across the expanding 19th- and early-20th-century city.
+coverage:
+  scope: old-toronto
+  area_notes: Bounding box -79.488 to -79.279 W, 43.617 to 43.736 N (historical City of Toronto).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Borealis Dataverse dataset page fetched directly confirming Version 1.2, CC BY-SA 4.0 license, and 5 shapefile archives.
+provenance:
+  discovered_via: academic
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Marcel Fortin (University of Toronto)
+year_published: 2022
+last_updated: '2022-06-03'
+license: CC-BY-SA-4.0
+formats:
+- SHP
+key_metrics: Version 1.2; 5 archives (30.0 KB total); 270 downloads observed Dec 2026.
+tags:
+- historical-gis
+- wards
+- annexation
+- utoronto
+- borealis
+notes: Foundational 2D historical boundary series used to frame temporal GIS maps and historical 3D urban-growth visualizations of Toronto.

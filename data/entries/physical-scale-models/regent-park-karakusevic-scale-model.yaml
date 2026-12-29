@@ -1,0 +1,36 @@
+id: regent-park-karakusevic-scale-model
+name: Regent Park Phases 4 & 5 Redevelopment Architectural Scale Model
+category: physical-scale-models
+entry_type:
+- physical-model
+url: https://www.azuremagazine.com/article/is-the-future-of-toronto-designed-in-london/
+summary: Architectural master-plan scale model documented by Azure Magazine (Sep 2024) depicting Karakusevic Carson Architects and ERA Architects' final Phases 4 & 5 redevelopment of Toronto's Regent Park (6.5 ha, nearly 3,000 mixed-income homes between Gerrard and Oak streets).
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: Regent Park Phases 4 & 5 (three-block row between Gerrard St E and Oak St, 6.5 hectares).
+access: archived-offline
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Azure Magazine feature (Sep 3, 2024) fetched directly confirming scale model photo caption, architects, partners, and site metrics.
+provenance:
+  discovered_via: news-media
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Karakusevic Carson Architects
+- ERA Architects
+- Toronto Community Housing Corporation (TCHC)
+- Tridel
+year_published: 2024
+last_updated: '2024-09-03'
+key_metrics: 6.5-hectare site; ~3,000 homes (40% affordable / 60% market); ~8,000 m² retail/office; 3,500 m² community centre; 2,300 m² library.
+tags:
+- architectural-model
+- physical-model
+- regent-park
+- urban-planning
+- affordable-housing
+notes: Studio/consultation physical architectural model photographed in Azure Magazine; no permanent public display URL confirmed.

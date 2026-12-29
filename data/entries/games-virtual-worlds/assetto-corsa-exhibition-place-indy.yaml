@@ -1,0 +1,36 @@
+id: assetto-corsa-exhibition-place-indy
+name: Assetto Corsa — Toronto IndyCar Exhibition Place Street Circuit
+category: games-virtual-worlds
+entry_type:
+- game-world
+- simulation
+url: https://www.overtake.gg/downloads/toronto-indycar-exhibition-place.42400/
+summary: Popular community Assetto Corsa track mod recreating the Exhibition Place street circuit used
+  by the Honda Indy Toronto, featuring full night lighting, WeatherFX compatibility, 3D trees, and 30
+  pit boxes.
+coverage:
+  scope: waterfront-portlands
+  area_notes: Exhibition Place and Lake Shore Blvd W temporary street circuit.
+access: free-account
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Tyrone - Nukedrop Mods
+year_published: 2021
+last_updated: '2023-07-15'
+key_metrics: 476.8 MB; 15,649 downloads; 4.50/5 across 44 ratings as of Dec 2026.
+tags:
+- assetto-corsa
+- racing-sim
+- exhibition-place
+- indycar
+- street-circuit
+notes: Requires a free OverTake.gg account to download and Assetto Corsa with Custom Shaders Patch/stflow
+  shader; reviewers note track surface is smoother than real-life bumps.

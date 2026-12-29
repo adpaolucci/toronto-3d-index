@@ -1,0 +1,32 @@
+id: cf-sherway-gardens-3d-map
+name: CF Sherway Gardens Interactive 3D Indoor Map (Mappedin)
+category: underground-indoor-transit
+entry_type:
+- web-app
+url: https://shops.cadillacfairview.com/property/cf-sherway-gardens/mall-map
+summary: Interactive multi-level 3D indoor map of CF Sherway Gardens (25 The West Mall, Etobicoke) powered by Mappedin and OpenStreetMap with floor switching (GF/ML), store directory, and amenity wayfinding.
+coverage:
+  scope: landmark-site
+  area_notes: 25 The West Mall, Etobicoke, Toronto.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Cadillac Fairview map page fetched directly confirming Mappedin/OSM attribution and GF/ML level selector.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Cadillac Fairview
+- Mappedin
+data_sources:
+- OpenStreetMap
+- Mappedin indoor map data
+tags:
+- indoor
+- mappedin
+- etobicoke
+- wayfinding

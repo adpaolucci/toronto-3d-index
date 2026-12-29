@@ -1,0 +1,52 @@
+id: cityinfo-toronto
+name: CityInfo.ca (incl. Toronto Year by Year 3D)
+category: interactive-web-maps
+entry_type:
+  - web-app
+url: https://cityinfo.ca/
+summary: >-
+  Independent civic open-data portal turning City of Toronto datasets into
+  readable maps, neighbourhood snapshots, council voting records, transit
+  summaries, and a 3D Year by Year construction viewer showing downtown Toronto
+  rising building by building from 1793 to today.
+coverage:
+  scope: city-of-toronto
+  area_notes: >-
+    City-wide civic maps and datasets; Year by Year 3D construction comparison
+    covers downtown Toronto.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - Dervish Demaj
+year_published: 2026
+related_urls:
+  - label: Toronto Year by Year (3D Construction View)
+    url: https://cityinfo.ca/toronto/year-by-year
+  - label: About CityInfo
+    url: https://cityinfo.ca/about
+  - label: City of Toronto 3D Massing Dataset Listing
+    url: https://open.toronto.ca/dataset/3d-massing/
+data_sources:
+  - City of Toronto Open Data
+  - City of Toronto 3D Massing
+  - Wikidata
+key_metrics: >-
+  14,842 building volumes, 3,388 with a recorded construction year, and 368
+  named landmarks in the Year by Year 3D view.
+tags:
+  - civic-tech
+  - open-data
+  - 3d-massing
+  - historical
+  - year-by-year
+notes: >-
+  Most feeds refresh daily and live feeds every 10 minutes; not affiliated with
+  the City of Toronto. Navigation also lists an Isometric section.

@@ -1,0 +1,40 @@
+id: cults3d-casa-loma-kit
+name: Casa Loma STL Model Kit (23 cm Multi-Part)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://cults3d.com/en/3d-model/architecture/casa-loma-stl-model-kit-23-cm-gothic-revival-castle-mansion-with-towers-conse
+summary: Commercial support-free multi-part FDM architectural model kit of Toronto's Gothic Revival Casa
+  Loma mansion (1911–1914, E. J. Lennox), featuring the Scottish and Norman towers, conservatory, and
+  garden terrace.
+coverage:
+  scope: landmark-site
+  area_notes: Casa Loma (1 Austin Terrace).
+access: paid-commercial
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- totodesign
+year_published: 2026
+last_updated: '2026-12-14'
+license: CULTS CU (No AI)
+formats:
+- STL
+- ZIP
+- PDF
+key_metrics: 13 unique STL files (20 pieces); ~23 × 15 × 12 cm assembled; US$8.59 as of Dec 2026.
+tags:
+- 3d-print
+- cults3d
+- casa-loma
+- architecture
+- model-kit
+notes: Stylized printable kit rather than surveyed replica; fits 256 × 256 mm beds without supports.

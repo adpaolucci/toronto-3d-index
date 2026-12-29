@@ -45,3 +45,5 @@ tags:
 - maplibre
 - cycling
 - flow-map
+notes: Default production basemap uses CARTO CDN through MapLibre; no explicit license detected in repo
+  metadata as of Dec 2026.

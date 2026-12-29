@@ -1,0 +1,49 @@
+id: soluna-toronto-datumsog
+name: Soluna (3D Sun & Moon Photography Planner)
+category: interactive-web-maps
+entry_type:
+  - web-app
+  - simulation
+  - source-code
+url: https://blairz.ca/soluna/
+repo_url: https://github.com/datumsOG/soluna
+summary: >-
+  Mobile-first 3D Toronto map app for photographers that computes sun and moon
+  paths client-side, renders inter-building and terrain shadows in 3D, and
+  searches forward in time for the exact minute light aligns with a landmark.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Verified GitHub metadata, README, and HTTP 200 on https://blairz.ca/soluna/.
+provenance:
+  discovered_via: github
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - Blair Zasitko
+year_published: 2026
+last_updated: '2026-10-13'
+license: MIT
+open_source: true
+related_urls:
+  - label: Refractive Glass UI Library (glass-ui-kit)
+    url: https://github.com/datumsOG/glass-ui-kit
+tech_stack:
+  - MapLibre GL
+  - WebGL
+  - JavaScript
+tags:
+  - shadows
+  - solar
+  - lunar
+  - photography
+  - maplibre
+notes: >-
+  All solar and lunar positions and inter-building shadows are calculated
+  in-browser without external queries; uses custom refractive-glass WebGL UI
+  controls from glass-ui-kit.

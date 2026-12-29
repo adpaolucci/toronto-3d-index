@@ -1,0 +1,31 @@
+id: cities-skylines-one-bloor-east
+name: 'Cities: Skylines — One Bloor East, Toronto'
+category: games-virtual-worlds
+entry_type:
+- game-world
+url: https://steamcommunity.com/sharedfiles/filedetails/?id=2252186676
+summary: 'Detailed unique-building skyscraper asset recreating Toronto''s One Bloor East tower at Yonge
+  and Bloor for Cities: Skylines I with 2K textures and custom LOD.'
+coverage:
+  scope: landmark-site
+  area_notes: One Bloor East (1 Bloor St E, Yonge & Bloor).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Supernova
+year_published: 2020
+last_updated: '2020-10-08'
+key_metrics: 12.407 MB; 24,763 tris; 13,968 subscribers, 599 favorites, 128 ratings as of Dec 2026.
+tags:
+- cities-skylines
+- steam-workshop
+- skyscraper
+- yonge-bloor

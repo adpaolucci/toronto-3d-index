@@ -5,30 +5,35 @@ entry_type:
 - dataset
 - api-tiles
 url: https://open.toronto.ca/dataset/web-map-services/
-summary: Municipal web map services providing bare-earth and full-feature 2015 aerial LiDAR hillshades,
-  orthorectified aerial imagery (2005–present), and scanned historic aerial photography from 1931 to 1978.
+summary: Municipal OGC WMTS services (Web Mercator) providing bare-earth and full-feature 2015 aerial
+  LiDAR hillshades, orthorectified aerial imagery (2005–present), and scanned historic aerial photography
+  from 1931 to 1978.
 coverage:
   scope: city-of-toronto
 access: free-open
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
 provenance:
   discovered_via: open-data-portal
   added_by: antigravity-agent
   added_date: '2026-12-28'
 creators:
-- City of Toronto
+- City of Toronto — Information & Technology
 year_published: 2010-2026
 license: Open Government Licence – Toronto
 formats:
-- WMS
+- WMTS
 - WEB
+key_metrics: Orthoimagery years 2005, 2009, 2011, 2012, 2015–2018, 2020–2022, and current; historic scans 1931, 1939, 1954, 1965, 1978; 2015 bare-earth and full-feature hillshades.
 tags:
 - hillshade
 - lidar
 - orthoimagery
 - historic-aerials
 - elevation
+notes: Historic scanned aerial imagery is not rigorously orthorectified and is unsuitable for sub-metre
+  feature collection. Portal header text displays the same 'Retired' label quirk seen across active
+  open.toronto.ca datasets in Dec 2026.

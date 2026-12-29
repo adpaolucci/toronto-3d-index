@@ -1,0 +1,45 @@
+id: roydale-toronto-3d
+name: Downtown Toronto 3D (roydale)
+category: interactive-web-maps
+entry_type:
+  - web-app
+  - source-code
+url: https://github.com/roydale/toronto-3d
+summary: >-
+  No-build ES module and Three.js browser 3D model of downtown Toronto featuring
+  Overpass OpenStreetMap building footprints and heights, hand-modeled CN Tower
+  and Rogers Centre, procedural window shader, GTAO ambient occlusion,
+  time-of-day lighting, landmark deep links, and collision-checked walk mode.
+coverage:
+  scope: downtown-core
+access: source-build-only
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - Roy Dale Caliwag
+year_published: 2026
+last_updated: '2026-11-21'
+open_source: true
+tech_stack:
+  - Three.js
+  - JavaScript
+  - GTAO
+data_sources:
+  - OpenStreetMap (Overpass API)
+tags:
+  - threejs
+  - osm
+  - walk-mode
+  - cn-tower
+  - rogers-centre
+notes: >-
+  No explicit license detected in repo metadata as of Dec 2026. Requires a local
+  static server because it fetches data/toronto.json; buildings lacking OSM
+  height tags receive type-based height estimates.

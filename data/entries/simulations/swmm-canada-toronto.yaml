@@ -1,0 +1,59 @@
+id: swmm-canada-toronto
+name: SWMMCanada (Open-Data Stormwater Network Builder incl. Toronto)
+category: simulations
+entry_type:
+- web-app
+- simulation
+- source-code
+url: https://github.com/Zhonghao1995/SWMMCanada
+demo_url: https://www.h2ox.me/
+summary: Open-source hydrological and urban-drainage web platform that builds runnable EPA SWMM, MIKE+,
+  and InfoWorks ICM stormwater models anywhere in Canada from open data, including Toronto's municipal
+  storm network and land cover.
+coverage:
+  scope: global-with-toronto
+  area_notes: 35 Canadian municipalities including Toronto, ON.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Inspected GitHub metadata, README, and ASSUMPTIONS.md (Toronto row) via gh api; confirmed HTTP
+    200 on demo_url.
+provenance:
+  discovered_via: github
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Zhonghao1995
+year_published: 2026
+last_updated: '2026-09-19'
+license: MIT
+open_source: true
+tech_stack:
+- Python
+- FastAPI
+- React
+- EPA SWMM
+- MIKE+
+- InfoWorks ICM
+formats:
+- SWMM
+- MIKE+
+- ICM
+data_sources:
+- Municipal storm sewer open data (35 Canadian cities)
+- Digital Elevation Model (DEM)
+- Land cover
+key_metrics: 35 Canadian cities; Toronto graded B (~15%, typical error 0.8 m, geometry-inferred, catch-basin
+  tessellation); 7 GitHub stars as of Dec 2026.
+tags:
+- stormwater
+- flooding
+- swmm
+- hydrology
+- drainage
+notes: First-pass uncalibrated stormwater models intended to be calibrated downstream. Repo reports Toronto
+  uses geometry-inferred network topology, catch-basin tessellation, and land cover rather than explicit
+  node IDs or real parcel lines.

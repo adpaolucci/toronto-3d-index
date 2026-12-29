@@ -1,0 +1,43 @@
+id: wang-berardi-akbari-uhi-toronto-2016
+name: Toronto Urban Heat Island Mitigation ENVI-met Study (2016)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://www.researchgate.net/publication/278847500_Comparing_the_effects_of_Urban_Heat_Island_Mitigation_Strategies_for_Toronto_Canada
+summary: 3D ENVI-met microclimate simulation comparing vegetation, cool pavements, and cool roofs as
+  urban heat island (UHI) mitigation strategies across Toronto urban morphologies, evaluating daytime
+  and nighttime air temperature, mean radiant temperature, and outdoor comfort (PET).
+coverage:
+  scope: city-of-toronto
+access: academic-request
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched ResearchGate record (Energy and Buildings 114, 2–19; DOI 10.1016/j.enbuild.2015.06.046).
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Yupeng Wang
+- Umberto Berardi
+- Hashem Akbari
+- Ryerson University
+- Concordia University
+year_published: 2016
+tech_stack:
+- ENVI-met
+key_metrics: Combined mitigation reduced summer air temperature by 0.8 °C at midday and 0.6 °C at midnight;
+  583 citations listed on ResearchGate as of Dec 2026.
+tags:
+- urban-heat-island
+- microclimate
+- envi-met
+- vegetation
+- cool-roofs
+- academic
+notes: Published online June 2015, print issue Energy and Buildings Vol. 114 (2016). Full text requires
+  publisher access or author request.

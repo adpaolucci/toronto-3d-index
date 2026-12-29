@@ -1,0 +1,48 @@
+id: swapit-eccc-gem-mach-toronto
+name: SWAPIT — Study of Winter Air Pollution in Toronto (GEM / GEM-MACH)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://www.canada.ca/en/environment-climate-change/services/air-pollution/research-science/applications/study-winter-air-pollution-toronto-science-plan/science-plan.html
+summary: Environment and Climate Change Canada's 90-page integrated winter air-quality study for Toronto
+  and the GTHA, coupling a six-week 2024 intensive measurement campaign (including CN Tower vertical profiling
+  and Doppler LiDAR mesonet) with 3D GEM meteorological and GEM-MACH chemical transport modelling.
+coverage:
+  scope: gta-gtha
+  area_notes: Greater Toronto–Hamilton Area, centered on Toronto NAPS sites, High Park, Evergreen Brick
+    Works, UTSC, York University, U of T St. George, and CN Tower.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched full Canada.ca Science Plan page via google:browse (published Feb 9, 2024; curl timed
+    out on canada.ca from sandbox).
+provenance:
+  discovered_via: web-search
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Environment and Climate Change Canada (ECCC)
+- Ontario MECP
+- University of Toronto
+- York University
+year_published: 2024
+last_updated: '2024-02-09'
+tech_stack:
+- GEM
+- GEM-MACH
+- Doppler LiDAR
+- TEMPO / TROPOMI Satellites
+key_metrics: 90+ experts across 44 sub-projects; GEM-MACH at 2.5 × 2.5 km² grid (developing 0.25 × 0.25
+  km²); Doppler LiDAR to 4 km altitude and CN Tower sampling to 356 m.
+tags:
+- air-quality
+- chemical-transport
+- atmospheric-transport
+- cn-tower
+- lidar
+- government
+notes: Science Plan describes a public data archive planned for the Government of Canada Open Data portal.

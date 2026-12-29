@@ -1,0 +1,42 @@
+id: uoft-daniels-faculty-lidar
+name: University of Toronto Daniels Faculty LiDAR Dataset
+category: lidar-photogrammetry
+entry_type:
+- dataset
+- point-cloud
+url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/XNN0M2
+summary: Publicly downloadable mobile and drone-mounted LiDAR point cloud dataset of the University of
+  Toronto's Daniels Building (1 Spadina Crescent), captured during a May 2021 demonstration by Sky
+  Analytics Inc. and archived on Borealis / U of T Map & Data Library Dataverse.
+coverage:
+  scope: landmark-site
+  area_notes: 1 Spadina Crescent, University of Toronto (bbox -79.403 to -79.398, 43.658 to 43.661).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Sky Analytics Inc.
+- University of Toronto — Map & Data Library / Daniels Faculty
+year_published: 2021
+last_updated: '2021-08-30'
+license: CC BY-NC 4.0
+formats:
+- LAS
+- PRJ
+key_metrics: 4 public files (2.1 GB total) — Mobile_scan.las (1.3 GB) + classified UAV_Calibrated LAS
+  (850.3 MB) in NAD83 UTM Zone 17N; 334 downloads.
+tags:
+- lidar
+- point-cloud
+- uoft
+- uav
+- mobile-lidar
+- borealis
+notes: Non-commercial Creative Commons license (CC BY-NC 4.0). Captured May 1, 2021.

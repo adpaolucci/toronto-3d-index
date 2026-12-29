@@ -1,0 +1,33 @@
+id: maple-leaf-tracks-bala-sub
+name: Maple Leaf Tracks — CN Bala Subdivision V2.0 (MSTS / Open Rails)
+category: games-virtual-worlds
+entry_type:
+- game-world
+- simulation
+url: https://mapleleaftracks.com/Store/index.php?route=product/product&product_id=61
+summary: Commercial MSTS/Open Rails recreation of Canadian National's Bala Subdivision running north from
+  downtown Toronto across the Halton Sub (14 mi), MacMillan Yard, York Sub, and Lake Simcoe to Parry Sound.
+coverage:
+  scope: ontario-provincial
+  area_notes: Starts in downtown Toronto through Brampton Intermodal, MacMillan Yard, York Sub, and north
+    to Washago/Parry Sound.
+access: paid-commercial
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Maple Leaf Tracks
+key_metrics: 170+ mi mainline & yard operations; USD $30.00 (Update 1.2 sold separately for $10.00).
+tags:
+- open-rails
+- msts
+- cn-rail
+- train-sim
+- commercial
+notes: Requires MSTS or Open Rails plus Xtracks, NewRoads, and MSTSBin.

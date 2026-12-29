@@ -1,0 +1,39 @@
+id: printables-absolute-world-mississauga
+name: Absolute World Towers — Mississauga, Canada (MiniWorld3D)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://www.printables.com/model/1275151-absolute-world-towers-mississauga-canada
+summary: Support-free three-part 3D-printable landmark miniature by MiniWorld3D designer Dany Sánchez
+  depicting Mississauga's twisting Absolute World condominium towers ('Marilyn Monroe Towers', 50 and
+  56 storeys).
+coverage:
+  scope: gta-gtha
+  area_notes: Absolute City Centre, Mississauga (50 Absolute Ave).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Dany Sánchez
+- MiniWorld3D
+year_published: 2025
+last_updated: '2025-12-16'
+license: CC BY-NC-ND 4.0
+formats:
+- STL
+- 3MF
+key_metrics: 6 files (3 print parts); 170 downloads, 21 likes, 651 views as of Dec 2026.
+tags:
+- 3d-print
+- printables
+- mississauga
+- miniworld3d
+- absolute-world

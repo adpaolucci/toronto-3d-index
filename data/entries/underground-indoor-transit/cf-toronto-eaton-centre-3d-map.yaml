@@ -1,0 +1,35 @@
+id: cf-toronto-eaton-centre-3d-map
+name: CF Toronto Eaton Centre Interactive 3D Indoor Map (Mappedin)
+category: underground-indoor-transit
+entry_type:
+- web-app
+url: https://shops.cadillacfairview.com/property/cf-toronto-eaton-centre/mall-map
+summary: Multi-level interactive 3D indoor mall map of CF Toronto Eaton Centre (220 Yonge St) powered by Mappedin and OpenStreetMap, showing Levels 1–3 stores, amenities, 5 TTC subway links, and 4 PATH network connections.
+coverage:
+  scope: landmark-site
+  area_notes: 220 Yonge St, downtown Toronto; connects directly to TTC Line 1 (TMU/Dundas and Queen stations) and the PATH.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Cadillac Fairview map page fetched directly confirming Mappedin/OSM attribution, multi-level selector, 5 TTC subway links, and 4 PATH connections.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Cadillac Fairview
+- Mappedin
+data_sources:
+- OpenStreetMap
+- Mappedin indoor map data
+tags:
+- indoor
+- mappedin
+- path
+- ttc
+- eaton-centre
+- wayfinding
+notes: Commercial shopping-centre indoor map serving as a major northern anchor and interchange hub for Toronto's underground PATH network.

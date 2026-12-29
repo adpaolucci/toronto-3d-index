@@ -1,0 +1,55 @@
+id: global-building-atlas-lod1
+name: GlobalBuildingAtlas (Open Global LoD1 3D Buildings)
+category: official-open-data
+entry_type:
+- dataset
+- mesh-model
+- research-paper
+- source-code
+url: https://huggingface.co/datasets/zhu-xlab/GBA.LoD1
+repo_url: https://github.com/zhu-xlab/GlobalBuildingAtlas
+summary: Technical University of Munich (TUM) open global dataset providing 3×3 m building height maps,
+  fused building polygons, and 2.68 billion LoD1 3D building models (ESSD 2025) downloadable by tile
+  via Hugging Face and mediaTUM, including Toronto and the GTA.
+coverage:
+  scope: global-with-toronto
+  area_notes: Global tiled LoD1 coverage including Toronto and surrounding Ontario municipalities.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Xiaoxiang Zhu Lab — Technical University of Munich (TUM)
+year_published: 2025
+last_updated: '2026-07-06'
+related_urls:
+- label: Hugging Face — GBA.ODbLPolygon
+  url: https://huggingface.co/datasets/zhu-xlab/GBA.ODbLPolygon
+- label: mediaTUM — GBA.Height Archive
+  url: https://mediatum.ub.tum.de/1782307
+- label: TUM Release Announcement
+  url: https://www.tum.de/en/news-and-events/all-news/press-releases/details/all-the-worlds-buildings-available-as-3d-models-for-the-first-time
+license: MIT with Commons Clause (code, non-commercial)
+open_source: true
+formats:
+- GeoJSON
+- GeoTIFF
+data_sources:
+- Satellite imagery (monocular height estimation)
+- ODbL building footprints
+key_metrics: 2.68 billion LoD1 3D buildings at 3×3 m height resolution; 2,338 GitHub stars as of Dec 2026.
+tags:
+- lod1
+- 3d-buildings
+- building-heights
+- global
+- academic
+- non-commercial
+notes: Code license includes Commons Clause (no commercial use allowed); review linked Terms of Use
+  and source licenses (ODbL vs non-ODbL) before redistributing Toronto tiles.

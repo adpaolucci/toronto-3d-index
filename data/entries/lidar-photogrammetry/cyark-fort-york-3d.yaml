@@ -1,0 +1,48 @@
+id: cyark-fort-york-3d
+name: Fort York National Historic Site 3D Documentation (CyArk)
+category: lidar-photogrammetry
+entry_type:
+- mesh-model
+- point-cloud
+- web-app
+url: https://www.cyark.org/projects/fort-york-national-historic-site
+demo_url: https://www.cyark.org/projects/fort-york-national-historic-site/3D-Explorer
+summary: Heritage 3D documentation of Fort York National Historic Site in downtown Toronto, captured
+  in 2017 by CyArk and Iron Mountain (Canada 150) using terrestrial LiDAR, photogrammetry, and aerial
+  drone photography across eight War of 1812 buildings and earthworks.
+coverage:
+  scope: landmark-site
+  area_notes: Fort York National Historic Site, 250 Fort York Blvd, downtown Toronto.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- CyArk
+- Iron Mountain (Living Legacy Initiative)
+- Fort York National Historic Site
+year_published: 2017
+related_urls:
+- label: Project Announcement (Oct 2017)
+  url: https://www.cyark.org/about/iron-mountain-and-cyark-join-forces-to-digitally-preserve-fort-york-for-generations-to-come
+- label: CyArk Project Video
+  url: https://www.cyark.org/projects/fort-york-national-historic-site/video
+- label: Google Arts & Culture Story (Brick Magazine 3D Model)
+  url: https://artsandculture.google.com/story/fort-york-national-historic-site-canada-cyark/mAXhJDfgARvbLQ?hl=en
+key_metrics: 8 original War of 1812 buildings plus surrounding earthworks documented in 2017.
+tags:
+- heritage
+- fort-york
+- terrestrial-lidar
+- photogrammetry
+- drone
+- laser-scan
+notes: Publicly viewable in browser via CyArk's 3D Explorer; source data is freely available via Open
+  Heritage 3D for education, research, and other non-commercial uses (data helped confirm the location
+  of a historic ammunition magazine).

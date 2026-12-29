@@ -1,0 +1,34 @@
+id: legoland-miniland-toronto
+name: MINILAND Toronto (LEGOLAND Discovery Centre)
+category: physical-scale-models
+entry_type:
+- physical-model
+url: https://www.legolanddiscoverycentre.com/toronto/whats-inside/attractions-overview/miniland/
+summary: Indoor LEGO miniature cityscape inside LEGOLAND Discovery Centre Toronto (Vaughan Mills) depicting iconic Toronto landmarks with moving elements and a day-to-night lighting cycle.
+coverage:
+  scope: gta-gtha
+  area_notes: Physically located at Vaughan Mills (north of Toronto); depicts downtown Toronto landmarks including CN Tower, Rogers Centre, and CNE/airport scenes.
+access: in-person-ticketed
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Official MINILAND Toronto attraction page fetched directly; education packet PDF figures observed verbatim via search snippets.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- LEGOLAND Discovery Centre Toronto (Merlin Entertainments)
+related_urls:
+- label: Official Homeschool Education Packet PDF
+  url: https://www.legolanddiscoverycentre.com/toronto/media/euvjrxqc/ldc-grades2-3-toronto.pdf
+key_metrics: Attraction webpage cites over 500,000 LEGO bricks; official education packet PDF cites over 1.5 million bricks, 5,000 design/build hours, and 500+ minifigures.
+tags:
+- lego
+- miniature
+- physical-model
+- vaughan
+- miniland
+notes: Brick-count discrepancy noted between the main web page ("half a million") and the downloadable education packet PDF ("over 1.5 Million"). Note there is no official retail LEGO Architecture Toronto Skyline set as of Dec 2026.

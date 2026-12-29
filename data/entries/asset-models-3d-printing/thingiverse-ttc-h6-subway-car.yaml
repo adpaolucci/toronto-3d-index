@@ -1,0 +1,43 @@
+id: thingiverse-ttc-h6-subway-car
+name: TTC H6 Subway Car (Brio-Compatible + OpenSCAD Source)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+- source-code
+url: https://www.thingiverse.com/thing:537404
+summary: Open-source printable TTC H6 subway car designed for Brio-compatible wooden train tracks, including
+  branded and unbranded bodies, wheel/bogie hardware instructions, decal PDF, and OpenSCAD source files.
+coverage:
+  scope: city-of-toronto
+  area_notes: Historic TTC H6 subway rolling stock (retired 2014).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- raudette
+year_published: 2014
+last_updated: '2014-11-09'
+license: CC BY
+open_source: true
+tech_stack:
+- OpenSCAD
+formats:
+- STL
+- SCAD
+- PDF
+key_metrics: 8 files; 312 collects, 6 makes, 3 remixes; OpenSCAD source files included.
+tags:
+- 3d-print
+- thingiverse
+- ttc
+- subway
+- openscad
+- rolling-stock

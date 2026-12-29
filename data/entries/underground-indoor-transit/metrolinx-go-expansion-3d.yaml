@@ -1,0 +1,40 @@
+id: metrolinx-go-expansion-3d
+name: Metrolinx GO Expansion in 3D (BIM & VR Mission Room)
+category: underground-indoor-transit
+entry_type:
+- digital-twin
+url: https://www.metrolinx.com/en/discover/go-expansion-in-3d
+summary: Official Metrolinx/ONxpress 3D BIM and VR mission room in downtown Toronto housing digital representations of the GO Expansion rail corridor, enabling 3D design comparison, virtual train operation, and walk-through wayfinding reviews of Union Station.
+coverage:
+  scope: gta-gtha
+  area_notes: GO Expansion On-Corridor Works (OnCorr) rail network centered on Union Station Rail Corridor (6.4 km, 14 station tracks).
+access: archived-offline
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Official Metrolinx news article (Mar 13, 2024) and Union Station project overview fetched directly.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Metrolinx
+- ONxpress Transportation Partners
+year_published: 2024
+last_updated: '2024-03-13'
+related_urls:
+- label: Metrolinx Union Station Project Page
+  url: https://www.metrolinx.com/en/projects-and-programs/union-station
+tech_stack:
+- BIM
+- Virtual Reality
+tags:
+- metrolinx
+- go-transit
+- union-station
+- bim
+- vr
+- corridor
+notes: Internal project-office engineering facility (three life-sized 3D touchscreens plus VR headset) not publicly accessible online; indexed as a documented institutional transit digital twin.

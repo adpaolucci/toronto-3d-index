@@ -1,0 +1,46 @@
+id: ellisdon-eko-west-park-toronto
+name: EllisDon EKO Digital Twin (West Park Healthcare Centre, Toronto)
+category: commercial-aec-platforms
+entry_type:
+- digital-twin
+- platform
+url: https://www.ekodigitaltwin.com/
+summary: AI-driven building digital twin platform developed by EllisDon Infrastructure
+  Services & Technology integrating BMS, BIM, CMMS, and operational systems into a
+  real-time web/mobile interface, with verified deployment at UHN's West Park Healthcare
+  Centre in Toronto.
+coverage:
+  scope: landmark-site
+  area_notes: Verified Toronto deployment at UHN West Park Healthcare Centre (platform
+    also serves broader Canadian healthcare, transit, and commercial facilities).
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via ekodigitaltwin.com (West Park Healthcare Centre testimonial)
+    and ellisdon.com Energy & Digital Services page.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- EllisDon
+year_published: 2024
+related_urls:
+- label: EllisDon Energy & Digital Services
+  url: https://www.ellisdon.com/sector/energy-and-digital-services
+- label: EllisDon West Park Healthcare Case Study
+  url: https://www.ellisdon.com/case-study/west-park-integrated-healthcare-infrastructure
+tags:
+- ellisdon
+- healthcare
+- bim
+- cmms
+- digital-twin
+- facilities-management
+notes: Toronto's West Park Healthcare Centre is a LEED Silver rehabilitation facility
+  with 30-year facility services managed by EllisDon. Public marketing site provides
+  platform overview and client testimonial without disclosing technical architecture
+  or pricing.

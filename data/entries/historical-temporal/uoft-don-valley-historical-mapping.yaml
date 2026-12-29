@@ -1,0 +1,46 @@
+id: uoft-don-valley-historical-mapping
+name: Don River Valley Historical Mapping Project
+category: historical-temporal
+entry_type:
+- dataset
+url: https://library.utoronto.ca/project/don-river-valley-historical-mapping-project
+summary: Historical GIS project by U of T Map & Data Library and York University compiling georeferenced maps, river-channel and Toronto Harbour shoreline changes (1858–1918), Lower Don industrial growth (1857–1951), mill sites (1825, 1852), and land ownership layers.
+coverage:
+  scope: waterfront-portlands
+  area_notes: Lower Don River watershed, Don Valley, and Toronto Harbour shoreline.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: U of T Libraries project page fetched directly; Borealis deposit URL and NiCHE write-up observed via search snippets.
+provenance:
+  discovered_via: academic
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Jennifer Bonnell (York University)
+- Marcel Fortin (University of Toronto)
+- Jordan Hale
+related_urls:
+- label: Borealis Dataverse Deposit
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi%3A10.5683/SP2/PONAP6
+- label: NiCHE Project Overview
+  url: https://niche-canada.org/research/don-river-valley-historical-mapping-project/
+formats:
+- SHP
+- KML
+data_sources:
+- Historical fire insurance plans
+- County atlases and city directories
+- Toronto and Region Conservation Authority
+- Toronto Public Library
+tags:
+- historical-gis
+- don-river
+- shoreline
+- port-lands
+- utoronto
+- borealis
+notes: Authoritative historical GIS layers directly cited as shoreline and marsh source data in 3D Toronto timelapse reconstructions (e.g., DataShark 1793–2026). Borealis page itself was not directly browsed due to tool access limits.

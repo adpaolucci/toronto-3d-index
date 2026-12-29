@@ -1,0 +1,44 @@
+id: supersplat-uoft-godiva-atrium
+name: Atrium Godiva, University of Toronto (SuperSplat 3DGS)
+category: lidar-photogrammetry
+entry_type:
+- web-app
+- point-cloud
+url: https://superspl.at/scene/d88b3713
+summary: Public browser-viewable 3D Gaussian Splat of the University of Toronto's Godiva Atrium on
+  SuperSplat, trained with gsplat simple_trainer (bilateral grid enabled) from ~6,400 images aligned
+  in Agisoft Metashape.
+coverage:
+  scope: landmark-site
+  area_notes: Godiva Atrium interior, University of Toronto St. George campus.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- ichsan2895
+- spirulae (raw imagery)
+- launchedpix (Metashape alignment)
+year_published: 2026
+tech_stack:
+- SuperSplat
+- PlayCanvas
+- gsplat
+- Agisoft Metashape
+- Nerfstudio
+key_metrics: 4.3M published splats (59.62 MB); trained with 6M splats over 60k steps from ~6,400 images
+  (1400×900 px); 571 views.
+tags:
+- gaussian-splatting
+- 3dgs
+- supersplat
+- uoft
+- interior-scan
+notes: Creator notes raw image set and Metashape alignment were shared via community contributors;
+  no explicit download license displayed on the scene page.

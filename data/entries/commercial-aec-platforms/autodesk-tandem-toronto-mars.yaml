@@ -1,0 +1,48 @@
+id: autodesk-tandem-toronto-mars
+name: Autodesk Tandem — Toronto Office Digital Twin (MaRS Discovery District)
+category: commercial-aec-platforms
+entry_type:
+- digital-twin
+url: https://intandem.autodesk.com/resource/twinning-autodesk/
+summary: Flagship internal Autodesk Tandem digital twin testbed covering two floors
+  of Autodesk's downtown Toronto office in the MaRS Discovery District west tower,
+  combining architectural/structural/MEP Revit models, Matterport 360 links, and
+  live BMS telemetry.
+coverage:
+  scope: landmark-site
+  area_notes: Two floors of the west tower at MaRS Discovery District, downtown Toronto.
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified directly on intandem.autodesk.com/resource/twinning-autodesk/ and
+    corroborated by AEC Magazine (Nov 2022).
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Autodesk
+year_published: 2022
+related_urls:
+- label: AEC Magazine — Autodesk Tandem Update (Nov 2022)
+  url: https://aecmag.com/digital-twin/autodesk-tandem-digital-twin-update/
+tech_stack:
+- Autodesk Tandem
+- Autodesk Revit
+- Matterport
+- Building Management System (BMS)
+key_metrics: 82 VAV/FCU device connections streaming 230 live data channels (temperature,
+  humidity, CO2, airflow) polled every 1 minute since August 2022.
+tags:
+- autodesk
+- tandem
+- mars-discovery-district
+- bim
+- iot
+- digital-twin
+notes: Used internally as Autodesk Tandem's primary proof-of-concept and live product
+  demo before expanding to Boston, Birmingham (UK), and San Francisco offices. Links
+  directly to O&M manuals, warranties, and Matterport 360 scans.

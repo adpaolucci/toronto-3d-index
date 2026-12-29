@@ -1,0 +1,38 @@
+id: rfactor2-ctmp-mosport-lidar
+name: rFactor 2 — Canadian Tire Motorsport Park (Mosport GP, LiDAR)
+category: games-virtual-worlds
+entry_type:
+- game-world
+- simulation
+url: https://steamcommunity.com/workshop/filedetails/?id=1885152462
+summary: Steam Workshop conversion of John Ramos's high-resolution aerial-LiDAR Grand Prix circuit model
+  of Canadian Tire Motorsport Park (Mosport) for rFactor 2.
+coverage:
+  scope: gta-gtha
+  area_notes: Canadian Tire Motorsport Park Grand Prix circuit, Bowmanville (~75 km east of Toronto).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- senormen
+- John Ramos (original AC LiDAR model)
+year_published: 2019
+last_updated: '2020-03-31'
+data_sources:
+- High-resolution aerial LiDAR
+key_metrics: 562.775 MB; 23,296 subscribers, 624 favorites, 380 ratings as of Dec 2026.
+tags:
+- rfactor-2
+- racing-sim
+- mosport
+- ctmp
+- lidar
+- steam-workshop
+notes: GTA-adjacent (~75 km east of downtown Toronto); requires rFactor 2.

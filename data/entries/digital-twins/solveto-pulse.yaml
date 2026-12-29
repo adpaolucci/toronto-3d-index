@@ -1,0 +1,58 @@
+id: solveto-pulse
+name: SolveTO Pulse (Live 3D Civic Infrastructure Map)
+category: digital-twins
+entry_type:
+  - web-app
+  - digital-twin
+url: https://solvecanada.ca/toronto/pulse
+summary: >-
+  Live 3D civic infrastructure map within SolveTO overlaying building outlines,
+  street trees, sidewalks, catch basins, hydrants, poles, live transit vehicles,
+  bike share stations, traffic cameras, cycling routes, and resident-submitted
+  street issue reports across Toronto.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: >-
+    Verified live HTML data attributes on solvecanada.ca/toronto/pulse and City
+    of Toronto Open Data Gallery listing.
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - Ahmed Nadar
+  - Solve Canada
+year_published: 2026
+related_urls:
+  - label: SolveTO Main Portal
+    url: https://solvecanada.ca/toronto
+  - label: City of Toronto Open Data Gallery
+    url: https://open.toronto.ca/gallery-item/solveto/
+  - label: CivicTechTO Archive Profile
+    url: https://github.com/CivicTechTO/archives/blob/main/_people/Ahmed%20Nadar.md
+data_sources:
+  - City of Toronto Open Data (buildings, trees, road shapes, cycling, parks)
+  - City of Toronto Traffic Cameras
+  - Transit vehicle & bike station feeds
+  - Resident issue reports (SolveTO)
+key_metrics: >-
+  1,314,077 point count reported in live Pulse page metadata (Dec 2026); Open
+  Data Gallery description cites over 2.5 million City data points across
+  SolveTO.
+tags:
+  - civic-tech
+  - digital-twin
+  - live-data
+  - infrastructure
+  - '311'
+  - solve-canada
+notes: >-
+  Independent civic platform not affiliated with the City of Toronto. SolveTO
+  also includes civic reporting, Council voting records, contractors, and
+  RentSafeTO views.

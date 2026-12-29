@@ -1,0 +1,47 @@
+id: anatoly1956-toronto-3d
+name: Stylized Downtown Toronto 3D (anatoly1956)
+category: interactive-web-maps
+entry_type:
+  - web-app
+  - source-code
+url: https://github.com/anatoly1956/toronto-3d
+summary: >-
+  Stylized Three.js and Vite 3D rendering of downtown Toronto built from
+  OpenStreetMap data with procedural window lighting, polyline-based animated
+  road traffic, environment lighting, and custom CN Tower and Rogers Centre
+  landmark modules.
+coverage:
+  scope: downtown-core
+access: source-build-only
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: medium
+  notes: >-
+    Verified repository metadata, package.json, src/ module layout, and
+    landmarks/ via GitHub API; repository has no README.
+provenance:
+  discovered_via: github
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - anatoly1956
+year_published: 2026
+last_updated: '2026-10-26'
+open_source: true
+tech_stack:
+  - Three.js
+  - Vite
+  - JavaScript
+data_sources:
+  - OpenStreetMap
+tags:
+  - threejs
+  - osm
+  - traffic
+  - cn-tower
+  - rogers-centre
+notes: >-
+  No explicit license detected in repo metadata as of Dec 2026; no README
+  present in repository.

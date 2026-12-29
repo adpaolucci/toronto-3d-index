@@ -1,0 +1,39 @@
+id: xplane-globallart-cyyz-xp12
+name: GloballArt CYYZ Toronto Pearson International (X-Plane 12)
+category: games-virtual-worlds
+entry_type:
+- flight-sim
+url: https://store.x-plane.org/CYYZ--Toronto-Pearson-International-XP12_p_2134.html
+summary: Commercial X-Plane 12 recreation of Toronto Pearson International Airport (CYYZ) updated in January
+  2026, featuring custom terrain mesh, underground passages, OpenSAM/AutoGate jetways, 3D trees, HDR night
+  lighting, and animated ground traffic.
+coverage:
+  scope: landmark-site
+  area_notes: Toronto Pearson International Airport (CYYZ).
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- GloballArt
+year_published: 2026
+last_updated: '2026-01-23'
+related_urls:
+- label: Steam Store (XP12)
+  url: https://store.steampowered.com/app/2970970/XPlane_12_Addon_Globall_Art_Toronto_Pearson_International/
+- label: X-Plane 11 Edition
+  url: https://store.x-plane.org/CYYZ--Toronto-Pearson-International-XP11_p_707.html
+key_metrics: XP12 v1.1; 1.1 GB download; USD $24.95 retail ($14.97 sale observed Dec 2026).
+tags:
+- x-plane
+- flight-sim
+- cyyz
+- pearson-airport
+- commercial
+notes: Supports Windows, macOS, and Linux (8 GB+ VRAM recommended).

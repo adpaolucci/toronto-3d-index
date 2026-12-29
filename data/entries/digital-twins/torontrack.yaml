@@ -1,0 +1,59 @@
+id: torontrack
+name: Torontrack (Live City Map & 3D Subway Simulator)
+category: digital-twins
+entry_type:
+  - web-app
+  - digital-twin
+  - simulation
+  - source-code
+url: https://torontrack.skynetlab.duckdns.org
+repo_url: https://github.com/MavenTheKeen/torontrack
+summary: >-
+  Open-source live Toronto city map and transit reliability tracker (TTC, GO,
+  MiWay, Brampton, YRT/Viva, Bike Share, DineSafe, Fire/511, weather/AQHI) that
+  adds a v1.3 3D subway simulator for Lines 1 and 2 with a live mode, crowding
+  model, and validated delay-gap forecast.
+coverage:
+  scope: gta-gtha
+  area_notes: Transit covers Toronto, Brampton, Mississauga, and York Region; 3D simulator covers TTC Lines 1 and 2.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Verified HTTP 200 on live site, MIT license, README, and docs/release-v1.3.md via GitHub API.
+provenance:
+  discovered_via: github
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - MavenTheKeen
+year_published: 2026
+last_updated: '2026-12-27'
+license: MIT
+open_source: true
+tech_stack:
+  - Python
+data_sources:
+  - TTC GTFS/RT & track shapes
+  - GO Transit GTFS/RT
+  - MiWay, Brampton Transit, and YRT/Viva feeds
+  - Bike Share Toronto
+  - Toronto Public Health DineSafe
+  - Toronto Fire Services & Ontario 511
+  - City of Toronto Traffic Cameras
+  - Wikidata
+key_metrics: >-
+  Tracked continuously since Oct 2026; ~14,000 food establishments; delay
+  forecaster tested on 693 delays (Dec 6–23, 2026).
+tags:
+  - live-transit
+  - subway
+  - ttc
+  - simulator
+  - reliability
+  - civic-tech
+notes: >-
+  Subway headway and run times are calibrated on measured trains, while riders
+  and crowding in the 3D simulator are simulated. Self-hosted DuckDNS domain.

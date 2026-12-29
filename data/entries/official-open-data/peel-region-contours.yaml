@@ -1,0 +1,36 @@
+id: peel-region-contours
+name: Peel Region 1-Metre Contours
+category: official-open-data
+entry_type:
+- dataset
+url: https://data.peelregion.ca/datasets/6e7c10f5977644e286cde550addab89d
+summary: Peel-wide elevation contour line dataset at 1-metre intervals across Mississauga, Brampton, and
+  Caledon, updated annually on Peel Region's ArcGIS Open Data portal.
+coverage:
+  scope: gta-gtha
+  area_notes: Regional Municipality of Peel (Mississauga, Brampton, Caledon).
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Regional Municipality of Peel
+year_published: 2021
+related_urls:
+- label: Peel Region Open Data Licence v1.0
+  url: https://data.peelregion.ca/pages/license
+license: Open Data Licence for The Regional Municipality of Peel (Version 1.0)
+key_metrics: 160,493 contour line features at 1 m elevation intervals.
+tags:
+- peel
+- contours
+- elevation
+- topography
+- gta
+notes: Portal notes downloads may take time to start due to large dataset size.

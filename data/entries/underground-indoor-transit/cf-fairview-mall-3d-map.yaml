@@ -1,0 +1,32 @@
+id: cf-fairview-mall-3d-map
+name: CF Fairview Mall Interactive 3D Indoor Map (Mappedin)
+category: underground-indoor-transit
+entry_type:
+- web-app
+url: https://shops.cadillacfairview.com/property/cf-fairview-mall/mall-map
+summary: Interactive multi-level 3D indoor map of CF Fairview Mall (1800 Sheppard Ave E, North York, adjacent to TTC Don Mills Station) powered by Mappedin and OpenStreetMap with Level 1/Level 2 switching and amenity search.
+coverage:
+  scope: landmark-site
+  area_notes: 1800 Sheppard Ave E, North York, Toronto.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Cadillac Fairview map page fetched directly confirming Mappedin/OSM attribution and L1/L2 level selector.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Cadillac Fairview
+- Mappedin
+data_sources:
+- OpenStreetMap
+- Mappedin indoor map data
+tags:
+- indoor
+- mappedin
+- north-york
+- wayfinding

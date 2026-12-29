@@ -1,0 +1,50 @@
+id: financial-district-plw-adamek-2017
+name: Pedestrian Level Wind Assessment — Toronto Financial District (1940–2015)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://www.researchgate.net/publication/318552343_Pedestrian_Level_Wind_Assessment_through_City_Development_A_Study_of_the_Financial_District_in_Toronto
+summary: Longitudinal pedestrian-level wind study of Toronto's Financial District across six construction
+  periods from 1940 to 2015, combining large-eddy simulation (LES) CFD with wind tunnel and water flume
+  validation to quantify how tall-building growth altered street-level wind comfort and safety.
+coverage:
+  scope: downtown-core
+  area_notes: Toronto Financial District across six historical construction eras (1940–2015).
+access: academic-request
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched ResearchGate record (Sustainable Cities and Society 35, pp. 178–190; DOI 10.1016/j.scs.2017.06.004)
+    and cross-checked methodology in Chen et al. (2021).
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Kimberley Adamek
+- Neetha Vasan
+- Ahmed Elshaer
+- Elizabeth C. English
+- Girma Bitsuamlak
+- Western University
+- Lakehead University
+- University of Waterloo
+year_published: 2017
+tech_stack:
+- Large-Eddy Simulation (LES)
+- CDRFG Inflow Generator
+- Wind Tunnel
+- Water Flume
+key_metrics: 6 construction periods (1940–2015); 112 citations noted on ResearchGate as of Dec 2026.
+tags:
+- wind
+- cfd
+- les
+- financial-district
+- pedestrian-comfort
+- academic
+notes: Published in Sustainable Cities and Society, Vol. 35, 178–190 (July 2017). Full text requires
+  publisher access or author request via ResearchGate.

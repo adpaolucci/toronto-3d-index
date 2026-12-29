@@ -1,0 +1,39 @@
+id: metrolinx-eglinton-vissim-models
+name: Metrolinx Future Year VISSIM Corridor Models Report (Excerpt)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://assets.metrolinx.com/image/upload/Documents/Metrolinx/Appendix_B13_Future_Year_VISSIM_Models_Report__Excerpt.pdf
+summary: Public Metrolinx technical report excerpt documenting cordoned base and future-year travel
+  demand matrices feeding PTV VISSIM traffic microsimulation corridor models for Greater Toronto transit
+  environmental assessments.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Confirmed HTTP 200 (1.96 MB PDF); cordoned base/future demand matrix description verified via
+    search snippet only (full PDF not parsed).
+provenance:
+  discovered_via: web-search
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Metrolinx
+year_published: 2013
+last_updated: '2013-04-15'
+tech_stack:
+- PTV VISSIM
+formats:
+- PDF
+tags:
+- traffic
+- vissim
+- microsimulation
+- metrolinx
+- transit
+notes: Report excerpt only; underlying proprietary VISSIM model files are not publicly downloadable.

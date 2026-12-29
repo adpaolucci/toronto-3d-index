@@ -1,0 +1,36 @@
+id: fort-york-awe-vr-experience
+name: Fort York Time-Travel VR Experience (AWE Company Pilot)
+category: historical-temporal
+entry_type:
+- digital-twin
+url: https://kryhul.com/2016/03/24/how-virtual-reality-will-transform-heritage-tourism/
+summary: Documented 2015–2016 heritage VR reconstruction developed by AWE Company Ltd. with Fort York National Historic Site, Ryerson University (now TMU), and UOIT, stripping away the Gardiner Expressway and surrounding condos to visualize 8 historical events across 300 years on the 43-acre site.
+coverage:
+  scope: landmark-site
+  area_notes: Fort York National Historic Site (43 acres), downtown Toronto waterfront.
+access: archived-offline
+status: archived
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: medium
+  notes: Secondary heritage-industry article (Mar 24, 2016) fetched directly documenting beta exit survey (105 participants); no live public app download found in 2026 searches.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- AWE Company Ltd. (Srinivas Krishna)
+- Fort York National Historic Site
+- Ryerson University (now Toronto Metropolitan University)
+- University of Ontario Institute of Technology
+year_published: 2016
+last_updated: '2016-03-25'
+key_metrics: 8 historical scenarios over 300 years on the 43-acre site; 105 beta-tester exit interviews (96% engaged, 97% educational).
+tags:
+- fort-york
+- vr
+- battle-of-york
+- heritage
+- archived
+notes: Distinct from CyArk's 2017 LiDAR/photogrammetry documentation of Fort York (indexed in lidar-photogrammetry/cyark-fort-york-3d.yaml). Mobile/Google Cardboard VR project appears historical/offline.

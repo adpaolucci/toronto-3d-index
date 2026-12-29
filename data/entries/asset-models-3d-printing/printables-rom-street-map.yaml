@@ -1,0 +1,40 @@
+id: printables-rom-street-map
+name: Royal Ontario Museum Street Map (Printables)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://www.printables.com/model/925463-royal-ontario-museum-street-map
+summary: Cleaned-up multi-colour-ready 3D-printable block map surrounding the Royal Ontario Museum, sourced
+  from the City of Toronto 3D Massing archive with layered colour-swap instructions for base, trails/roads,
+  and buildings.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: Bounded by Bloor St (north), Queen's Park (east), Hoskin Ave (south), and St. George St
+    (west).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Jailenmo
+year_published: 2024
+last_updated: '2024-06-27'
+license: CC BY 4.0
+formats:
+- STL
+data_sources:
+- City of Toronto 3D Massing
+key_metrics: 1 file; 17 downloads, 184 views as of Dec 2026.
+tags:
+- 3d-print
+- printables
+- rom
+- 3d-massing
+- street-map

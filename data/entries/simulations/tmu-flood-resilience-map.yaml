@@ -5,30 +5,44 @@ entry_type:
 - web-app
 - research-paper
 url: https://spatial.blog.torontomu.ca/2024/11/26/explore-flood-resilience-in-toronto-an-interactive-mapping-tool/
+demo_url: https://experience.arcgis.com/experience/d4a088fd0d95440383ee4872a66498a5
 summary: Interactive ArcGIS Experience Builder tool combining Topographic Wetness Index (TWI), greenspaces,
-  and stormwater infrastructure to visualize urban flooding susceptibility and natural absorption zones
-  in Toronto.
+  pervious/impervious surfaces, and stormwater infrastructure to visualize urban flooding susceptibility
+  and natural absorption zones in Toronto.
 coverage:
   scope: city-of-toronto
 access: free-open
 status: static-snapshot
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
-  confidence: medium
+  method: fetched-page
+  confidence: high
+  notes: Fetched TMU Master of Spatial Analysis blog write-up and confirmed the linked ArcGIS Experience
+    Builder app returns HTTP 200.
 provenance:
   discovered_via: academic
   added_by: antigravity-agent
   added_date: '2026-12-28'
 creators:
-- Toronto Metropolitan University — Spatial Analysis
+- Shantelle Miller
+- Toronto Metropolitan University — Master of Spatial Analysis
 year_published: 2024
-last_updated: '2024-11-26'
+last_updated: '2025-01-02'
 tech_stack:
+- ArcGIS Pro
+- ArcGIS Online
 - ArcGIS Experience Builder
+data_sources:
+- Toronto Open Data Portal
+- Ontario Data Catalogue
+- Digital Elevation Model (DEM)
 tags:
 - flooding
 - stormwater
 - twi
 - resilience
 - academic
+- arcgis
+notes: SA8905 Fall 2024 geovisualization course project. Uses static normalized layers (DEM-derived TWI
+  classes, greenspace, surface permeability, catch basins/drainage points) without real-time precipitation
+  or runoff feeds.

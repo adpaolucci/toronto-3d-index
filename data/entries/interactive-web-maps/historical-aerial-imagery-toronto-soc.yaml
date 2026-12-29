@@ -1,0 +1,56 @@
+id: historical-aerial-imagery-toronto-soc
+name: Historical Aerial Imagery Toronto (School of Cities)
+category: interactive-web-maps
+entry_type:
+  - web-app
+  - source-code
+url: https://schoolofcities.github.io/historical-aerial-imagery-toronto/
+repo_url: https://github.com/schoolofcities/historical-aerial-imagery-toronto
+summary: >-
+  Open-source interactive temporal imagery viewer from U of T School of Cities
+  allowing side-by-side comparison of Toronto historical aerial photographs from
+  1947 and 1985 against modern imagery through 2025 with optional street-label
+  overlays.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: >-
+    Verified HTTP 200 on live viewer, MIT license and metadata via GitHub API,
+    and City of Toronto Open Data Gallery listing.
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - Jeff Allen
+  - U of T School of Cities
+last_updated: '2026-10-14'
+license: MIT
+open_source: true
+related_urls:
+  - label: City of Toronto Open Data Gallery
+    url: https://open.toronto.ca/gallery-item/historical-aerial-imagery-toronto/
+  - label: U of T Map & Data Library Blog Post
+    url: https://blogs.library.utoronto.ca/blog/creating-webpage-viewing-historical-aerial-imagery-toronto
+tech_stack:
+  - Svelte
+  - Vite
+  - OpenLayers
+data_sources:
+  - U of T Map and Data Library (1947 Toronto aerial photographs)
+  - City of Toronto Archives (1985 aerial photographs)
+key_metrics: 23 GitHub stars as of Dec 2026.
+tags:
+  - school-of-cities
+  - aerial-imagery
+  - temporal
+  - historical
+  - openlayers
+notes: >-
+  2D temporal raster comparison viewer (complements the City of Toronto Archives
+  historical aerial photo archive in historical-temporal/).

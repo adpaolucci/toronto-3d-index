@@ -1,0 +1,40 @@
+id: microsoft-canadian-building-footprints
+name: Microsoft Canadian Building Footprints
+category: official-open-data
+entry_type:
+- dataset
+url: https://github.com/microsoft/CanadianBuildingFootprints
+summary: Archived open dataset of 11.84 million AI-extracted building footprint polygons across every
+  Canadian province and territory (including Toronto and the GTA), generated from aerial imagery using
+  a ResNet34 + RefineNet semantic segmentation DNN.
+coverage:
+  scope: ontario-provincial
+  area_notes: All Canadian provinces and territories, including complete coverage across Toronto, the
+    GTA, and Ontario.
+access: free-open
+status: archived
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Microsoft
+year_published: 2019
+last_updated: '2024-11-07'
+open_source: true
+formats:
+- GeoJSON
+key_metrics: 11,842,186 polygons; reported 98.7% precision, 72.3% recall, 0.76 IoU; 203 GitHub stars.
+tags:
+- buildings
+- footprints
+- machine-learning
+- canada
+- archived
+notes: Repository is archived on GitHub (last pushed Nov 7, 2024; SPDX license reported as NOASSERTION).
+  Succeeded in many workflows by Overture Maps Buildings, which conflates Microsoft ML footprints with
+  OpenStreetMap.

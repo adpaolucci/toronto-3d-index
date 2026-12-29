@@ -1,0 +1,42 @@
+id: city-of-toronto-property-boundaries
+name: City of Toronto Property Boundaries
+category: official-open-data
+entry_type:
+- dataset
+url: https://open.toronto.ca/dataset/property-boundaries/
+summary: Daily-refreshed city-wide GIS parcel polygon dataset covering Common, Condo, Corridor, and Reserve
+  property types across Toronto — core parcel input for 3D zoning, FAR, shadow, and housing feasibility
+  models.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- City of Toronto — Information & Technology
+year_published: 2012
+last_updated: '2026-12-26'
+license: Open Government Licence – Toronto
+formats:
+- GeoJSON
+- CSV
+- GeoPackage
+- SHP
+key_metrics: 314.6 MB package (WGS84 and MTM10); 49 MB WGS84 GeoJSON ZIP; 57.6 MB WGS84 SHP ZIP; refreshed
+  daily.
+tags:
+- parcels
+- cadastre
+- planning
+- backbone-data
+- municipal
+notes: For general planning only (not a legal plan of survey); OBJECTID values are not persistent across
+  updates. Portal header displays the same 'Retired' label quirk seen across active open.toronto.ca datasets
+  in Dec 2026.

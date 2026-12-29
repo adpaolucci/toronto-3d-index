@@ -25,6 +25,9 @@ provenance:
 creators:
 - John Fewell
 year_published: 2026
+related_urls:
+- label: Companion 3D Model (Isometric Toronto 3D)
+  url: https://iso3d.sloptoronto.ca/
 tech_stack:
 - OpenSeadragon
 - Cesium ion

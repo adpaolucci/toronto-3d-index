@@ -3,17 +3,20 @@ name: Ontario Digital Terrain Model (LiDAR-Derived)
 category: official-open-data
 entry_type:
 - dataset
+- api-tiles
 url: https://geohub.lio.gov.on.ca/maps/mnrf::ontario-digital-terrain-model-lidar-derived/about
 summary: Provincial bare-earth raster terrain model derived from classified aerial LiDAR point clouds,
-  distributed in 1 km × 1 km tiles covering Toronto, the GTA, and southern Ontario.
+  distributed in 1 km × 1 km tiles and via ArcGIS ImageServer covering Toronto, the GTA (including GTA
+  Lidar 2023), and southern Ontario.
 coverage:
   scope: ontario-provincial
-  area_notes: Compiled from multiple acquisition projects across Ontario including the GTA.
+  area_notes: Compiled from multiple acquisition projects across Ontario including Greater Toronto Area
+    Lidar 2023.
 access: free-open
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
 provenance:
   discovered_via: open-data-portal
@@ -23,9 +26,18 @@ creators:
 - Government of Ontario — MNRF / Geospatial Ontario
 last_updated: '2026-05-25'
 related_urls:
+- label: ArcGIS ImageServer Endpoint
+  url: https://ws.geoservices.lrc.gov.on.ca/arcgis5/rest/services/Elevation/Ontario_DTM_LidarDerived/ImageServer
 - label: data.ontario.ca Catalog Record
   url: https://data.ontario.ca/dataset/ontario-digital-terrain-model-lidar-derived
+- label: Open Canada Mirror (Direct GTA DTM ZIP Links)
+  url: https://open.canada.ca/data/en/dataset/7c3d7022-2631-45bc-8f6b-f3d51b7779a7
+- label: Ontario Elevation Mapping Program Hub
+  url: https://geohub.lio.gov.on.ca/pages/ontario-elevation-mapping-program
 license: Open Government Licence – Ontario
+formats:
+- Raster
+- ArcGIS ImageServer
 key_metrics: 1 km × 1 km non-overlapping raster tiles.
 tags:
 - dtm
@@ -33,3 +45,5 @@ tags:
 - lidar
 - elevation
 - ontario
+- gta
+notes: Specifications, sensors, and acquisition parameters vary by underlying project block.

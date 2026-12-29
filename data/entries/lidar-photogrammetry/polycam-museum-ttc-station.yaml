@@ -1,0 +1,35 @@
+id: polycam-museum-ttc-station
+name: Museum TTC Subway Station (Polycam 3D Capture)
+category: lidar-photogrammetry
+entry_type:
+- mesh-model
+- web-app
+url: https://poly.cam/capture/BBD9471A-71E6-4846-9709-F69281F52392
+summary: Publicly indexed Polycam 3D capture of Toronto's Museum TTC subway station, viewable in a
+  WebGPU-capable browser or via the Polycam app.
+coverage:
+  scope: landmark-site
+  area_notes: Museum TTC subway station, Queen's Park, Toronto.
+access: free-open
+status: unknown
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: medium
+  notes: Fetched page confirmed title and WebGPU viewer shell, but full capture metadata (creator,
+    capture type, polygon count, license) did not render in headless non-WebGPU browser.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+tech_stack:
+- Polycam
+- WebGPU
+tags:
+- polycam
+- ttc
+- subway
+- interior-scan
+- webgpu
+notes: Requires a WebGPU-capable browser (or Android 12+ / Polycam app) to view and inspect full capture
+  details.

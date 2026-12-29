@@ -4,25 +4,31 @@ category: underground-indoor-transit
 entry_type:
 - web-app
 url: https://pathmap.to/
-summary: Interactive multi-level web map of Toronto's underground PATH network supporting Street, -0.5,
-  -1, and -2 floor switching and accessible routing directions.
+summary: Interactive multi-level 3D web map of Toronto's underground PATH network built by Mappedin, supporting Street Level, Underground Level -0.5, -1, and -2 floor switching, business/destination routing, and accessible directions.
 coverage:
   scope: downtown-core
 access: free-open
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
+  notes: Directly fetched pathmap.to (floor levels Street, -0.5, -1, -2; Accessible Directions) and blogTO Aug 28, 2024 launch article.
 provenance:
   discovered_via: web-search
   added_by: antigravity-agent
   added_date: '2026-12-28'
 creators:
-- Mappedin
+- Mappedin (Waterloo / Toronto team)
+year_published: 2024
+related_urls:
+- label: blogTO Launch Report (Aug 2024)
+  url: https://www.blogto.com/city/2024/08/path-map-toronto/
 tags:
 - path
 - underground
 - wayfinding
 - accessibility
 - indoor
+- mappedin
+notes: Built in-house by Mappedin's Ontario team as a free interactive 3D alternative to static PATH PDF maps; spans multi-level complexes such as Eaton Centre and flags ~60 decision points across the network (per secondary coverage).

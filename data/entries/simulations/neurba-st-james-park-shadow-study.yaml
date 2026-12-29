@@ -1,0 +1,53 @@
+id: neurba-st-james-park-shadow-study
+name: St. James Park 8 m Tower Stepback Shadow Study (Neurba)
+category: simulations
+entry_type:
+- simulation
+- dataset
+- research-paper
+url: https://www.neurba.com/case-studies/toronto-park-shadow-study
+summary: Reproducible urban shadow simulation comparing existing conditions against two hypothetical
+  42 m tower designs south of King Street East on Toronto's St. James Park across four seasonal dates
+  (Mar, Jun, Sep, Dec 2026), with downloadable CSV/GeoJSON outputs and rerun instructions.
+coverage:
+  scope: downtown-core
+  area_notes: St. James Park (13,113 m²) and surrounding buildings within a 3 km radius south of King
+    Street East.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched full Neurba case study page (published Nov 18, 2026) and verified City of Toronto Open
+    Data Gallery listing (both HTTP 200).
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Neurba Ltd
+year_published: 2026
+last_updated: '2026-11-18'
+related_urls:
+- label: City of Toronto Open Data Gallery
+  url: https://open.toronto.ca/gallery-item/how-an-8m-tower-stepback-changed-the-shadow-on-st-james-park/
+formats:
+- CSV
+- GeoJSON (EPSG:32617)
+- Markdown
+data_sources:
+- City of Toronto 3D Massing (2025)
+- City of Toronto Parks
+- Toronto Centreline (TCL)
+key_metrics: 302,933 roof facets within 3 km; Sep 21 11:18 a.m. new shadow cut 39% (635 m² to 386 m²,
+  4.8% to 2.9% of park); Dec 21 peak cut 17% (1,805 m² to 1,491 m²).
+tags:
+- shadows
+- park
+- urban-design
+- stepback
+- massing
+notes: Hypothetical illustration (not a development application), run independently of Neurba Canvas.
+  Assumes flat terrain and excludes park trees and approved-but-unbuilt projects. Sun angles use NOAA
+  Solar Calculator equations checked against NREL SPA (≤0.006° difference).

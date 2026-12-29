@@ -1,0 +1,43 @@
+id: supersplat-toronto-alley-ccby
+name: Toronto Alley — CC BY 4.0 Gaussian Splat (SuperSplat)
+category: lidar-photogrammetry
+entry_type:
+- web-app
+- point-cloud
+- dataset
+url: https://superspl.at/scene/df577d63
+summary: Openly licensed (CC BY 4.0), downloadable 3D Gaussian Splat of a Toronto alleyway reconstructed
+  from 2K video clips using Postshot and RealityScan, hosted on SuperSplat by creator ndb3dgj.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: Downtown/urban Toronto alleyway (exact street not named).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- ndb3dgj
+year_published: 2026
+last_updated: '2026-12-07'
+license: CC BY 4.0
+tech_stack:
+- SuperSplat
+- PlayCanvas
+- Postshot
+- RealityScan
+key_metrics: 2.8M splats (132.1 MB).
+tags:
+- gaussian-splatting
+- 3dgs
+- supersplat
+- postshot
+- realityscan
+- downloadable
+notes: One of the few verified Toronto 3DGS scenes explicitly marked downloadable under CC BY 4.0 on
+  SuperSplat.

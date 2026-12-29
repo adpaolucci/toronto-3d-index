@@ -27,8 +27,14 @@ year_published: 2026
 last_updated: '2026-10-07'
 open_source: true
 tech_stack:
+- TypeScript
+- deck.gl
+- MapLibre GL
+- luma.gl
+- Hono
+- Vite
+- Cloudflare Workers
 - Node.js
-- Static Site
 data_sources:
 - TTC GTFS/RT
 - GO Transit GTFS
@@ -41,4 +47,5 @@ tags:
 - up-express
 - live-transit
 notes: Requires accepting Metrolinx's Access and Use Agreement when downloading GO/UP schedule data via
-  `npm run data`.
+  `npm run data`. Includes a static build mode and Cloudflare Worker proxy for the TTC feed; no explicit
+  license detected in repo metadata as of Dec 2026.

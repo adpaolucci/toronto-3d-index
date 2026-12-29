@@ -1,0 +1,53 @@
+id: dialog-solidcad-toronto-scan-to-bim
+name: DIALOG & SolidCAD — 7-Trillion-Point Toronto Sub-Basement Scan-to-BIM
+category: commercial-aec-platforms
+entry_type:
+- point-cloud
+- mesh-model
+url: https://www.autodesk.com/autodesk-university/class/ReCaping-7-Trillion-Points-Project-2017
+summary: Autodesk University 2017 AEC case study documenting laser scanning and Scan-to-BIM
+  modeling of 600,000+ sq ft across five sub-basement levels of a full city block in
+  Toronto's Financial District ("Project X") into LOD 200 Autodesk Revit models.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: Unnamed full city block in downtown Toronto's Financial District (~460
+    ft frontage, 5 sub-basement levels under multiple office towers; NDA).
+access: archived-offline
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified full AU 2017 class description and speaker transcript directly on
+    autodesk.com.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- DIALOG
+- SolidCAD
+year_published: 2017
+formats:
+- FLS
+- RVT
+tech_stack:
+- FARO X330/X350
+- FARO Scene
+- ClearEdge EdgeWise
+- Autodesk ReCap
+- FARO PointSense
+- Autodesk Revit
+- Collaboration for Revit
+key_metrics: 1,150 scans (~7 trillion points, ~600 GB) across 600,000+ sq ft (5 sub-basement
+  levels); 191 hours scanning and 64 hours registration; LOD 200 output.
+tags:
+- financial-district
+- scan-to-bim
+- laser-scanning
+- point-cloud
+- revit
+- aec
+notes: Client and exact street address remain confidential under NDA. Note transcript
+  contains a minor typo saying "11,000 scanned" alongside the repeated verified figure
+  of 1,100–1,150 scans.

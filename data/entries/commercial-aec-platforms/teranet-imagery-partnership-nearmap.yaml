@@ -1,0 +1,57 @@
+id: teranet-imagery-partnership-nearmap
+name: Teranet Imagery Partnership Program (Nearmap Canada)
+category: commercial-aec-platforms
+entry_type:
+- api-tiles
+- mesh-model
+- platform
+url: https://www.teranet.ca/geospatial-solutions/teranet-imagery-partnership-program/
+summary: Subscription imagery-as-a-service (IAAS) program from Toronto-headquartered
+  Teranet distributing biannual leaf-on/leaf-off Nearmap aerial imagery for Canadian
+  urban centres alongside citywide 15 cm textured mesh/3D models, LOD building creation,
+  and mobile/aerial LiDAR services.
+coverage:
+  scope: ontario-provincial
+  area_notes: Covers urban centres across Canada; Nearmap publicly reports 64% Canadian
+    population coverage, though Toronto is not individually itemized on the public
+    product page.
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Teranet browse output truncated; program specs verified from verbatim Teranet
+    search snippets and Nearmap milestone/Ecopia releases. Exact Toronto 3D mesh tile
+    bounds require vendor quote.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Teranet Inc.
+- Nearmap
+related_urls:
+- label: Nearmap Oblique Aerial Imagery
+  url: https://www.nearmap.com/products/imagery/oblique
+- label: Nearmap 15-Year Milestones (Canada 2019)
+  url: https://www.nearmap.com/blog/15-years-of-tech-innovation-in-nearmap-history
+- label: Nearmap & ArcGIS Urban 3D Mesh Integration
+  url: https://www.nearmap.com/blog/arcgis-urban-with-nearmap-3d-imagery
+- label: Ecopia AI & Nearmap Partnership (Aug 2023)
+  url: https://www.ecopiatech.com/resources/news/ecopia-ai-nearmap-partner-to-create-advanced-3d-vector-map-products-for-urban-areas-across-north-america
+formats:
+- 3D Tiles
+- SLPK
+key_metrics: 2x/yr capture (leaf-on/leaf-off); 5.8-15 cm GSD ortho, 7.5 cm GSD oblique,
+  15 cm GSD textured mesh/3D models; Nearmap cites 64% Canadian population coverage.
+tags:
+- aerial-imagery
+- nearmap
+- teranet
+- textured-mesh
+- lidar
+- commercial
+notes: Nearmap expanded into Canada in 2019 and supports SLPK (ArcGIS Urban) and OGC
+  3D Tiles delivery. Verify city-specific Toronto 3D textured mesh availability and
+  current Canadian GSD directly with Teranet/Nearmap before procurement.

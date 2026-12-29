@@ -1,0 +1,65 @@
+id: aster-toronto-housing-transit-3d
+name: ASTER — Toronto Housing, Transit & 3D Explorer
+category: interactive-web-maps
+entry_type:
+  - web-app
+  - source-code
+url: https://kvishal1012.github.io/toronto_network_analysis/
+repo_url: https://github.com/KVishal1012/toronto_network_analysis
+demo_url: https://aster-civic.vercel.app
+summary: >-
+  Open-source, browser-based civic screening tool evaluating proposed Toronto
+  Development Pipeline housing against scheduled TTC transit frequency, with
+  interactive 3D massing context (City Hall and Yonge–Eglinton), walkability
+  rings, and Ontario EWRB energy/water benchmarks.
+coverage:
+  scope: city-of-toronto
+  area_notes: >-
+    City-wide screening across 158 neighbourhoods; interactive 3D context view
+    focuses on Downtown (City Hall) and Midtown (Yonge–Eglinton).
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - Koushik Vishal Annamalai
+year_published: 2026
+last_updated: '2026-12-27'
+license: MIT
+open_source: true
+related_urls:
+  - label: City of Toronto Open Data Gallery
+    url: https://open.toronto.ca/gallery-item/aster-toronto-housing-transit-3d-explorer/
+tech_stack:
+  - TypeScript
+  - React
+  - Vite
+  - MapLibre GL
+  - Python
+data_sources:
+  - City of Toronto Development Pipeline
+  - City of Toronto Development Applications
+  - City of Toronto 3D Massing
+  - Address Points (Municipal)
+  - Toronto Centreline (TCL)
+  - Merged GTFS - TTC Routes and Schedules
+  - Ontario Energy and Water Reporting and Benchmarking (EWRB) 2024
+key_metrics: >-
+  2,391 Development Pipeline records across 158 neighbourhoods; 535 unlocated
+  and 499 missing-unit records surfaced; 2,451 EWRB benchmark properties.
+tags:
+  - housing
+  - transit
+  - development-proposals
+  - maplibre
+  - 3d-massing
+  - civic-tech
+notes: >-
+  Interactive 3D massing context is accessible via the /#view=3d route with
+  collision-checked geometric replacement boxes.

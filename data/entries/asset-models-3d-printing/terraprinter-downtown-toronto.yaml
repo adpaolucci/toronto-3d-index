@@ -22,7 +22,16 @@ provenance:
   added_by: antigravity-agent
   added_date: '2026-12-28'
 creators:
-- TerraPrinter
+- TerraPrinter (Capital Coders Inc.)
+related_urls:
+- label: Full Toronto 3D City Map (4 km area)
+  url: https://terraprinter.com/maps/toronto/
+- label: Casa Loma 3D Landmark Model
+  url: https://terraprinter.com/landmarks/casa-loma/
+- label: Rogers Centre 3D Landmark Model
+  url: https://terraprinter.com/landmarks/rogers-centre/
+- label: CN Tower on Real Terrain (map-only, trademark)
+  url: https://terraprinter.com/landmarks/cn-tower/
 formats:
 - STL
 - 3MF

@@ -1,0 +1,43 @@
+id: tmu-subway-string-model-animation
+name: 3D String Mapping & Textured Animation — Toronto Subway Network
+category: underground-indoor-transit
+entry_type:
+- physical-model
+- research-paper
+- video-timelapse
+url: https://spatial.blog.torontomu.ca/2025/01/02/3d-string-mapping-and-textured-animation-an-exploration-of-subway-networks-in-toronto-and-athens/
+summary: TMU Master of Spatial Analysis project pairing a DIY pine-wood-and-thread 3D physical string map of Toronto's TTC subway lines with a textured ArcGIS Pro animated timeline adding Line 5 Eglinton and the future Ontario Line (compared alongside Athens).
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: TMU MSA blog post fetched directly confirming author (Sarah Delima), SA8905 Fall 2024 course, physical materials, and ArcGIS Pro methodology.
+provenance:
+  discovered_via: academic
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Sarah Delima
+- Toronto Metropolitan University
+year_published: 2025
+last_updated: '2025-01-02'
+tech_stack:
+- ArcGIS Pro
+- ArcGIS Online
+- Microsoft Clipchamp
+data_sources:
+- City of Toronto Municipal Boundary
+- TTC Subway Network dataset
+- Metrolinx interactive maps (Line 5 Eglinton and Ontario Line)
+tags:
+- ttc
+- subway
+- ontario-line
+- physical-model
+- arcgis-pro
+- tmu
+notes: Physical thread model reflects existing TTC lines (including legacy Line 3) while the companion digital animation manually geocodes Line 5 and Ontario Line stations.

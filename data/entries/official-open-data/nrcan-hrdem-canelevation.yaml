@@ -1,0 +1,55 @@
+id: nrcan-hrdem-canelevation
+name: NRCan High Resolution Digital Elevation Model (HRDEM)
+category: official-open-data
+entry_type:
+- dataset
+- api-tiles
+url: https://open.canada.ca/data/en/dataset/957782bf-847c-4644-a757-e383c0057995
+summary: Federal CanElevation Series product offering airborne LiDAR-derived 1 m and 2 m Digital Terrain
+  Models (DTM), Digital Surface Models (DSM), slope, aspect, and shaded relief products referenced to
+  CGVD2013 across southern Canada including Toronto and the GTA.
+coverage:
+  scope: ontario-provincial
+  area_notes: Canada-wide NRCan CanElevation product; southern Canada (including Toronto and GTA) is served
+    from airborne LiDAR at 1 m (10×10 km) or 2 m (20×20 km) tiles.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Natural Resources Canada (NRCan) — Geoscience and Earth Monitoring Sector
+year_published: 2017-2026
+last_updated: '2026-10-26'
+related_urls:
+- label: HRDEM STAC API Search (hrdem-lidar)
+  url: https://datacube.services.geo.ca/stac/api/search?collections=hrdem-lidar
+- label: GEO.CA Map Browser Record
+  url: https://app.geo.ca/en-ca/map-browser/record/957782bf-847c-4644-a757-e383c0057995
+- label: National Elevation Data Strategy
+  url: https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/national-elevation-data-strategy
+license: Open Government Licence – Canada
+formats:
+- GeoTIFF
+- STAC API
+- SHP
+- KMZ
+- ArcGIS REST
+key_metrics: 1 m (10 km × 10 km) or 2 m (20 km × 20 km) LiDAR tiles in UTM NAD83 (CSRS), vertical datum
+  CGVD2013; rated Very Good (101 ratings).
+tags:
+- hrdem
+- canelevation
+- dtm
+- dsm
+- lidar
+- elevation
+- nrcan
+- stac
+notes: Distributed by acquisition project without edge-matching between separate projects; use HRDEM
+  Mosaic for a seamless continuous layer.

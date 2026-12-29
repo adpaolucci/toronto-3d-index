@@ -1,0 +1,39 @@
+id: sketchfab-old-city-hall-foliate-head
+name: Old Toronto City Hall Foliate Head Point Cloud (Sketchfab)
+category: lidar-photogrammetry
+entry_type:
+- point-cloud
+- web-app
+url: https://sketchfab.com/3d-models/foliate-head-pointcloud-old-toronto-city-hall-cc258903722542bca94bda8bac077099
+summary: Ground-level photogrammetric point cloud of a Romanesque Revival foliate head carving on Old
+  Toronto City Hall (1899), captured with a Lumix FZ200 at 20x optical zoom and processed in Agisoft
+  PhotoScan; winning entry in The Art of the Pointcloud.
+coverage:
+  scope: landmark-site
+  area_notes: Old Toronto City Hall architectural facade detail, downtown Toronto.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Kenneth Lymer (@klymer41)
+year_published: 2018
+last_updated: '2018-07-10'
+tech_stack:
+- Agisoft PhotoScan
+- Sketchfab
+key_metrics: 672.9k vertices (point cloud, 0 triangles); 408 views.
+tags:
+- photogrammetry
+- point-cloud
+- heritage
+- architecture
+- old-city-hall
+- sketchfab
+notes: Viewable in browser on Sketchfab; no download license shown on the fetched page.

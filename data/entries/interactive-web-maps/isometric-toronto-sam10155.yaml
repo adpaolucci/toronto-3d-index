@@ -1,0 +1,40 @@
+id: isometric-toronto-sam10155
+name: Isometric Toronto (sam10155)
+category: interactive-web-maps
+entry_type:
+  - web-app
+url: https://sam10155.github.io/isometric-cities/toronto/
+summary: >-
+  Zoomable AI-generated isometric pixel-art map sample of downtown Toronto
+  (roughly Bathurst Street to the Don River and Bloor Street to the harbour),
+  derived from Google 3D data and inspired by isometric.nyc.
+coverage:
+  scope: downtown-core
+  area_notes: Bathurst Street to Don River, Bloor Street to Lake Ontario harbour.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - sam10155
+year_published: 2026
+last_updated: 2026-08
+related_urls:
+  - label: Isometric Cities Listing
+    url: https://isometriccities.com/cities/toronto/
+data_sources:
+  - Google 3D data
+tags:
+  - isometric
+  - pixel-art
+  - ai-generated
+  - downtown
+notes: >-
+  Part of a multi-city Canadian pixel-art series alongside Montreal, Ottawa,
+  Victoria, and Vancouver samples.

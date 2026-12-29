@@ -11,7 +11,8 @@ Expand, verify, deduplicate, and keep accurate this index of **3D models, maps, 
 1. **Read the taxonomy & existing catalog first:**
    - Check [`data/categories.yaml`](data/categories.yaml) and [`docs/TAXONOMY.md`](docs/TAXONOMY.md).
    - Check existing files under `data/entries/` (or search [`docs/CATALOG.md`](docs/CATALOG.md)) to avoid duplicates.
-   - Check [`docs/ROADMAP.md`](docs/ROADMAP.md) for high-priority gaps (e.g., Gaussian splats, PATH indoor CAD, wind/CFD/noise simulations, Cities: Skylines II, X/Bluesky/Reddit-only indie projects).
+   - Check [`docs/ROADMAP.md`](docs/ROADMAP.md) for **currently observed gaps** (e.g., Luma/Scaniverse/KIRI 3DGS captures, `#30DayMapChallenge` X/Bluesky/TikTok indie builds, CS2 full-Toronto Paradox Mods map, YTZ indoor map, PATH CAD/IMDF, Borealis DOIs, York Region LiDAR, 49 `search-snippet`/`medium` verification upgrades) and its **Known Gotchas & False-Positive Traps** table.
+   - Use the gap-specific copy-paste prompts in [`docs/AI_RESEARCH_PLAYBOOK.md`](docs/AI_RESEARCH_PLAYBOOK.md#targeted-prompts-for-currently-observed-gaps-post-wave-2) matching your model's tool access.
 2. **Discover candidates using whatever tools you have:**
    - Follow the channel-specific guide in [`docs/AI_RESEARCH_PLAYBOOK.md`](docs/AI_RESEARCH_PLAYBOOK.md) and source list in [`docs/SOCIAL_DISCOVERY_SOURCES.md`](docs/SOCIAL_DISCOVERY_SOURCES.md).
 3. **Verify before adding (strict anti-hallucination rule):**
@@ -51,13 +52,14 @@ Expand, verify, deduplicate, and keep accurate this index of **3D models, maps, 
 
 ## Hard Rules (Do Not Violate)
 
-- **No duplicates:** Check normalized URLs (`validate.py` also enforces this) and project aliases (e.g., *Little Canada* = *Pocket Planet Canada*; *BuildingTO.ca* ≠ *BuildTheEarth Canada*).
+- **No duplicates:** Check normalized URLs (`validate.py` also enforces this) and project aliases (e.g., *Little Canada* = *Pocket Planet Canada*; *BuildingTO.ca* ≠ *BuildTheEarth Canada*; Ahmed Nadar's *TinyToronto* ≠ Ricky Zhang's *Tiny Toronto*).
 - **No spam / SEO farms / pure listicles / link-shorteners:** Index primary resources, official portals, real community creations, or high-value hubs — not SEO wrapper blogs, affiliate pages, or generic AI scraper posts.
 - **No invented dates:** Use today's ISO date (`YYYY-MM-DD`) for `last_verified` and `provenance.added_date` only when you actually checked the resource on that date. Omit `year_published` or `last_updated` if unknown.
-- **No fake license claims:** Omit `license` if not explicitly stated on the page/repo; never assume MIT or CC-BY.
+- **No fake license claims:** Omit `license` if not explicitly stated on the page/repo (or if sources conflict, e.g., website vs Zenodo); never assume MIT or CC-BY.
 - **Respect privacy & terms:** Never include personal contact emails, home addresses, private Discord invite tokens, gated credentials, or pirated/copyright-infringing rips of proprietary maps.
-- **Disclose caveats in `notes`:** Flag rebrands, retired badges, paywalls, non-commercial AI licenses, WebGPU requirements, missing public hosting, or partial Toronto coverage.
-- **Distinguish Toronto vs GTA vs Global:** Set `coverage.scope` accurately (`downtown-core`, `old-toronto`, `city-of-toronto`, `gta-gtha`, `ontario-provincial`, `global-with-toronto`, etc.).
+- **Watch for known false positives & portal quirks:** Do **not** mark active `open.toronto.ca` datasets as `archived` solely because extracted header text shows `"Retired"` (confirmed template quirk). See [`docs/ROADMAP.md#known-gotchas--false-positive-traps`](docs/ROADMAP.md#known-gotchas--false-positive-traps) for full details.
+- **Disclose caveats in `notes`:** Flag rebrands, paywalls, non-commercial AI licenses, WebGPU requirements, missing public hosting, or partial Toronto coverage.
+- **Distinguish Toronto vs GTA vs Global:** Set `coverage.scope` accurately (`downtown-core`, `old-toronto`, `city-of-toronto`, `gta-gtha`, `ontario-provincial`, `global-with-toronto`, etc.). Note `canada-national` does not yet exist in `schema/entry.schema.json`.
 
 ## Updating Existing Entries vs Adding New Ones
 

@@ -1,0 +1,46 @@
+id: yonge-tomorrow-aimsun-model
+name: yongeTOmorrow EA — Aimsun Next Corridor Traffic Model (incl. King St EA)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://www.toronto.ca/wp-content/uploads/2021/11/988e-yonge-tomorrow-esr-appendix-n-traffic-model-round2.pdf
+summary: City of Toronto / Steer Aimsun Next traffic microsimulation technical reports supporting the
+  yongeTOmorrow Environmental Assessment (Queen to College), built upon the calibrated October 2017
+  King Street EA Study Aimsun Next AM-peak model.
+coverage:
+  scope: downtown-core
+  area_notes: Downtown Yonge Street corridor (yongeTOmorrow EA) and connected King Street EA network.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+  notes: Verified HTTP 200 and PDF metadata/sizes on both Appendix N (2.87 MB, Sept 2019) and Appendix
+    O (May 2021); text confirmed via search snippets.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Steer
+- City of Toronto
+year_published: 2019
+last_updated: '2021-11'
+related_urls:
+- label: Appendix O — Design Concept Evaluation Report (PDF)
+  url: https://www.toronto.ca/wp-content/uploads/2021/11/976c-yonge-tomorrow-esr-appendix-o-traffic-model-round3.pdf
+tech_stack:
+- Aimsun Next
+formats:
+- PDF
+tags:
+- traffic
+- aimsun
+- microsimulation
+- yonge-street
+- king-street
+- municipal
+notes: Technical report only; the underlying proprietary Aimsun Next model files are not publicly downloadable.
+  Follows the City of Toronto Methodology for Aimsun Modeling.

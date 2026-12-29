@@ -1,0 +1,58 @@
+id: urban-activity-atlas-soc
+name: Urban Activity Atlas (2D/3D View, School of Cities)
+category: interactive-web-maps
+entry_type:
+  - web-app
+  - source-code
+url: https://schoolofcities.github.io/urban-activity-atlas/
+repo_url: https://github.com/schoolofcities/urban-activity-atlas
+summary: >-
+  Interactive MapLibre and PMTiles atlas comparing human activity intensity
+  across the 300 largest US and Canadian metropolitan regions (including
+  Toronto) from April 2019 to March 2025 using 6-digit geohashes derived from
+  Cuebiq mobile data, with a built-in 2D/3D View toggle and period comparison.
+coverage:
+  scope: global-with-toronto
+  area_notes: Covers 300 largest US and Canadian metro regions, including the Toronto CMA.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified live page (incl. 2D/3D View toggle and time periods) plus GitHub package.json.
+provenance:
+  discovered_via: academic
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - Julia Greenberg
+  - Aniket Kali
+  - Jeff Allen
+  - Karen Chapple
+  - Yihoi Jung
+  - U of T School of Cities
+year_published: 2025
+last_updated: '2026-04-28'
+open_source: true
+tech_stack:
+  - SvelteKit
+  - MapLibre GL
+  - PMTiles
+  - Protomaps
+  - D3
+data_sources:
+  - Cuebiq anonymized mobile device stops (Apr 2019–Mar 2025)
+  - OpenStreetMap (via Protomaps)
+key_metrics: 300 US and Canadian metropolitan regions; 3 annual periods (2019–2025).
+tags:
+  - school-of-cities
+  - mobility
+  - maplibre
+  - pmtiles
+  - geohash
+  - temporal
+notes: >-
+  No explicit license detected in repo metadata as of Dec 2026. Activity levels
+  are normalized within each metro region and are not directly comparable across
+  cities.

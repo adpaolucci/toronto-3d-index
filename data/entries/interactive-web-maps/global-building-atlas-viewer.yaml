@@ -1,0 +1,62 @@
+id: global-building-atlas-viewer
+name: GlobalBuildingAtlas LoD1 3D Viewer
+category: interactive-web-maps
+entry_type:
+  - web-app
+  - dataset
+  - research-paper
+  - source-code
+url: https://tubvsig-so2sat-vm1.srv.mwn.de/
+repo_url: https://github.com/zhu-xlab/GlobalBuildingAtlas
+summary: >-
+  Interactive global 3D LoD1 building web viewer from Technical University of
+  Munich visualizing 2.68 billion building instances and 3 m height maps derived
+  from PlanetScope satellite imagery and fused open footprints, covering Toronto
+  and the GTA with a WFS endpoint.
+coverage:
+  scope: global-with-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - Xiao Xiang Zhu et al.
+  - Technical University of Munich (TUM)
+  - Munich Center for Machine Learning
+year_published: 2025
+last_updated: '2026-07-06'
+license: MIT with Commons Clause (code, non-commercial)
+open_source: true
+related_urls:
+  - label: ESSD Data Description Paper (CC BY 4.0)
+    url: https://essd.copernicus.org/articles/17/6647/2025/
+  - label: mediaTUM Dataset DOI
+    url: https://doi.org/10.14459/2025mp1782307
+  - label: Maps Mania Overview
+    url: https://googlemapsmania.blogspot.com/2025/12/introducing-global-building-atlas.html
+data_sources:
+  - PlanetScope satellite imagery (3 m)
+  - OpenStreetMap
+  - Google Open Buildings
+  - Microsoft Building Footprints
+  - LiDAR training sets
+key_metrics: >-
+  2.75 billion building polygons; 2.68 billion LoD1 3D instances (>97% height
+  completeness); 3 m × 3 m height map; 2,338 GitHub stars as of Dec 2026.
+tags:
+  - lod1
+  - global-viewer
+  - satellite
+  - academic
+  - wfs
+notes: >-
+  Machine-learning-derived heights carry RMSE of 1.5–8.9 m across continents;
+  terms-of-use notice states the webviewer is for interactive visualization
+  only. ESSD paper is CC BY 4.0; GitHub repo LICENSE is MIT License with
+  Commons Clause Restriction (non-commercial, hence GitHub SPDX NOASSERTION).

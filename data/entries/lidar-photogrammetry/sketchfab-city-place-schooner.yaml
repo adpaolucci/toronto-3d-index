@@ -1,0 +1,40 @@
+id: sketchfab-city-place-schooner
+name: CityPlace Schooner Remains at Fort York (Sketchfab)
+category: lidar-photogrammetry
+entry_type:
+- mesh-model
+- web-app
+url: https://sketchfab.com/3d-models/city-place-schooner-88ce67d26abf460196a4a3b5bb4ce302
+summary: Archaeological photogrammetry 3D model of 19th-century schooner remains unearthed during CityPlace
+  construction in 2015 and housed at Fort York National Historic Site, produced by Texas A&M University's
+  Nautical Archaeology Program.
+coverage:
+  scope: landmark-site
+  area_notes: Fort York National Historic Site, Toronto (discovered in CityPlace).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Chris Dostal (@dostalc)
+- Julia Herbst
+- Texas A&M University — Nautical Archaeology Program
+year_published: 2018
+last_updated: '2018-08-20'
+tech_stack:
+- Sketchfab
+key_metrics: 1.7M triangles, 958.5k vertices; 1,034 views.
+tags:
+- photogrammetry
+- archaeology
+- fort-york
+- heritage
+- sketchfab
+notes: Viewable in browser on Sketchfab; no download button or Creative Commons license shown on the
+  fetched page.

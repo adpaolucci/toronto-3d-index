@@ -1,0 +1,43 @@
+id: toronto-1837-model-city-storymap
+name: Toronto 1837 — A Model City (Interactive Virtual Exhibit)
+category: historical-temporal
+entry_type:
+- web-app
+url: https://storymaps.arcgis.com/stories/c34c31ca097a40ac80295a8a81c8e800
+summary: Interactive ArcGIS StoryMaps virtual edition of the physical 1837 Toronto scale model displayed at Toronto's First Post Office, digitally mapped by Mike Carter (Jan 2025) with close-up photography by Sophie Heins and audio narration across ~50 early landmarks.
+coverage:
+  scope: old-toronto
+  area_notes: 1837 Town of York / early City of Toronto core, shoreline, and Taddle Creek (Old Town / St. Lawrence to Moss Park and Yonge).
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Both the ArcGIS StoryMap page and Town of York Historical Society Exhibits page fetched directly confirming Jan 15, 2025 date and credits.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Mike Carter (digital mapping)
+- Sophie Heins (photography)
+- Town of York Historical Society (Toronto's First Post Office)
+year_published: 2025
+last_updated: '2025-01-15'
+related_urls:
+- label: Toronto's First Post Office Virtual Exhibits
+  url: https://www.townofyork.com/exhibits
+tech_stack:
+- ArcGIS StoryMaps
+data_sources:
+- Toronto in 1837 physical scale model (Toronto's First Post Office)
+- 'Toronto in 1837: A Model City companion book (1995)'
+tags:
+- town-of-york
+- '1837'
+- storymap
+- virtual-exhibit
+- lost-buildings
+- shoreline
+notes: Virtual exhibit reproduces text from the 1995 companion book (museum notes some narratives may differ from current historical scholarship). Companion physical scale model is indexed separately in physical-scale-models/.

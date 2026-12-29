@@ -1,0 +1,53 @@
+id: first-base-solutions-mapwarehouse
+name: First Base Solutions — MapWarehouse / MapCast / VuMAP (Toronto & GTA)
+category: commercial-aec-platforms
+entry_type:
+- dataset
+- platform
+url: https://maps.firstbasesolutions.com/coverage.php
+summary: Commercial Canadian aerial mapping catalog (Markham-based First Base Solutions)
+  offering multi-year 8 cm Toronto orthophotos (2014-2025), GTA regional imagery, 1
+  m Airborne Imaging bare-earth LiDAR DTMs, GTA 1 m contours, Teranet 2026 parcels,
+  and legacy 2007 Toronto 3D building models.
+coverage:
+  scope: gta-gtha
+  area_notes: Extensive coverage of Toronto, York, Peel, Durham, Halton, Mississauga,
+    Brampton, and broader Ontario (plus select Alberta/Atlantic cities).
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified full dataset list directly on maps.firstbasesolutions.com/coverage.php;
+    tile/subscription pricing observed in support article snippet.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- First Base Solutions Inc.
+related_urls:
+- label: First Base Solutions Homepage
+  url: https://www.firstbasesolutions.com/
+- label: MapWarehouse / VuMAP Pricing Guide
+  url: http://support.firstbasesolutions.com/article/how-is-the-data-priced/
+formats:
+- GeoTIFF
+- CAD
+- GIS
+- PDF
+key_metrics: 'Toronto orthophotos: 8 cm (2014-2025 incl. 2024 & 2025); DTMs: 1 m bare-earth
+  LiDAR (Toronto 2015, Halton 2018, York 2019); 3 legacy 2007 Toronto 3D building
+  blocks (Don Mills/Eglinton, Sheppard/Finch, Yonge/Eglinton).'
+tags:
+- aerial-imagery
+- orthophoto
+- lidar
+- dtm
+- gta
+- commercial
+- cad
+notes: Support docs list per-tile pricing (e.g., $70/500 m or $150/1 km orthophoto
+  tile, $100/tile LiDAR, $60/tile contours, VuMAP from $1,500/yr; verify current rates).
+  First Base Solutions imagery also appears in Google Maps legal notices.

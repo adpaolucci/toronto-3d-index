@@ -1,0 +1,40 @@
+id: lsrca-2023-dem-50cm
+name: LSRCA 2023 Bare-Earth DEM (50 cm, CGVD2013)
+category: official-open-data
+entry_type:
+- dataset
+url: https://lsrca-open-data-camaps.opendata.arcgis.com/documents/87067466588141278e17edcc08b4acb1
+summary: Lake Simcoe Region Conservation Authority 50 cm resolution bare-earth DEM (CGVD2013) covering
+  the Lake Simcoe watershed in the northern GTA, fusing 2023 York Region LiDAR, OMAFRA 2022 Lake Simcoe,
+  2023 Kawartha DTM, and 2023 Huron-Georgina Bay LiDAR tiles.
+coverage:
+  scope: gta-gtha
+  area_notes: Lake Simcoe watershed including northern York Region and Durham Region portions of the GTA.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Lake Simcoe Region Conservation Authority (LSRCA)
+year_published: 2025
+last_updated: '2025-03-17'
+data_sources:
+- 2023 York Region LiDAR
+- OMAFRA 2022 Lake Simcoe LiDAR
+- 2023 Kawartha DTM
+- 2023 Huron-Georgina Bay LiDAR
+key_metrics: 50 cm spatial resolution; 25.89 GB download package; vertical datum CGVD2013.
+tags:
+- lsrca
+- york-region
+- dem
+- lidar
+- elevation
+- gta
+notes: Custom license displayed on portal; check terms before redistribution.

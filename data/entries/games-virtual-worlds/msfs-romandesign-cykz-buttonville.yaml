@@ -1,0 +1,38 @@
+id: msfs-romandesign-cykz-buttonville
+name: Roman Design CYKZ Toronto Buttonville Municipal Airport (MSFS)
+category: games-virtual-worlds
+entry_type:
+- flight-sim
+url: https://flightsimulation.romandesign.ca/product/cykz-toronto-buttonville-municipal-airport/
+summary: Commercial hand-crafted MSFS 2020 scenery preserving Markham's Toronto Buttonville Municipal
+  Airport (CYKZ) with two interior-modeled towers, open hangars, custom aprons, night lighting, and surrounding
+  TTC/GO buses.
+coverage:
+  scope: gta-gtha
+  area_notes: Buttonville Municipal Airport (Markham, north GTA).
+access: paid-commercial
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Roman Design
+year_published: 2021
+related_urls:
+- label: Orbx Partner Storefront
+  url: https://orbxdirect.com/partner/roman-design
+key_metrics: CAD $16.00 direct; 4.86/5 across 35 reviews on Roman Design store.
+tags:
+- msfs
+- flight-sim
+- cykz
+- buttonville
+- markham
+- commercial
+notes: Serves as a digital preservation snapshot of the longtime GTA general aviation airport (control
+  tower previously closed IRL; airport subsequently closed).

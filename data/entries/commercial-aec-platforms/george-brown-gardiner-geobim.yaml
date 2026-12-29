@@ -1,0 +1,54 @@
+id: george-brown-gardiner-geobim
+name: George Brown College Gardiner Expressway GeoBIM & Campus Model (Esri)
+category: commercial-aec-platforms
+entry_type:
+- digital-twin
+- web-app
+url: https://storymaps.arcgis.com/stories/5a6d9bac95624115bf2ed12ef8749313
+summary: Academic GeoBIM project integrating Revit BIM models of George Brown College's
+  Toronto campus and a scanned section of the downtown Gardiner Expressway with City
+  of Toronto LOD 2 3D building context in ArcGIS Pro and ArcGIS Online.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: George Brown College downtown Toronto campus and adjacent section of
+    the Gardiner Expressway.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+  notes: Verified via Esri Canada Education & Research StoryMap search snippets (July
+    2022) and Esri Canada July 2021 feature article; StoryMap body was truncated in
+    batch browse.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- George Brown College
+- Esri Canada Education and Research Group
+year_published: 2022
+last_updated: '2022-07-21'
+related_urls:
+- label: Esri Canada — BIM Data Integration Feature (Jul 2021)
+  url: https://resources.esri.ca/education-and-research/knowledge-of-bim-data-integration-advances-through-education-partnerships
+tech_stack:
+- ArcGIS Pro
+- ArcGIS Online
+- Autodesk Revit
+- CAD
+- GeoBIM
+data_sources:
+- City of Toronto Open Data (LOD 2 buildings & elevation)
+- On-site 3D point scan data & 2D scans
+tags:
+- gardiner-expressway
+- geobim
+- esri
+- revit
+- bim
+- education
+notes: Multi-semester student/faculty research (2020-2022) demonstrating Revit-to-ArcGIS
+  Pro material import, Building Scene Layer Packages, and GIS/BIM expressway fusion
+  with transit buffers.

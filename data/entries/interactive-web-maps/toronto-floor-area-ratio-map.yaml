@@ -3,7 +3,9 @@ name: Toronto Floor Area Ratio (FAR) Map
 category: interactive-web-maps
 entry_type:
 - web-app
-url: https://open.toronto.ca/gallery-item/toronto-floor-area-ratio-far-map/
+- source-code
+url: https://schoolofcities.github.io/floor-area-ratio/
+repo_url: https://github.com/schoolofcities/floor-area-ratio
 summary: University of Toronto School of Cities project visualizing Toronto's urban density with Floor
   Area Ratio (FAR) values derived from the City's Property Boundaries and 3D Massing datasets.
 coverage:
@@ -13,9 +15,9 @@ status: active
 last_verified: '2026-12-28'
 verification:
   method: fetched-page
-  confidence: medium
-  notes: Verified via City of Toronto Open Data Gallery page; direct external app URL was not captured
-    in static text and should be added via PR.
+  confidence: high
+  notes: Upgraded from Open Data Gallery link to direct School of Cities live app URL and GitHub repo
+    (verified Dec 28, 2026; assumes 3 m average building floor height).
 provenance:
   discovered_via: open-data-portal
   added_by: antigravity-agent
@@ -24,11 +26,19 @@ creators:
 - Scott McCallum
 - Jeff Allen
 - U of T School of Cities
+year_published: 2025
+last_updated: '2026-07-30'
+open_source: true
+related_urls:
+- label: City of Toronto Open Data Gallery
+  url: https://open.toronto.ca/gallery-item/toronto-floor-area-ratio-far-map/
 data_sources:
 - City of Toronto 3D Massing
 - Property Boundaries
+key_metrics: 2 GitHub stars as of Dec 2026.
 tags:
 - far
 - density
 - urban-planning
 - school-of-cities
+notes: No explicit license detected in repo metadata as of Dec 2026.

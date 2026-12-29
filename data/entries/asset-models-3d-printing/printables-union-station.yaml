@@ -1,0 +1,37 @@
+id: printables-union-station
+name: Toronto Union Station (Printables)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://www.printables.com/model/1698868-toronto-union-station
+summary: Simplified 3D-printable architectural model of Toronto's Union Station headhouse on Front Street
+  West, cleaned for desktop slicing (train shed and platforms omitted).
+coverage:
+  scope: landmark-site
+  area_notes: Union Station headhouse (55 Front St W); excludes train shed.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Jailenmo
+year_published: 2026
+last_updated: '2026-04-23'
+license: CC BY-NC 4.0
+formats:
+- STL
+key_metrics: 1 file; 11 downloads, 88 views as of Dec 2026.
+tags:
+- 3d-print
+- printables
+- union-station
+- architecture
+notes: Author notes minor occasional raised layers on the left wing and recommends omitting or negative-volume
+  trimming if needed.

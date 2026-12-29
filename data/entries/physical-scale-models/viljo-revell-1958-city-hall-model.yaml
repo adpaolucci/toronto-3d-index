@@ -1,0 +1,37 @@
+id: viljo-revell-1958-city-hall-model
+name: 1958 Toronto City Hall Competition Model (Viljo Revell Archive)
+category: physical-scale-models
+entry_type:
+- physical-model
+url: https://www.toronto.ca/explore-enjoy/history-art-culture/online-exhibits/web-exhibits/web-exhibits-local-government/a-step-forward-in-time-torontos-new-city-hall/a-step-forward-in-time-viljo-revells-winning-design/
+summary: City of Toronto Archives online exhibit documenting Viljo Revell's winning 1958 physical architectural model for New City Hall and Nathan Phillips Square (Panda Associates photography, Series 843, File 134), alongside competition team records and related runner-up models.
+coverage:
+  scope: landmark-site
+  area_notes: New Toronto City Hall and Nathan Phillips Square (100 Queen St W).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: City of Toronto Archives web exhibit page fetched directly; Digital Archive Ontario competition model record observed in search.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Viljo Revell (design team)
+- City of Toronto Archives
+- Panda Associates (photography)
+last_updated: '2017-11-23'
+related_urls:
+- label: Digital Archive Ontario — Van Norman Competition Model (1958)
+  url: https://www.digitalarchiveontario.ca/objects/359257/charles-b-k-van-norman-entry-city-hall-and-square-competi
+tags:
+- city-hall
+- architectural-model
+- archive
+- viljo-revell
+- heritage
+- '1958'
+notes: Archival photographic documentation of historic 1958 competition physical models; current physical display location/public availability of the original Revell model is not confirmed on this page.

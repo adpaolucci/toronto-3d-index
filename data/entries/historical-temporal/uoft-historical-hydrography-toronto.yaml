@@ -1,0 +1,48 @@
+id: uoft-historical-hydrography-toronto
+name: Historical Hydrography of Toronto (1802–1886)
+category: historical-temporal
+entry_type:
+- dataset
+url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP2/IYS0K9
+summary: Open GIS dataset from University of Toronto Map & Data Library digitizing 19th-century Toronto Lake Ontario shorelines, rivers, lost rivers, and creeks from georeferenced maps spanning 1802–1886 as shapefiles and Google Earth KMZ archives.
+coverage:
+  scope: old-toronto
+  area_notes: 19th-century Toronto shoreline, rivers, and creeks in NAD 1983 UTM Zone 17N.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Borealis Dataverse dataset page fetched directly confirming DOI, CC BY-SA 4.0 license, files, and download count.
+provenance:
+  discovered_via: academic
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Marcel Fortin
+- Jordan Hale
+- University of Toronto Map & Data Library
+year_published: 2015
+last_updated: '2020-06-18'
+related_urls:
+- label: U of T MDL Data Creation Projects Hub
+  url: https://library.utoronto.ca/project/mdl-data-creation-projects
+license: CC-BY-SA-4.0
+formats:
+- SHP
+- KMZ
+data_sources:
+- Historical Atlas of Toronto (Derek Hayes, 2008)
+- City of Toronto Archives
+- Toronto Public Library
+- U of T Map & Data Library
+key_metrics: Version 1.3; 29 files (121.4 MB ZIP); 4,525 downloads observed Dec 2026; NAD 1983 UTM Zone 17N.
+tags:
+- historical-gis
+- shoreline
+- hydrography
+- lost-rivers
+- utoronto
+- borealis
+notes: Authoritative 2D/Google Earth historical shoreline dataset directly feeding 3D historical reconstructions of Toronto including DataShark's 1793–2026 3D timelapse.

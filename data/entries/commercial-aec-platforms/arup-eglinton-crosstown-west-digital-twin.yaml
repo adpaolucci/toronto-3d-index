@@ -1,0 +1,50 @@
+id: arup-eglinton-crosstown-west-digital-twin
+name: Eglinton Crosstown West Extension Digital Twin Pilot (Arup / Metrolinx)
+category: commercial-aec-platforms
+entry_type:
+- digital-twin
+url: https://www.arup.com/news/future-of-infrastructure-group-and-arup-launch-roadmap-to-unlock-the-power-of-digital-twins-for-canadas-infrastructure/
+summary: Construction-phase 4D digital twin pilot led by Arup with Infrastructure
+  Ontario and Metrolinx for Toronto's Eglinton Crosstown West Extension LRT, unifying
+  designs, property records, site photos, reports, and schedules to anticipate conflicts.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: Eglinton Crosstown West Extension LRT corridor (tunnels, portals, elevated
+    guideway, and seven stations in west Toronto/Etobicoke/Mississauga).
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Arup Feb 2026 roadmap launch announcement and corroborating Toronto
+    Region Board of Trade / Build in Digital / Renew Canada coverage.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Arup
+- Metrolinx
+- Infrastructure Ontario
+year_published: 2025
+last_updated: '2026-02-12'
+related_urls:
+- label: FIG / Arup Unlocking Digital Twins in Canada PDF
+  url: https://infrastructurelab.com/wp-content/uploads/2026/01/FIG_DigitalTwinReport2026.pdf
+- label: Toronto Region Board of Trade Feature (Nov 2025)
+  url: https://bot.com/News/Arup-Advances-Infrastructure-Innovation-Through-AI-Digital-Twins-and-Emerging-Technologies
+- label: Renew Canada Coverage (Feb 2026)
+  url: https://www.renewcanada.net/accelerating-the-digital-transformation-of-canadian-infrastructure-delivery/
+- label: Build in Digital Coverage (Feb 2026)
+  url: https://buildindigital.com/digital-twin-roadmap-for-canadian-infrastructure/
+tags:
+- eglinton-crosstown
+- lrt
+- metrolinx
+- arup
+- digital-twin
+- 4d-bim
+notes: Featured as a Toronto case study in the February 2026 Future of Infrastructure
+  Group (FIG) and Arup white paper "Unlocking Digital Twins in Canada," unveiled in
+  Arup's downtown Toronto office. Internal construction-delivery pilot.

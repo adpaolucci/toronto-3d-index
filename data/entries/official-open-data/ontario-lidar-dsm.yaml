@@ -3,16 +3,20 @@ name: Ontario Digital Surface Model (LiDAR-Derived)
 category: official-open-data
 entry_type:
 - dataset
+- api-tiles
 url: https://geohub.lio.gov.on.ca/maps/mnrf::ontario-digital-surface-model-lidar-derived/about
 summary: Provincial raster digital surface model capturing both ground and above-ground features (buildings,
-  canopy, bridges) derived from Ontario's classified aerial LiDAR point clouds.
+  canopy, bridges) derived from Ontario's classified aerial LiDAR point clouds, including Greater Toronto
+  Area Lidar 2023.
 coverage:
   scope: ontario-provincial
+  area_notes: Multi-project mosaic covering Toronto and GTA via GTA 2014–18, Greater Toronto Area Lidar
+    2023, York-Lake Simcoe 2019, CLOCA 2018, and Hamilton-Niagara 2021.
 access: free-open
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
 provenance:
   discovered_via: open-data-portal
@@ -20,11 +24,24 @@ provenance:
   added_date: '2026-12-28'
 creators:
 - Government of Ontario — MNRF / Geospatial Ontario
+year_published: 2020
 last_updated: '2026-06-09'
+related_urls:
+- label: ArcGIS ImageServer Endpoint
+  url: https://ws.geoservices.lrc.gov.on.ca/arcgis5/rest/services/Elevation/Ontario_DSM_LidarDerived/ImageServer
+- label: Ontario Elevation Mapping Program Hub
+  url: https://geohub.lio.gov.on.ca/pages/ontario-elevation-mapping-program
 license: Open Government Licence – Ontario
+formats:
+- Raster
+- ArcGIS ImageServer
+key_metrics: 1 km × 1 km non-overlapping raster tiles grouped into downloadable packages.
 tags:
 - dsm
 - surface-model
 - lidar
 - elevation
 - ontario
+- gta
+notes: Compiled from multiple acquisition projects (2009–2025, including GTA Lidar 2023), so sensor
+  parameters and specifications vary by project area.

@@ -1,0 +1,34 @@
+id: hamilton-buildings-footprints
+name: City of Hamilton Building Footprints (with Z-Values)
+category: official-open-data
+entry_type:
+- dataset
+url: https://open.hamilton.ca/datasets/buildings/about
+summary: Municipal polygon dataset of 214,292 buildings across Hamilton (western GTHA) digitized from
+  aerial photography and including z-values for elevation/height-aware urban modeling.
+coverage:
+  scope: gta-gtha
+  area_notes: City of Hamilton (western end of the GTHA).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- City of Hamilton — Open Hamilton
+year_published: 2022
+last_updated: '2023-06-15'
+key_metrics: 214,292 building footprint records (feature layer info updated Dec 7, 2026).
+tags:
+- hamilton
+- gtha
+- buildings
+- footprints
+- z-values
+notes: Most residential buildings are digitized as best-fit rectangles; smaller structures such as sheds
+  may be omitted. Portal displays a custom Open Hamilton licence link.

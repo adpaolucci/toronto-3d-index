@@ -1,0 +1,49 @@
+id: arcadis-hurontario-lrt-openrail
+name: Hurontario LRT (Hazel McCallion Line) 3D Design (Arcadis / Bentley OpenRail)
+category: commercial-aec-platforms
+entry_type:
+- digital-twin
+url: https://www.masstransitmag.com/sponsored/article/21289762/bentley-systems-arcadis-hurontario-light-rail-project-design-global-resources-local-mobility
+summary: Parametric 3D rail and civil systems design model built by Arcadis (within
+  the IBI/CJV joint venture) using Bentley OpenRail Designer and ProjectWise CDE for
+  the 18 km Hurontario LRT (Hazel McCallion Line) linking Mississauga and Brampton
+  in the GTA.
+coverage:
+  scope: gta-gtha
+  area_notes: 18 km Hurontario Street transit corridor across Mississauga and Brampton
+    (connecting GO Milton/Lakeshore West, Mississauga Transitway, MiWay, and Züm).
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Mass Transit Dec 2021 Bentley-sponsored case study article.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Arcadis
+- IBI Group (CJV Design Team)
+- Bentley Systems
+year_published: 2021
+last_updated: '2021-12-12'
+tech_stack:
+- Bentley OpenRail Designer
+- Bentley ProjectWise
+key_metrics: 18 km corridor, 18 stops and 1 station, near-100% parametric 3D design
+  across global teams in 7+ countries; includes University of Huddersfield wheel/rail
+  simulations.
+tags:
+- lrt
+- transit
+- mississauga
+- brampton
+- gta
+- bentley
+- openrail
+- bim
+notes: Sponsored by Bentley Systems on Mass Transit magazine. IBI Group was later acquired
+  by Arcadis (note article predates full integration). Noise and vibration mitigation
+  was also digitally modeled during pandemic access constraints.

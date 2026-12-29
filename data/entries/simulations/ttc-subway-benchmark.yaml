@@ -1,0 +1,54 @@
+id: ttc-subway-benchmark
+name: TTC Subway Benchmark (30-Year Simulator & AI Operator Benchmark)
+category: simulations
+entry_type:
+- simulation
+- source-code
+- web-app
+url: https://github.com/faizm10/toronto-benchmark
+summary: Open-source map-first simulator of Toronto's subway network (TTC Lines 1 and 2) across a 30-year
+  horizon (2027–2056). Built on TTC open data to compare built-in policies and optional AI/LLM operators
+  on service levels, repairs, new trains, and line expansions across six scoring metrics.
+coverage:
+  scope: city-of-toronto
+  area_notes: TTC subway Lines 1 and 2 (with Ontario Line assumption documented in docs).
+access: free-open
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Inspected GitHub metadata, README, docs/ listing, and methodology header via gh api (MIT,
+    created Dec 15, 2026, pushed Dec 22, 2026, 0 stars).
+provenance:
+  discovered_via: github
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- faizm10
+year_published: 2026
+last_updated: '2026-12-22'
+license: MIT
+open_source: true
+tech_stack:
+- TypeScript
+- Next.js
+- Node.js 22
+- OpenFreeMap
+- Mapbox
+data_sources:
+- TTC Merged GTFS (Open Government Licence – Toronto)
+- TTC subway delay data
+- Ontario Builds project data (OGL – Ontario)
+key_metrics: 30-year annual simulation (2027–2056); 6 score dimensions (trips, service, crowding, reliability,
+  finance, maintenance); 0 GitHub stars as of Dec 2026.
+tags:
+- ttc
+- subway
+- transit
+- ai-agents
+- benchmark
+- open-source
+notes: Runs locally with zero API keys needed using built-in non-AI policies or checked-in example runs;
+  optional Ollama/Claude/OpenAI/Gemini/xAI operators. Not affiliated with TTC, City of Toronto, or
+  Metrolinx.

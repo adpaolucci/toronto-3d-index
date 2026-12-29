@@ -1,0 +1,57 @@
+id: toronto-parks-atlas
+name: Toronto Parks Atlas
+category: interactive-web-maps
+entry_type:
+  - web-app
+url: https://www.torontoparksatlas.ca/
+summary: >-
+  Independent civic-research interactive atlas scoring all 3,753 mapped City of
+  Toronto parks across six dimensions—including built-form Enclosure derived from
+  City 3D Massing—using Jane Jacobs urban-vitality and ecological-comfort
+  frameworks.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - Colin Smillie
+  - Idea Warehouse
+year_published: 2026
+last_updated: '2026-12-10'
+related_urls:
+  - label: City of Toronto Open Data Gallery
+    url: https://open.toronto.ca/gallery-item/toronto-parks-atlas/
+  - label: About & Methodology
+    url: https://www.torontoparksatlas.ca/about
+tech_stack:
+  - Next.js
+  - Tailwind CSS
+  - MapLibre
+  - Recharts
+  - Python
+data_sources:
+  - City of Toronto 3D Massing
+  - City of Toronto Green Spaces & Parks and Recreation Facilities
+  - Toronto Centreline V2 & Pedestrian Network
+  - Street Tree Inventory & Ravine Bylaw Areas
+  - OpenStreetMap
+key_metrics: 3,753 mapped parks; 158 neighbourhoods; 12 typologies; 8 clusters.
+tags:
+  - parks
+  - urban-vitality
+  - maplibre
+  - 3d-massing
+  - civic-research
+notes: >-
+  Included because its Enclosure metric uses City of Toronto 3D Massing for
+  built-form analysis; the interactive atlas map itself is primarily a 2D
+  analytical viewer rather than a full 3D city scene. Note Open Data Gallery
+  lists 3,752 parks while the live site updated Dec 10, 2026 reports 3,753.

@@ -15,13 +15,17 @@ last_verified: '2026-12-28'
 verification:
   method: search-snippet
   confidence: high
+  notes: Portal browse on 2026-12-28 returned an unpopulated JS shell (with the same 'Retired' header
+    label quirk seen across active open.toronto.ca pages); Dec 25, 2026 daily refresh verified via search
+    snippet.
 provenance:
   discovered_via: open-data-portal
   added_by: antigravity-agent
   added_date: '2026-12-28'
 creators:
-- City of Toronto
+- City of Toronto — Information & Technology
 year_published: 2010-2026
+last_updated: '2026-12-25'
 license: Open Government Licence – Toronto
 tags:
 - roads
@@ -29,3 +33,5 @@ tags:
 - network
 - backbone-data
 - sumo
+notes: Includes unique segment IDs, names, feature codes, address ranges, and threaded historical
+  archives tracking splits and merges.

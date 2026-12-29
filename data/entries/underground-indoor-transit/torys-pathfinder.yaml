@@ -1,0 +1,29 @@
+id: torys-pathfinder
+name: Torys' PATHfinder
+category: underground-indoor-transit
+entry_type:
+- web-app
+url: https://www.torys.com/conferences/pathfinder
+summary: Interactive Financial District PATH step-by-step routing web tool by Torys LLP guiding visitors between downtown hotels, Sheraton Centre, and Torys LLP via indoor underground walkways, flagging any outdoor segments in red.
+coverage:
+  scope: downtown-core
+  area_notes: Partial PATH subset around Financial District hotels, Sheraton Centre, and Torys LLP.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Official Torys PATHfinder page fetched directly confirming step-by-step routing, outdoor-segment flags, and limitations disclaimer.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Torys LLP
+tags:
+- path
+- underground
+- wayfinding
+- financial-district
+notes: Not a comprehensive map of the entire PATH network; no GPS/live positioning and not all mapped routes are step-free accessible.

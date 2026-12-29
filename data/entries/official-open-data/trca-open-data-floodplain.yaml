@@ -5,15 +5,16 @@ entry_type:
 - dataset
 - web-app
 url: https://trca-camaps.opendata.arcgis.com/
-summary: Toronto and Region Conservation Authority ArcGIS Hub providing regulatory flood lines, floodplain
-  mapping, elevation, and natural feature layers across Toronto's watersheds (Don, Humber, Rouge, etc.).
+summary: Toronto and Region Conservation Authority ArcGIS Hub providing floodplain mapping, regulatory
+  lines, elevation, storm-event, watershed reporting, and natural feature layers across Toronto-area
+  watersheds (Don, Humber, Etobicoke Creek, Carruthers Creek, etc.).
 coverage:
   scope: gta-gtha
 access: free-open
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
 provenance:
   discovered_via: open-data-portal
@@ -26,6 +27,8 @@ related_urls:
   url: https://trca.ca/conservation/flood-risk-management/flood-plain-map-viewer/
 - label: Lower Humber 2D Modelling PDF
   url: https://trcaca.s3.ca-central-1.amazonaws.com/app/uploads/2023/01/17140707/Lower-Humber-2D-Modelling_8_13-MB.pdf
+- label: Toronto-Tagged Datasets Search
+  url: https://trca-camaps.opendata.arcgis.com/search?collection=dataset&tags=toronto
 tags:
 - floodplain
 - elevation

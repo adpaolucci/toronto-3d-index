@@ -1,0 +1,53 @@
+id: school-of-cities-fifa-2026-r5r-isochrones
+name: Transit-Oriented Stadiums — r5r Multimodal Isochrones (incl. BMO Field Toronto)
+category: simulations
+entry_type:
+- simulation
+- web-app
+- source-code
+url: https://schoolofcities.github.io/fifa-world-cup-2026/transit-oriented-stadiums
+repo_url: https://github.com/schoolofcities/fifa-world-cup-2026
+summary: U of T School of Cities multimodal transit-and-walk routing simulation using r5r, OpenStreetMap,
+  and GTFS feeds to compute 15/30/45/60-minute travel-time isochrones and WorldPop R2025A catchment
+  populations for FIFA World Cup 2026 host stadiums including Toronto's BMO Field.
+coverage:
+  scope: global-with-toronto
+  area_notes: 50 km network buffer around BMO Field (Toronto) alongside other 2026 World Cup host stadiums
+    in Canada, the US, and Mexico.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+  notes: Confirmed HTTP 200 on live page, inspected GitHub repo metadata via gh api (pushed Aug 6,
+    2026; no explicit license), and verified full r5r/isochrone methodology via search snippets.
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- School of Cities (University of Toronto)
+year_published: 2026
+last_updated: '2026-08-06'
+open_source: true
+tech_stack:
+- r5r
+- R
+- OpenStreetMap
+- GTFS
+data_sources:
+- OpenStreetMap (Geofabrik PBF, 50 km buffer)
+- Regional GTFS feeds
+- WorldPop R2025A (100 m population grid)
+key_metrics: 15, 30, 45, and 60-min isochrones (5 p.m. local departure, Jun 9, 2026, 120-min window,
+  33rd percentile, 4.5 km/h walk); 25 km metro denominators.
+tags:
+- transit
+- accessibility
+- isochrone
+- r5r
+- bmo-field
+- academic
+notes: No explicit license declared in the GitHub repository. Population estimates use areal interpolation
+  against WorldPop 2025 100 m modeled grid cells.

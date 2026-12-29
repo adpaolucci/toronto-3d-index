@@ -1,0 +1,36 @@
+id: printables-cn-tower-miniworld3d
+name: CN Tower — Toronto, Canada (MiniWorld3D)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://www.printables.com/model/329812-cn-tower-toronto-canada
+summary: Popular support-free two-part parametric miniature of the CN Tower created by MiniWorld3D designer
+  Dany Sánchez from photographs and blueprints for easy desktop FDM printing.
+coverage:
+  scope: landmark-site
+  area_notes: CN Tower (290 Bremner Blvd).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Dany Sánchez
+- MiniWorld3D
+last_updated: '2024-03-06'
+license: CC BY-NC-ND 4.0
+formats:
+- STL
+key_metrics: 2 files; 1,834 downloads, 119 likes, 13 makes as of Dec 2026.
+tags:
+- 3d-print
+- printables
+- cn-tower
+- miniworld3d
+- landmark

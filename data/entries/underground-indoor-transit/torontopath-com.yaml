@@ -1,0 +1,33 @@
+id: torontopath-com
+name: TorontoPath.com (PATH Guide & Interactive Map)
+category: underground-indoor-transit
+entry_type:
+- web-app
+url: https://torontopath.com/
+summary: Independent web guide and interactive indoor map wrapper for Toronto's underground PATH network displaying the City of Toronto's official PATH network map with building pins, subway connections, step-free route notes, and merchant directory listings.
+coverage:
+  scope: downtown-core
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Official site fetched directly; confirms embedded PATH network map viewer (v.2020.02 label observed on map widget) and Jan 2026 PDF link.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- TorontoPath.com
+last_updated: '2026-10'
+data_sources:
+- City of Toronto PATH map
+- Toronto Financial District BIA
+tags:
+- path
+- underground
+- wayfinding
+- indoor
+- directory
+notes: Independent directory not affiliated with or endorsed by the City of Toronto; note embedded interactive map widget showed v.2020.02 caption while the guide links to the updated Jan 2026 PDF.

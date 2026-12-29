@@ -7,14 +7,15 @@ entry_type:
 - simulation
 url: https://open.toronto.ca/dataset/solarto/
 summary: City of Toronto GIS solar potential map built from aerial LiDAR analysis, factoring in latitude
-  and annual sun path to estimate rooftop PV capacity, costs, savings, and GHG reductions by address.
+  and annual sun path to estimate rooftop PV capacity, costs, savings, payback period, and GHG reductions
+  by address.
 coverage:
   scope: city-of-toronto
 access: free-open
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
 provenance:
   discovered_via: open-data-portal
@@ -25,11 +26,20 @@ creators:
 year_published: 2022
 last_updated: '2026-11-23'
 license: Open Government Licence – Toronto
+formats:
+- GeoJSON
+- CSV
+- GeoPackage
+- SHP
 data_sources:
 - City of Toronto aerial LiDAR
+key_metrics: solarto-map download package is 566 MB (WGS84 and MTM10); refreshed annually.
 tags:
 - solar
 - lidar
 - rooftop
 - energy
 - municipal
+notes: Solar potential is aggregated at the entire parcel level rather than individual building address,
+  which affects semi-detached, rowhouse, and multi-unit parcels. Portal header text displays the same
+  'Retired' label quirk observed across active open.toronto.ca datasets in Dec 2026.

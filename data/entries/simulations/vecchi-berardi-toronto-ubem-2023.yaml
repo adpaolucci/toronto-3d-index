@@ -1,0 +1,46 @@
+id: vecchi-berardi-toronto-ubem-2023
+name: Data-Driven Urban Building Energy Models for the Platform of Toronto
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://iris.polito.it/handle/11583/2977767
+summary: Place-based GIS urban building energy modelling (UBEM) study disaggregating energy consumption
+  from the 2030 Toronto Platform into archetypal residential regression models for appliances, space
+  cooling, natural gas, and rooftop solar PV potential, demonstrated on Humewood–Cedarvale.
+coverage:
+  scope: city-of-toronto
+  area_notes: Toronto residential stock (2030 Toronto Platform), with block-level detail shown for Humewood–Cedarvale.
+access: academic-request
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Confirmed authors, year (2023), and methodology across iris.polito.it, ResearchGate, and a follow-on
+    IJSDP URBANopt paper snippet; full article not fetched directly.
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Francesca Vecchi
+- Umberto Berardi
+- Guglielmina Mutani
+- Politecnico di Torino
+- Toronto Metropolitan University
+year_published: 2023
+related_urls:
+- label: ResearchGate Record
+  url: https://www.researchgate.net/publication/369753909_Data-driven_urban_building_energy_models_for_the_platform_of_Toronto
+data_sources:
+- 2030 Toronto Platform (disaggregated energy consumption)
+tags:
+- ubem
+- energy
+- solar
+- gis
+- residential
+- academic
+notes: Subsequent related work coupled these Toronto statistical regression models with URBANopt for
+  block-level PV lifecycle optimization.

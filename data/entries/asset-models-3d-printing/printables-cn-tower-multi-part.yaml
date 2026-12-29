@@ -1,0 +1,37 @@
+id: printables-cn-tower-multi-part
+name: Toronto's CN Tower (Multi-part & Single Print)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://www.printables.com/model/300561-torontos-cn-tower-multi-part-single-print
+summary: To-scale architectural CN Tower model designed in Fusion 360 for support-free multi-part friction-fit
+  assembly (~33 in tall at default scale) or single-piece printing with supports.
+coverage:
+  scope: landmark-site
+  area_notes: CN Tower (290 Bremner Blvd).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Marek Holly
+last_updated: '2022-10-22'
+license: CC BY-NC-SA 4.0
+tech_stack:
+- Fusion 360
+formats:
+- STL
+key_metrics: 17 files; ~33 in tall at default scale; 843 downloads, 39 likes, 4 makes as of Dec 2026.
+tags:
+- 3d-print
+- printables
+- cn-tower
+- multi-part
+- fusion-360

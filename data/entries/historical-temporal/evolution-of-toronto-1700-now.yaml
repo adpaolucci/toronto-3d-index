@@ -4,24 +4,36 @@ category: historical-temporal
 entry_type:
 - video-timelapse
 url: https://www.youtube.com/watch?v=J6iIB_KUQZ4
-summary: YouTube 3D city timelapse rewinding modern Toronto back to forest and shoreline and rebuilding
-  from the Toronto Carrying Place through today.
+summary: Blender-rendered 3D city timelapse rewinding modern Toronto back to forest and lakeshore and rebuilding from the Toronto Carrying Place (1700) through Fort Rouillé, Town of York, the 1813 Battle of York, the 1904 Great Fire, and modern high-rise growth.
 coverage:
   scope: city-of-toronto
+  area_notes: Modern City of Toronto lakeshore and built footprint reconstructed from historical periods back to 1700.
 access: free-open
 status: static-snapshot
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
-  confidence: medium
+  method: fetched-page
+  confidence: high
+  notes: YouTube video page metadata and description fetched directly (534 views observed Dec 2026).
 provenance:
   discovered_via: youtube
   added_by: antigravity-agent
   added_date: '2026-12-28'
+creators:
+- Humanity Archives | History in 3D (@HumanityArchives_3D)
 year_published: 2026
 last_updated: '2026-11-04'
+tech_stack:
+- Blender
+data_sources:
+- OpenStreetMap
+- City of Toronto 3D Massing
+- Mapzen / AWS Terrain Tiles
+- Statistics Canada censuses and estimates
 tags:
 - timelapse
 - youtube
 - history
 - carrying-place
+- blender
+notes: Stylised 3D reconstruction rendered in Blender; description notes no AI image or video generation was used, though narration uses an AI voice reading an original script.

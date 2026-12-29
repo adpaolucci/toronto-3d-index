@@ -1,0 +1,38 @@
+id: msfs-fsimstudios-cytz-billy-bishop
+name: FSimStudios CYTZ Billy Bishop Toronto City Airport (MSFS)
+category: games-virtual-worlds
+entry_type:
+- flight-sim
+url: https://flightsim.to/store/product/billy-bishop-toronto-city-airport-cytz
+summary: Commercial MSFS 2020/2024 add-on recreating Billy Bishop Toronto City Airport (2022 layout) with
+  terminal/tower/fire-station interiors, animated Western Channel ferry, SickKids and St. Michael's hospital
+  heliports, water aerodrome, and 20+ handmade downtown buildings.
+coverage:
+  scope: waterfront-portlands
+  area_notes: Toronto Islands / CYTZ airport, CPZ9 water aerodrome, downtown CN Tower/Rogers Centre corridor,
+    CNW8 & CTM4 hospital heliports.
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- FSimStudios
+year_published: 2022
+last_updated: '2023-01-29'
+key_metrics: Version 1.2.1; 3 GB disk space; 20+ hand-made downtown buildings; €17.32 on Flightsim.to
+  Store.
+tags:
+- msfs
+- flight-sim
+- cytz
+- billy-bishop
+- downtown
+- commercial
+notes: Requires disabling default Asobo CYTZ. Delete bundled CNTower.bgl for compatibility with Roman
+  Design's GTA pack.

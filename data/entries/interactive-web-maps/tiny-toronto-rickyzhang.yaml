@@ -1,0 +1,51 @@
+id: tiny-toronto-rickyzhang
+name: Tiny Toronto (toronto.rickyzhang.me)
+category: interactive-web-maps
+entry_type:
+  - web-app
+url: https://toronto.rickyzhang.me/
+summary: >-
+  Illustrated, zoomable isometric pixel-art map of Toronto generated tile by tile
+  from Google 3D data via image models, running from the Lake Ontario waterfront
+  northwards with bathymetry, terrain, and transit attributions.
+coverage:
+  scope: city-of-toronto
+  area_notes: Covers Toronto from Lake Ontario northwards; broader GTA listed as planned.
+access: free-open
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: >-
+    Verified attributions directly from toronto.rickyzhang.me and launch details
+    from Isometric Cities directory.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - Ricky Zhang
+year_published: 2026
+last_updated: 2026-11
+related_urls:
+  - label: Isometric Cities Listing
+    url: https://isometriccities.com/cities/toronto/
+  - label: Isometric Cities Maker Profile
+    url: https://isometriccities.com/makers/ricky-zhang/
+data_sources:
+  - Google 3D data
+  - OpenStreetMap
+  - Canadian Hydrographic Service (NONNA-10 bathymetry)
+  - Natural Resources Canada (MRDEM-30 terrain)
+  - TTC GTFS (City of Toronto Open Data)
+  - GO Transit and UP Express schedules (Metrolinx)
+  - Ontario GeoHub municipal boundaries
+tags:
+  - isometric
+  - pixel-art
+  - ai-generated
+  - illustrated
+notes: >-
+  Distinct project from Ahmed Nadar's TinyToronto (tinytoronto.ca); both share
+  similar names but have separate creators and builds.

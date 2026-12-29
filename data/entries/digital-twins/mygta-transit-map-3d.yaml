@@ -1,0 +1,48 @@
+id: mygta-transit-map-3d
+name: myGTA.ca Live Transit Map (3D Mode)
+category: digital-twins
+entry_type:
+  - web-app
+  - digital-twin
+url: https://mygta.ca/transit/map
+summary: >-
+  Regional GTA live Mapbox transit map covering TTC, YRT/Viva, MiWay, Brampton
+  Transit, and Durham Region Transit buses and streetcars, subway lines,
+  elevator outages, service alerts, road closures, and highway events, with an
+  explicit "Show in 3D" toggle.
+coverage:
+  scope: gta-gtha
+  area_notes: Covers Toronto (TTC), York Region (YRT/Viva), Mississauga (MiWay), Brampton, and Durham Region.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: medium
+  notes: >-
+    Verified HTTP 200, meta description, Mapbox stack, and "Show in 3D" button
+    in live HTML; operator identity and underlying 3D building source not
+    disclosed in static HTML.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - myGTA.ca
+tech_stack:
+  - Next.js
+  - Mapbox GL
+data_sources:
+  - TTC, YRT/Viva, MiWay, Brampton Transit, and Durham Region Transit feeds
+  - Bike Share Toronto
+  - Ontario 511
+  - OpenStreetMap
+tags:
+  - live-transit
+  - gta
+  - mapbox
+  - ttc
+  - elevator-outages
+notes: >-
+  Includes historical playback and next-day planned closures alongside live
+  positions; closed-source web app.

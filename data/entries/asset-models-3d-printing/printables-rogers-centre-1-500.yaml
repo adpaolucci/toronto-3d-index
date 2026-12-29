@@ -1,0 +1,38 @@
+id: printables-rogers-centre-1-500
+name: Toronto Blue Jays Stadium — Rogers Centre 1:500 Model
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://www.printables.com/model/1650570-toronto-blue-jays-stadium-model
+summary: Fan-made multi-file 3D-printable model of the 2025 renovated Rogers Centre (SkyDome), scaled
+  1:500 in plan with 6× vertical exaggeration on the walls for visual legibility.
+coverage:
+  scope: landmark-site
+  area_notes: Rogers Centre (1 Blue Jays Way).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Christopher Nikolov
+year_published: 2026
+last_updated: '2026-03-26'
+license: CC BY-NC-SA 4.0
+formats:
+- STL
+key_metrics: 83 files; 1:500 footprint scale with 6× height exaggeration; 18 downloads, 232 views as of
+  Dec 2026.
+tags:
+- 3d-print
+- printables
+- rogers-centre
+- skydome
+- stadium
+notes: Fan-made from publicly available references rather than official architectural plans.

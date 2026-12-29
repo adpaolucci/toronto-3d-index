@@ -1,0 +1,55 @@
+id: coolwalk-toronto
+name: CoolWalk Toronto (3D Shade-Aware Walking Router)
+category: simulations
+entry_type:
+- web-app
+- simulation
+url: https://coolwalk.org/
+summary: Interactive 3D shade-aware walking route planner built as a University of Toronto Mississauga
+  Capstone Project (GIS Day 2026). Models Toronto's 3D buildings, terrain, and LiDAR tree canopy on
+  the GPU to cast time-of-day shadows across sidewalks, compare shortest vs shaded routes, and test
+  new user-drawn buildings ("Build Shade").
+coverage:
+  scope: city-of-toronto
+  area_notes: Covers Wards 6, 8, 15, 16, 17, and 18 (North York / midtown corridor); Ward 18 (Willowdale)
+    is the primary validated study area.
+access: free-open
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on coolwalk.org, extracted full /testing/about methodology and data sources,
+    and confirmed City of Toronto Open Data Gallery listing.
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Jason Ao Xie
+- University of Toronto Mississauga
+year_published: 2026
+related_urls:
+- label: CoolWalk Methodology & About Page
+  url: https://coolwalk.org/testing/about
+- label: City of Toronto Open Data Gallery
+  url: https://open.toronto.ca/gallery-item/coolwalk-toronto/
+data_sources:
+- City of Toronto 3D Massing (2025)
+- City of Toronto Sidewalks & Pedestrian Network
+- City of Toronto Forest and Land Cover (2018)
+- City of Toronto Street Tree Data
+- 2023 LiDAR DSM + DEM (0.5 m)
+- Heat Relief Network & Drinking Fountains
+key_metrics: Ward 18 (19.8 km², 318 km sidewalks, 0.5 m 2023 LiDAR, ≤10 m segments); 240-walk July 21
+  benchmark cut sun time by 10% for a 0.3% median detour.
+tags:
+- shade
+- shadows
+- routing
+- thermal-comfort
+- tree-canopy
+- lidar
+notes: Originally built for Ward 18 (Willowdale) and later expanded to Wards 6, 8, 15, 16, and 17 using
+  federal LiDAR point clouds and City open data. Includes Heat Relief cool spaces, drinking fountains,
+  washrooms, and street-tree beta layers.

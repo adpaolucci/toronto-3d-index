@@ -1,0 +1,34 @@
+id: toronto-skyline-2030-3d-walkthrough
+name: Toronto Skyline in 2030?! a 3D Walkthrough
+category: historical-temporal
+entry_type:
+- video-timelapse
+url: https://www.youtube.com/watch?v=kNZjNZy8-oU
+summary: Popular 3D walkthrough video on YouTube previewing Toronto's projected 2030 skyline, highlighting supertall and high-rise developments (such as The One, Sky Tower, Canada House, Mirvish + Gehry, and Sugar Wharf) using models from FutureModelTO and 3D CityScapes.
+coverage:
+  scope: downtown-core
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: YouTube video page fetched directly confirming title, channel, description, ~126K views, and 2.6K likes.
+provenance:
+  discovered_via: youtube
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Precondo (@Precondo)
+- Future Model Toronto (model credit)
+- 3D CityScapes (model credit)
+year_published: 2021
+last_updated: '2021-01-24'
+key_metrics: ~126K views and 2.6K likes observed Dec 2026.
+tags:
+- future-skyline
+- youtube
+- 3d-walkthrough
+- skyscrapers
+- downtown
+notes: Snapshot reflects 2021 development pipeline projections; several depicted proposals have since been revised, completed, or cancelled.

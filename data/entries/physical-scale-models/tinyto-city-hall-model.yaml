@@ -4,17 +4,17 @@ category: physical-scale-models
 entry_type:
 - physical-model
 url: https://www.toronto.ca/business-economy/partnerships-sponsorships-donations/partner-2/creating-a-new-state-of-the-art-city-model/
-summary: Physical 1:1250 scale model of downtown Toronto in the City Hall lobby (12 tiles, 4×3 grid, 1.2
-  m × 1.2 m each), updated with Humber College using the City's 3D Massing dataset into an interactive
-  multimedia exhibit.
+summary: Physical 1:1250 scale model of downtown Toronto in the City Hall lobby rotunda (originally built in 1989 for the 1991 master plan), updated on 12 removable tiles with Humber College using 3D-printed geometry from the City's 3D Massing dataset plus planned interactive multimedia/AR overlays.
 coverage:
   scope: downtown-core
+  area_notes: Bounded roughly by Dufferin St (west), Bloor St (north), Don River valley / west edge of Riverdale (east), and Lake Ontario (south).
 access: in-person-free
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
+  notes: City of Toronto project page, City Hall Virtual Tour page, and Global News Aug 2023 feature fetched directly.
 provenance:
   discovered_via: open-data-portal
   added_by: antigravity-agent
@@ -22,7 +22,13 @@ provenance:
 creators:
 - City of Toronto
 - Humber College Centres of Innovation Network
+year_published: 1989
 last_updated: '2026-09-14'
+related_urls:
+- label: City Hall Virtual Tour & Points of Interest
+  url: https://www.toronto.ca/services-payments/venues-facilities-bookings/booking-city-facilities/city-hall/tours-points-of-interest/
+- label: Global News Report on Humber College Updates (2023)
+  url: https://globalnews.ca/news/9874875/humber-college-students-update-toronto-city-hall-scale-model/
 data_sources:
 - City of Toronto 3D Massing
 key_metrics: 1:1250 scale; 12 tiles (4×3 grid), each 1.2 m × 1.2 m (4.8 m × 3.6 m total footprint).
@@ -32,3 +38,5 @@ tags:
 - multimedia
 - exhibition
 - tinyto
+- 3d-printed
+notes: Original 1989 model used red thumbtacks to mark post-1989 developments before white 3D-printed tile updates began in 2022 (delayed from 2019 approval by COVID-19).

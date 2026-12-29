@@ -177,6 +177,89 @@ One of the **highest-impact** PRs a browser-capable model can make isn't even ad
 
 ---
 
+## Targeted Prompts for Currently Observed Gaps (Post-Wave-2)
+
+Use these ready-to-paste prompts when running a specialized AI model against the open gaps tracked in [`docs/ROADMAP.md`](ROADMAP.md). Always check `docs/ROADMAP.md#known-gotchas--false-positive-traps` and `data/entries/` first so you skip known dead ends and false positives.
+
+### Prompt A — Social-App & In-App 3DGS / NeRF / Indie Showcase Hunter
+*(For models with X/Twitter, Bluesky, TikTok/Instagram, Reddit, Discord, Luma AI, Scaniverse, KIRI Engine, or SuperSplat app access)*
+
+```text
+You are contributing to https://github.com/adpaolucci/toronto-3d-index (347 entries as of Dec 2026).
+Read AGENTS.md, docs/TAXONOMY.md, and docs/ROADMAP.md (Section 1 + Known Gotchas) first.
+
+Target ONLY currently unindexed gaps:
+1. Publicly viewable Toronto 3D Gaussian Splats / NeRFs on Luma AI, Scaniverse, KIRI Engine, and r/GaussianSplatting (CN Tower, Distillery District, Union Station, Nathan Phillips Square, Harbourfront, ROM, AGO, Don Valley, Port Lands).
+2. Direct SuperSplat scene IDs for Casa Loma, Roundhouse Train Yard, Christie Pits, and Nathan Phillips Square (and check if superspl.at/user/megascapes is back online).
+3. 2025–2027 indie Toronto 3D builds on X, Bluesky (#30DayMapChallenge), TikTok/Instagram reels, and Discord (MapLibre / deck.gl / Three.js / WebGPU / CesiumJS / Villiers Island / Port Lands).
+
+Rules: Never guess URLs or licenses. Put the canonical viewer/repo/capture URL in `url:`, and the social post permalink in `provenance.social_posts`. If you cannot open the capture itself, use `verification.method: community-report` and `confidence: low`. Skip private share links and AI-image-slideshow timelapses. Output YAML files matching schema/entry.schema.json (do NOT edit docs/CATALOG.md or README.md).
+```
+
+### Prompt B — Browser / WebGPU Verification & Upgrade Agent
+*(For models or humans with a real WebGPU browser and normal access to WAF-protected sites)*
+
+```text
+You are improving verification quality in https://github.com/adpaolucci/toronto-3d-index.
+Run the dynamic audit command in docs/ROADMAP.md (Section 4) to list entries where `verification.method` is `search-snippet`/`community-report` or `confidence != high` (49 entries as of Dec 2026).
+
+Pick 5–10 targets per PR (branch: verify/<scope>), prioritizing:
+- oldto-historical-photo-map (check if oldto.org still loads; if not, mark status: archived, access: archived-offline)
+- polycam-museum-ttc-station (WebGPU view: capture creator, capture date, license)
+- suplex-3d-multiplex (re-check suplex.andrewli.app after the 1st of the month for Fly.io pause status)
+- city-of-toronto-centreline, ontario-classified-point-cloud, apple-maps-dce-toronto, minimississauga, hamilton-city-dem, mygta-transit-map-3d, bylaw-dev-toronto-feasibility
+- Manually inspect (do NOT scrape) WAF-blocked entries on Printables, Thingiverse, Cults3D, Thangs, Rebrickable, ResearchGate, OverTake.gg, Steam Workshop, Flightsim.to, and X-Plane Gateway.
+
+Upgrade `verification.method` honestly to `hands-on-tested` (if interacted with) or `fetched-page`, update `last_verified`, document caveats in `notes`, and run `python3 scripts/validate.py`. Do NOT edit docs/CATALOG.md or README.md.
+```
+
+### Prompt C — Open Data, Borealis & Institutional Researcher
+*(For models/humans with academic library, municipal, or GIS portal access)*
+
+```text
+You are contributing to https://github.com/adpaolucci/toronto-3d-index.
+Read AGENTS.md and docs/ROADMAP.md (Sections 2 & 3 + Known Gotchas).
+
+Hunt specifically for:
+1. Direct U of T Borealis DOIs (borealisdata.ca / mdl-data.library.utoronto.ca) for *Toronto Historical Streetcar Routes (1861–1961)* and *Annexation Boundaries (1834–1967)*.
+2. Newly opened York Region LiDAR/DEM/contour items (currently consultant-request only), Halton Region 3D buildings beyond Burlington, and Waterfront Toronto downloadable GIS/3D portals.
+3. Publicly downloadable municipal/academic traffic microsimulation networks (Aimsun, Vissim, Paramics), public PATH GIS/IMDF vector or 3D CAD datasets, public CityBES/Enwave UBEM portals, and Billy Bishop Airport (YTZ) multi-level indoor terminal maps.
+4. Permanent Toronto-city architectural scale model web pages at ROM, AGO, Gardiner Museum, Harbourfront Centre, Toronto Reference Library, U of T Daniels Faculty, or Ookwemin Minising Visitor Centre.
+
+Note: do NOT mark open.toronto.ca datasets as archived solely because the page header text says "Retired" (confirmed template quirk). Never include gated credentials or private links. Output valid YAML under data/entries/<category>/<id>.yaml.
+```
+
+### Prompt D — Games, Racing Sims & 3D-Print Platform Hunter
+*(For models/humans browsing Paradox Mods, OverTake.gg, BeamNG, Printables, MakerWorld, Thingiverse, Thangs, Cults3D)*
+
+```text
+You are contributing to https://github.com/adpaolucci/toronto-3d-index.
+Read AGENTS.md and docs/ROADMAP.md (Section 2 + Known Gotchas).
+
+Hunt specifically for:
+1. A standalone full-Toronto playable map on Paradox Mods for Cities: Skylines II (we already have individual building assets).
+2. Publicly downloadable Gardiner Expressway, Don Valley Parkway, or Lake Shore free-roam tracks for Assetto Corsa or BeamNG.
+3. Free, high-craft standalone 3D-printable STLs/3MFs for: AGO, Old City Hall (full building), Distillery District, Scarborough Bluffs, Harbourfront, and TTC Flexity Outlook streetcars.
+
+Rules: Link primary host pages only (never Yeggi, STLFinder, or Etsy). Confirm the city is Toronto, ON (watch out for Denver's "Union Station Area" print!). Skip keychains/coasters and pirated rips. Output valid YAML under data/entries/<category>/<id>.yaml.
+```
+
+### Prompt E — GitHub Deep-Code & Commercial AEC Specialist
+*(For models/humans with GitHub/GitLab/Codeberg or LinkedIn/AEC press access)*
+
+```text
+You are contributing to https://github.com/adpaolucci/toronto-3d-index.
+Read AGENTS.md and docs/ROADMAP.md (Sections 3 & 5 + Known Gotchas).
+
+Hunt specifically for:
+1. Open-source Toronto LiDAR processing pipelines (Blender, PDAL, QGIS, CloudCompare) and Rhino/Grasshopper/CityEngine Toronto starter kits on GitHub, GitLab, or Codeberg. (Avoid GitHub Search API 30 req/min rate limits by pairing site:github.com queries with REST `gh api repos/<owner>/<repo>`.)
+2. Public Flybits Living Digital Twin demo URL (beyond the Oct 2026 article) and Toronto-specific documented 3D case studies/coverage specs from EagleView Canada, Cyclomedia, TomTom/HERE HD Live Map, Vu.CITY, RWDI Orbital Stack, HxGN Content Program, TestFit/Maket/Giraffe/Prevu3D, or landmark-scale Matterport tours.
+
+Strict rules: Skip generic vendor/agency service pages and empty/duplicate GitHub forks. Verify license SPDX explicitly (omit `license` if absent or conflicting). Remember Ratio.City was acquired by Esri Canada (2023), not Autodesk. Output valid YAML under data/entries/<category>/<id>.yaml.
+```
+
+---
+
 ## Anti-Patterns to Reject
 
 - **Hallucinated URLs** (e.g., guessing `github.com/cityoftoronto/3d-massing` without checking if it exists).
@@ -184,4 +267,4 @@ One of the **highest-impact** PRs a browser-capable model can make isn't even ad
 - **SEO wrapper / scraper / AI content-farm pages** (e.g., random STL aggregator clones).
 - **Single-building generic stock models** (e.g., 50 identical low-poly CN Tower renders — index the hub page or only landmark models of exceptional craft/accuracy).
 - **Unverified hype posts** ("Coming soon! Built a crazy Toronto twin in 1 hour!" with no link, repo, or artifact).
-- **Confusing distinct projects** (e.g., `BuildingTO.ca` vs `BuildTheEarth Canada`).
+- **Confusing distinct projects** (e.g., `BuildingTO.ca` vs `BuildTheEarth Canada`, or Ahmed Nadar's `TinyToronto` vs Ricky Zhang's `Tiny Toronto`).

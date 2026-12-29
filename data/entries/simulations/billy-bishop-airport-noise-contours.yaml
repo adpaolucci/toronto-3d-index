@@ -1,0 +1,46 @@
+id: billy-bishop-airport-noise-contours
+name: Billy Bishop Toronto City Airport Noise Exposure Contours (NEF)
+category: simulations
+entry_type:
+- dataset
+- simulation
+url: https://www.billybishopairport.com/community/noise-management-program/noise-reports/
+summary: Archive of Transport Canada Noise Exposure Forecast (NEF) and actual-movement Noise Exposure
+  Contour reports for Billy Bishop Toronto City Airport (YTZ), covering waterfront and downtown flight-path
+  noise footprints alongside monthly and annual noise management summaries.
+coverage:
+  scope: waterfront-portlands
+  area_notes: Toronto Islands, Inner Harbour, and surrounding downtown waterfront flight corridors.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched Billy Bishop Noise Reports page and verified HTTP 200 on the 2023 Noise Exposure Contour
+    Report PDF.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Toronto Port Authority (PortsToronto)
+- Transport Canada
+year_published: '2008-2023'
+last_updated: '2026-11'
+related_urls:
+- label: 2023 Noise Exposure Contour Report (PDF)
+  url: https://www.billybishopairport.com/wp-content/uploads/2025/06/2023_Noise-Exposure-Contour-Report_EN.pdf
+- label: Noise Management Policies
+  url: https://www.billybishopairport.com/community/noise-management-program/noise-management-policies/
+formats:
+- PDF
+key_metrics: Annual NEF forecast reports (2008–2019) and actual-movement Noise Exposure Contour reports
+  (2022–2023); annual summary reports through 2025.
+tags:
+- noise
+- aircraft
+- nef
+- billy-bishop
+- waterfront
+notes: 2023 contour report prepared using actual movement data under Transport Canada NEF methodology.

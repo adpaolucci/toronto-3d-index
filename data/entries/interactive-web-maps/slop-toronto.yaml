@@ -31,6 +31,9 @@ year_published: 2026
 last_updated: '2026-12-01'
 license: MIT
 open_source: true
+related_urls:
+- label: Extracted Volumetric Clouds Library (three-clouds-webgpu)
+  url: https://github.com/johnfewell/three-clouds-webgpu
 tech_stack:
 - Three.js
 - WebGPU

@@ -1,0 +1,55 @@
+id: little-mississauga
+name: Little Mississauga
+category: interactive-web-maps
+entry_type:
+  - web-app
+  - source-code
+url: https://sauga.mohameda.li
+repo_url: https://github.com/moeealii/little-mississauga
+summary: >-
+  Seamless RollerCoaster Tycoon 3–style isometric map of the entire City of
+  Mississauga built from official LOD2 3D building massing, Ontario LiDAR DTM,
+  and municipal GIS repainted by a fine-tuned Qwen-Image LoRA, with live Toronto
+  solar lighting, weather, and ~25,000 simulated vehicles.
+coverage:
+  scope: gta-gtha
+  area_notes: Full City of Mississauga (Peel Region, immediately west of Toronto).
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - moeealii
+year_published: 2026
+last_updated: '2026-12-04'
+license: MIT
+open_source: true
+tech_stack:
+  - JavaScript
+  - Python
+  - Qwen-Image LoRA
+data_sources:
+  - City of Mississauga LOD2 3D Building Massing
+  - Ontario DTM (CGVD2013)
+  - City of Mississauga planimetric GIS & Active Mississauga
+  - Open-Meteo
+key_metrics: >-
+  232 overlapping 2240 px blocks at 0.5 m/px; 30 official LOD2 building
+  archives; ~25,000 simulated cars; 718 park boundaries; 3,296 facility/POI
+  records.
+tags:
+  - isometric
+  - mississauga
+  - ai-generated
+  - weather
+  - traffic
+  - open-data
+notes: >-
+  Repository LICENSE file contains MIT License text (GitHub API detects
+  NOASSERTION). Covers Mississauga in the GTA rather than City of Toronto.

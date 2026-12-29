@@ -1,0 +1,57 @@
+id: tinytoronto
+name: TinyToronto
+category: interactive-web-maps
+entry_type:
+  - web-app
+url: https://tinytoronto.ca
+summary: >-
+  Painted isometric pixel-art map of Toronto where every building corresponds to
+  real City of Toronto open data, allowing users to point at any roof to see its
+  name, height, and interior shops alongside live weather and day/dusk/night
+  lighting.
+coverage:
+  scope: city-of-toronto
+  area_notes: >-
+    Covers downtown Toronto and Shops at Don Mills as of November 2026, with
+    additional neighbourhoods being added.
+access: free-open
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: >-
+    Verified via tinytoronto.ca/about, how-it-was-made article, and City of
+    Toronto Open Data Gallery item.
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+  social_posts:
+    - https://www.reddit.com/r/toronto/comments/1y5imyr/tiny_toronto_pixilated_map/
+creators:
+  - Ahmed Nadar
+year_published: 2026
+last_updated: 2026-11
+related_urls:
+  - label: City of Toronto Open Data Gallery
+    url: https://open.toronto.ca/gallery-item/tinytoronto/
+  - label: How TinyToronto Was Made
+    url: https://tinytoronto.ca/articles/how-tinytoronto-was-made
+  - label: About TinyToronto
+    url: https://tinytoronto.ca/about
+  - label: Isometric Cities Listing
+    url: https://isometriccities.com/cities/toronto/
+data_sources:
+  - City of Toronto 3D Massing
+  - Address Points (Municipal) - Toronto One Address Repository
+  - Solve Canada civic data
+tags:
+  - isometric
+  - pixel-art
+  - ai-generated
+  - weather
+  - open-data
+notes: >-
+  AI-painted tile imagery layered over real building footprints and heights;
+  includes a hidden raccoon minigame ("Find Roco") around Shops at Don Mills.

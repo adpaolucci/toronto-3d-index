@@ -1,0 +1,55 @@
+id: mississauga-3d-massing-lod2
+name: City of Mississauga LOD2 3D Massing Model Scene
+category: official-open-data
+entry_type:
+- dataset
+- web-app
+- mesh-model
+url: https://www.arcgis.com/home/item.html?id=6460ae262aad4bf4ba493f5b048d51bb
+summary: Interactive ArcGIS Web Scene and tiled LOD2 3D building massing model for the City of Mississauga
+  (Peel Region), depicting Proposed (LOD1), Under Construction, Existing, and Demolished structures
+  with roof details updated from 2024 and 2021 LiDAR.
+coverage:
+  scope: gta-gtha
+  area_notes: City of Mississauga (immediately west of Toronto, bordering Etobicoke and Pearson Airport).
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- City of Mississauga — Mississauga Data
+year_published: 2023
+last_updated: '2026-06-22'
+related_urls:
+- label: Mississauga Open Data 3D Portal Search (Tiles & 3D Contours)
+  url: https://data.mississauga.ca/search?q=3D
+- label: LOD2 3D Massing Index Tiles (ArcGIS Online)
+  url: https://www.arcgis.com/home/item.html?id=31010f1289214539b9d175be3ea9694f
+- label: Mississauga Open Data Catalogue
+  url: https://www.mississauga.ca/our-organization/data-and-maps/open-data-catalogue/
+formats:
+- ArcGIS Web Scene
+- SKP
+- DWG
+- SHP
+- FGDB
+data_sources:
+- Mississauga 2024 and 2021 airborne LiDAR
+key_metrics: 10,371 views on ArcGIS Online as of Dec 2026; Scene Layer updated Jun 22, 2026; index tiles
+  updated Feb 2, 2026.
+tags:
+- mississauga
+- gta
+- 3d-massing
+- lod2
+- lidar
+- buildings
+notes: Mississauga Open Data also lists 'Contours in 3D' (1 m intervals from 2025 LiDAR, updated Oct
+  8, 2026) via the 3D portal search link above. Model is illustrative only; roof types are approximated
+  by land use and not for legal/permit use.

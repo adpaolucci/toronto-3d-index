@@ -1,0 +1,33 @@
+id: msfs-regdesigns-cyyz-pearson
+name: RegDesigns CYYZ Toronto Pearson Intl. Airport (MSFS)
+category: games-virtual-worlds
+entry_type:
+- flight-sim
+url: https://secure.simmarket.com/products/regdesigns-cyyz-toronto-pearson-intl.-airport-msfs
+summary: Commercial MSFS rendition of Toronto Pearson International Airport (CYYZ) built by Toronto-based
+  studio RegDesigns with terminal and hangar interiors, custom animated jetways, ground markings, surrounding
+  roads, and plane-spotting areas.
+coverage:
+  scope: landmark-site
+  area_notes: Toronto Pearson International Airport (CYYZ).
+access: paid-commercial
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- RegDesigns
+year_published: 2022
+last_updated: '2022-02-28'
+key_metrics: 3.62 GB file size; €17.95 on simMarket as of Dec 2026.
+tags:
+- msfs
+- flight-sim
+- cyyz
+- pearson-airport
+- commercial
