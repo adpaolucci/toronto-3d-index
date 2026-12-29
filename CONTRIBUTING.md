@@ -25,11 +25,13 @@ See [`docs/TAXONOMY.md`](docs/TAXONOMY.md) for boundary rules (what's in vs out)
 1. **Submit a Pull Request (preferred for bulk or technical edits):**
    Follow [`docs/PR_WORKFLOW.md`](docs/PR_WORKFLOW.md). Add or edit YAML files inside `data/entries/<category>/<id>.yaml`, validate locally with `scripts/validate.py`, and open a PR.
 2. **Use an AI model with search / social media access:**
-   Copy the matching prompt from [`docs/AI_RESEARCH_PLAYBOOK.md`](docs/AI_RESEARCH_PLAYBOOK.md) (for X/Twitter, Bluesky, Reddit, YouTube, TikTok/Instagram, LinkedIn, GitHub, academic search, or general web search) and point your coding agent at [`AGENTS.md`](AGENTS.md).
-3. **Open an Issue (no Git required):**
-   Use the **Suggest a 3D Resource** or **Report Stale / Broken Entry** issue templates.
-4. **Verify & enrich existing entries:**
-   Many initial entries have `verification.method: search-snippet` or `confidence: medium`. Opening the live site/app, checking its current status, filling missing `repo_url`/`demo_url`/`license`/`formats`, and upgrading `verification` to `hands-on-tested` or `fetched-page` is hugely helpful!
+   Copy either a channel guide or one of the **Post-Wave-2 gap-targeted prompts** from [`docs/AI_RESEARCH_PLAYBOOK.md`](docs/AI_RESEARCH_PLAYBOOK.md#targeted-prompts-for-currently-observed-gaps-post-wave-2) (for X/Twitter, Bluesky, Reddit, YouTube, TikTok/Instagram, LinkedIn, GitHub, Luma/Scaniverse/KIRI, Paradox Mods, Borealis, or real browser verification) and point your coding agent at [`AGENTS.md`](AGENTS.md).
+3. **Target a currently observed gap:**
+   Start with [`docs/ROADMAP.md`](docs/ROADMAP.md) for the exact gaps still open across social apps, open data, academic DOIs, games/3D prints, AEC vendors, and GitHub pipelines—plus the **Known Gotchas & False-Positive Traps** table (such as the `open.toronto.ca` `"Retired"` header quirk and *Ratio.City* belonging to Esri Canada, not Autodesk).
+4. **Open an Issue (no Git required):**
+   Use the **Suggest a 3D Resource** or **Report Stale / Broken Entry** issue templates (also great for logging confirmed negative checks so others don't repeat dead searches).
+5. **Verify & enrich existing entries:**
+   As of Dec 2026, **49 entries** are `search-snippet`, `community-report`, or `confidence: medium`. Run the live audit one-liner in [`docs/ROADMAP.md`](docs/ROADMAP.md#4-browser-verification-freshness--schema-follow-ups) to find current targets, open them in a normal browser, fill missing `repo_url`/`demo_url`/`license`/`formats`, and upgrade `verification` to `hands-on-tested` or `fetched-page`!
 
 ## Quality Bar
 

@@ -20,9 +20,10 @@
 ## Quality Checklist
 
 - [ ] Each new/updated resource is in its own YAML file at `data/entries/<category>/<id>.yaml`
-- [ ] Checked existing entries / `docs/CATALOG.md` for duplicates and aliases
+- [ ] Checked existing entries / `docs/CATALOG.md` for duplicates, aliases, and [`docs/ROADMAP.md`](docs/ROADMAP.md#known-gotchas--false-positive-traps)
 - [ ] All URLs were directly observed (no guessed/reconstructed links)
 - [ ] `last_verified`, `verification.method`, `verification.confidence`, and `provenance` are accurate and honest
 - [ ] Unknown optional fields (e.g., `license`, `year_published`, metrics) were omitted rather than guessed
+- [ ] If closing a tracked gap in `docs/ROADMAP.md`, noted it above (or updated `docs/ROADMAP.md` in a `docs/` PR)
 - [ ] Did **not** manually edit `docs/CATALOG.md` or `README.md` in an entry PR (auto-rebuilt on merge to `main`)
 - [ ] `python3 scripts/validate.py` passes locally
