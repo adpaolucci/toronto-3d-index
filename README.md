@@ -77,6 +77,10 @@ Open a GitHub issue using the **Suggest a 3D Resource** form (`.github/ISSUE_TEM
 
 Give your agent/model the URL or contents of [`AGENTS.md`](AGENTS.md) and [`docs/AI_RESEARCH_PLAYBOOK.md`](docs/AI_RESEARCH_PLAYBOOK.md). Those docs include specialized research prompts for models with **X/Twitter**, **Bluesky**, **Reddit**, **YouTube**, **TikTok/Instagram**, **LinkedIn**, **GitHub**, **academic search**, or **general web search**.
 
+### Help close currently observed gaps
+
+See [`docs/ROADMAP.md`](docs/ROADMAP.md) for **step-by-step gap-closure instructions**, **known false-positive traps**, and a live command listing entries needing verification upgrades—paired with 5 ready-to-paste targeted prompts in [`docs/AI_RESEARCH_PLAYBOOK.md`](docs/AI_RESEARCH_PLAYBOOK.md#targeted-prompts-for-currently-observed-gaps-post-wave-2) for social/in-app 3DGS captures, browser/WebGPU verification, open-data/Borealis research, games/3D prints, and GitHub/AEC deep dives.
+
 ## License
 
 - Index structure, scripts, and documentation are licensed under the [MIT License](LICENSE).

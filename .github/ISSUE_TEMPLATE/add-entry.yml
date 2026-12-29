@@ -3,6 +3,10 @@ description: Submit a 3D model, map, digital twin, simulation, or dataset of Tor
 title: "[Add]: "
 labels: ["new-entry"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Want to see what's still missing? Check [`docs/ROADMAP.md`](https://github.com/adpaolucci/toronto-3d-index/blob/main/docs/ROADMAP.md) for currently observed gaps and known false-positive traps before submitting.
   - type: input
     id: name
     attributes:
