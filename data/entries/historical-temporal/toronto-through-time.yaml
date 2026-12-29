@@ -1,0 +1,54 @@
+id: toronto-through-time
+name: Toronto Through Time (1793–2026)
+category: historical-temporal
+entry_type:
+- web-app
+- digital-twin
+url: https://torontothroughtime.com/
+summary: Free 3D historical map tracking Toronto from 1793 to today with 100k+ dated buildings, computer-extracted
+  lost buildings from Goad's fire insurance plans (1880–1924), evolving shorelines, ~26k archive/Wikimedia
+  photos, historic aerials, plus live TTC, Bike Share, adsb.lol flights, and weather.
+coverage:
+  scope: old-toronto
+  area_notes: Old City of Toronto (pre-1998) in highest historical detail including lost buildings & shoreline;
+    amalgamated city (~320k buildings) also dated.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Andreas Duess
+year_published: 2026
+last_updated: '2026-11-12'
+related_urls:
+- label: Methodology & Data Sources
+  url: https://torontothroughtime.com/methodology
+tech_stack:
+- MapLibre
+- deck.gl
+- OpenFreeMap
+data_sources:
+- City of Toronto 3D Massing & Open Data
+- Goad's Fire Insurance Plans (1880–1924)
+- City of Toronto Archives / OldTO
+- NRCan elevation model
+- TTC live feed & Bike Share Toronto
+- adsb.lol
+- Environment and Climate Change Canada
+key_metrics: 100,000+ dated standing buildings in Old Toronto (~320,000 in outer boroughs); ~26,000 archive
+  photos; ~85 named lost buildings.
+tags:
+- history
+- timeline
+- fire-insurance-maps
+- shoreline
+- deckgl
+- live-data
+notes: Includes a 12-minute narrated tour and a 'Data quality' color mode distinguishing recorded vs estimated
+  construction years.

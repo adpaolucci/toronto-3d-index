@@ -1,0 +1,30 @@
+id: toronto-3d-timelapse-1793-2026
+name: TORONTO - 3D Timelapse - 1793 to 2026
+category: historical-temporal
+entry_type:
+- video-timelapse
+url: https://www.youtube.com/watch?v=cJkSuqSgxto
+summary: YouTube 3D urban-evolution timelapse animating Toronto from 1793 to 2026 using OpenStreetMap
+  and U of T's Historical Hydrography of Toronto (1802–1886).
+coverage:
+  scope: old-toronto
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+provenance:
+  discovered_via: youtube
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+year_published: 2026
+last_updated: '2026-11-22'
+data_sources:
+- OpenStreetMap
+- Historical Hydrography of Toronto 1802–1886 (U of T)
+tags:
+- timelapse
+- youtube
+- history
+- hydrography

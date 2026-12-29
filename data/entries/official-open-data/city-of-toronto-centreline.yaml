@@ -1,0 +1,31 @@
+id: city-of-toronto-centreline
+name: Toronto Centreline (TCL)
+category: official-open-data
+entry_type:
+- dataset
+url: https://open.toronto.ca/dataset/toronto-centreline-tcl/
+summary: Core linear geometry backbone of Toronto streets, walkways, rivers, railways, highways, and boundaries
+  with historical/threaded archives. Widely used to drive 3D city builders, traffic simulations, and routing
+  graphs.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- City of Toronto
+year_published: 2010-2026
+license: Open Government Licence – Toronto
+tags:
+- roads
+- railways
+- network
+- backbone-data
+- sumo

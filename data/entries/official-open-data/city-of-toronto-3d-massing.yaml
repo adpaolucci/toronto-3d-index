@@ -1,0 +1,45 @@
+id: city-of-toronto-3d-massing
+name: City of Toronto 3D Massing
+category: official-open-data
+entry_type:
+- dataset
+- mesh-model
+url: https://open.toronto.ca/dataset/3d-massing/
+summary: Authoritative municipal 3D context massing model of buildings across the City of Toronto, published
+  annually in ESRI Shapefile, Multipatch, AutoCAD, and SketchUp formats with WGS84 releases spanning 2016
+  to 2026.
+coverage:
+  scope: city-of-toronto
+  area_notes: All six former boroughs; tile-based downloads for AutoCAD/SKP via the Interactive Map Tile
+    Locator.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- City of Toronto — City Planning
+year_published: 2015-2026
+last_updated: '2026-12-09'
+license: Open Government Licence – Toronto
+formats:
+- SHP
+- Multipatch
+- SKP
+- DWG
+key_metrics: Annual archives 2016–2026; 2026 Multipatch ZIP 253.9 MB, Shapefile ZIP 166.2 MB.
+tags:
+- buildings
+- massing
+- municipal
+- open-data
+- cad
+- sketchup
+notes: The portal header displayed a 'Retired' badge as of December 2026 despite hosting a Dec 9, 2026
+  refresh — contributors should monitor whether City Planning is migrating this dataset to a replacement
+  URL. Not for legal/survey use.

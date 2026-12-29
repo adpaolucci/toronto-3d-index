@@ -1,0 +1,25 @@
+id: msfs-toronto-foliage-water-cleanup
+name: Toronto Foliage & Water Clean-Up (MSFS)
+category: games-virtual-worlds
+entry_type:
+- flight-sim
+url: https://flightsim.to/addon/41265/toronto-foliage-water-clean-up-toronto-on-canada
+summary: Free Microsoft Flight Simulator 2020/2024 enhancement removing distorted photogrammetry blobs
+  over water and cleaning up 3D foliage visibility around Toronto.
+coverage:
+  scope: city-of-toronto
+access: free-account
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+tags:
+- msfs
+- flight-sim
+- cleanup
+- photogrammetry

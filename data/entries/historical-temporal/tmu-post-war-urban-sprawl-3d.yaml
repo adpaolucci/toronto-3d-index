@@ -1,0 +1,38 @@
+id: tmu-post-war-urban-sprawl-3d
+name: Mapping Toronto's Post-War Urban Sprawl & Infill Growth (1945–2021)
+category: historical-temporal
+entry_type:
+- research-paper
+- video-timelapse
+url: https://spatial.blog.torontomu.ca/2025/11/18/mapping-torontos-post-war-urban-sprawl-infill-growth-1945-2021/
+summary: Master of Spatial Analysis geovisualization project at TMU combining Toronto 3D Massing footprints
+  with 2021 Census construction-era data to animate 75+ years of suburban expansion and infill in Kepler.gl.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Mandeep Rainal
+- Toronto Metropolitan University
+year_published: 2025
+last_updated: '2025-11-18'
+tech_stack:
+- Kepler.gl
+- ArcGIS Pro
+data_sources:
+- City of Toronto 3D Massing
+- Statistics Canada 2021 Census (CHASS)
+tags:
+- urban-growth
+- keplergl
+- infill
+- census
+- tmu

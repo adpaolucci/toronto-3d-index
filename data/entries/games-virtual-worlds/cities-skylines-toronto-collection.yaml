@@ -1,0 +1,25 @@
+id: cities-skylines-toronto-collection
+name: 'Cities: Skylines — Toronto Workshop Collection'
+category: games-virtual-worlds
+entry_type:
+- game-world
+url: https://steamcommunity.com/workshop/filedetails/?id=546394412
+summary: 'Steam Workshop collection aggregating Toronto Ontario assets, buildings, and a 1:1 blank Toronto
+  map for Cities: Skylines.'
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+year_published: 2015
+tags:
+- cities-skylines
+- steam-workshop
+- collection

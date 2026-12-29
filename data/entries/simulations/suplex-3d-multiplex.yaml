@@ -1,0 +1,52 @@
+id: suplex-3d-multiplex
+name: Suplex (3D Pre-Approved Multiplex Checker)
+category: simulations
+entry_type:
+- web-app
+- simulation
+url: https://devpost.com/software/suplex
+summary: Checks any Toronto residential address against Zoning By-law 569-2013 and the City's four free
+  pre-approved multiplex designs (released Oct 2026), building the street and proposed multiplex on the
+  lot in 3D via Three.js / react-three-fiber.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: research-prototype
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+  notes: Featured in City of Toronto Open Data Gallery; hackathon prototype seeking permanent public hosting
+    per Devpost page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Andrew Li
+- Yuvi Jain
+- Jayden Chen
+- Simone Tam
+year_published: 2026
+last_updated: '2026-10-17'
+tech_stack:
+- Python
+- Shapely
+- GeoPandas
+- FastAPI
+- React
+- Three.js
+- MapLibre GL
+- TimescaleDB
+data_sources:
+- City of Toronto 3D Massing
+- Property Boundaries
+- Zoning By-law
+- Building Permits
+key_metrics: Screened 495,456 Toronto lots (421,204 house lots); <50 ms per address check.
+tags:
+- zoning
+- multiplex
+- housing
+- threejs
+- civic-tech

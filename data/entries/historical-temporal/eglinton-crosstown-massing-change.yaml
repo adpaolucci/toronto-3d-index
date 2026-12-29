@@ -1,0 +1,39 @@
+id: eglinton-crosstown-massing-change
+name: Mapping Development Changes Along the Eglinton Crosstown Corridor
+category: historical-temporal
+entry_type:
+- research-paper
+url: https://schoolofcities.utoronto.ca/mapping-development-changes-along-the-eglinton-crosstown-corridor/
+summary: U of T School of Cities volumetric analysis comparing City of Toronto 3D Massing from 2013 vs
+  2025 within 800 m catchments of Line 5 Eglinton Crosstown stations using a standardized 5 m × 5 m grid.
+coverage:
+  scope: neighbourhood-corridor
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Mia Wang
+- Jeff Allen
+- U of T School of Cities
+year_published: 2026
+last_updated: '2026-02-05'
+related_urls:
+- label: City of Toronto Open Data Gallery
+  url: https://open.toronto.ca/gallery-item/mapping-development-changes-along-the-eglinton-crosstown-corridor/
+data_sources:
+- City of Toronto 3D Massing (2013 & 2025)
+key_metrics: 800 m station catchments analyzed on a 5 m × 5 m (25 m²) uniform grid; -1.1 m bias correction
+  applied to 2013 heights.
+tags:
+- eglinton-crosstown
+- line-5
+- massing-change
+- school-of-cities
+- tod

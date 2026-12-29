@@ -1,0 +1,30 @@
+id: tmu-beacon-digital-twins
+name: Digital Twins for Planning and Construction (TMU BEACON)
+category: digital-twins
+entry_type:
+- research-paper
+- digital-twin
+url: https://www.torontomu.ca/beacon/projects/digital-twins-for-planning-and-construction/
+summary: Toronto Metropolitan University BEACON Lab research program developing decision-support digital
+  twins for urban planning, construction sequencing, and transit capacity analysis in partnership with
+  the TTC and smart-campus 3D modeling.
+coverage:
+  scope: city-of-toronto
+access: academic-request
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Toronto Metropolitan University — BEACON
+tags:
+- academic
+- ttc
+- construction
+- campus
+- digital-twin

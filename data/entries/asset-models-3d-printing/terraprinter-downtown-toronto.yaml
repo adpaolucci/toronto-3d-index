@@ -1,0 +1,42 @@
+id: terraprinter-downtown-toronto
+name: 'TerraPrinter: Downtown Toronto 3D Printable City Model'
+category: asset-models-3d-printing
+entry_type:
+- web-app
+- 3d-print
+- mesh-model
+url: https://terraprinter.com/maps/downtown-toronto/
+summary: Free no-account browser generator exporting customizable, print-ready 3D city models of Downtown
+  Toronto (terrain, water, roads, and buildings) as STL, multi-color 3MF, GLB, or OBJ with optional tiled
+  splitting.
+coverage:
+  scope: downtown-core
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- TerraPrinter
+formats:
+- STL
+- 3MF
+- GLB
+- OBJ
+data_sources:
+- Copernicus GLO-30 DEM
+- Mapzen Terrain Tiles (fallback)
+- OpenStreetMap
+key_metrics: ~17 km² Downtown Toronto default footprint; 53–131 m elevation relief; 200 mm default print
+  size.
+tags:
+- 3d-print
+- stl
+- 3mf
+- glb
+- osm

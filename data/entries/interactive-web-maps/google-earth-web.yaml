@@ -1,0 +1,31 @@
+id: google-earth-web
+name: Google Earth (3D Imagery & Timelapse)
+category: interactive-web-maps
+entry_type:
+- web-app
+- platform
+url: https://earth.google.com/web
+summary: Interactive global 3D globe featuring high-resolution photogrammetric 3D buildings across Toronto
+  and the GTA, plus satellite Timelapse and historical imagery.
+coverage:
+  scope: global-with-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+  social_posts:
+  - https://www.reddit.com/r/toronto/comments/1t0emjr/google_maps_earth_has_just_updated_the_3d/
+creators:
+- Google
+tags:
+- photogrammetry
+- globe
+- timelapse
+- aerial-imagery
+notes: Toronto 3D mesh receives periodic refreshes (community-documented update in May 2026 on r/toronto).

@@ -1,0 +1,28 @@
+id: msfs-gta-enhancement-pack
+name: MSFS Greater Toronto Area Enhancement Pack
+category: games-virtual-worlds
+entry_type:
+- flight-sim
+url: https://flightsim.to/addon/538/greater-toronto-area-enhancement-pack
+summary: Free community scenery pack enhancing Microsoft Flight Simulator 2020/2024 Toronto photogrammetry
+  with color correction, 3 LOD levels, custom night lighting/strobes, and enriched stock objects.
+coverage:
+  scope: gta-gtha
+access: free-account
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+related_urls:
+- label: MSFS Forum Release Thread
+  url: https://forums.flightsimulator.com/t/free-scenery-greater-toronto-area-enhancement-pack/292471
+tags:
+- msfs
+- flight-sim
+- photogrammetry
+- night-lighting

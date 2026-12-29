@@ -1,0 +1,29 @@
+id: msfs-samscene3d-toronto-city-times
+name: Toronto City Times by SamScene3D (MSFS)
+category: games-virtual-worlds
+entry_type:
+- flight-sim
+url: https://flightsim.to/store/product/toronto-city-times
+summary: Commercial Microsoft Flight Simulator city pack adding over 200 handcrafted iconic Toronto buildings
+  to enhance default photogrammetry.
+coverage:
+  scope: downtown-core
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- SamScene3D
+year_published: 2023
+key_metrics: 200+ handcrafted iconic Toronto buildings.
+tags:
+- msfs
+- flight-sim
+- landmarks
+- commercial

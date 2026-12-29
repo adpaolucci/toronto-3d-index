@@ -1,0 +1,40 @@
+id: flybits-living-digital-twin
+name: Living Digital Twin of Toronto (Flybits)
+category: digital-twins
+entry_type:
+- digital-twin
+- simulation
+url: https://www.flybits.com/resources/articles/toronto-digital-twin-article.html
+summary: Browser-based 3D digital twin and agentic city showcase of downtown Toronto featuring extruded
+  towers, day/night simulated lighting, background-thread routing for up to 20,000 vehicles, and live
+  Billy Bishop runway flight simulation.
+coverage:
+  scope: downtown-core
+access: freemium
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified project write-up and measured specs from Flybits article published Oct 20, 2026; public
+    live URL of the interactive twin itself was not linked inside the article text.
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Flybits Living Lab
+- Hossein Rahnama
+year_published: 2026
+last_updated: '2026-10-20'
+data_sources:
+- OpenStreetMap
+- City of Toronto open geographic data
+key_metrics: 92,704 building footprints; 8,704 road segments; 20,000 vehicles routing concurrently; 93
+  streamed tiles; 12 Billy Bishop aircraft.
+tags:
+- digital-twin
+- agentic-ai
+- traffic
+- aviation
+- billy-bishop

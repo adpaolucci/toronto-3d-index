@@ -1,0 +1,35 @@
+id: google-photorealistic-3d-tiles
+name: Google Maps Platform Photorealistic 3D Tiles
+category: commercial-aec-platforms
+entry_type:
+- api-tiles
+- platform
+url: https://developers.google.com/maps/documentation/tile/use-renderer
+summary: OGC 3D Tiles streaming API serving Google's photorealistic 3D mesh of Toronto and global cities
+  for integration in CesiumJS, Unreal Engine, deck.gl, and custom web apps (used by Isometric Toronto).
+coverage:
+  scope: global-with-toronto
+access: freemium
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Google Maps Platform
+last_updated: '2026-12-16'
+formats:
+- 3D Tiles
+tech_stack:
+- CesiumJS
+- Unreal Engine
+- OGC 3D Tiles
+tags:
+- 3d-tiles
+- photogrammetry
+- api
+- cesium

@@ -1,0 +1,38 @@
+id: toronto-traffic-pulse-mwjoffe
+name: Toronto Traffic Pulse (3D)
+category: digital-twins
+entry_type:
+- web-app
+- digital-twin
+- source-code
+url: https://github.com/mwjoffe/toronto-traffic-pulse
+summary: Interactive 3D motion graphic overlaying congestion, blocked-box, construction, transit-visibility,
+  and weather scores from 336 live City of Toronto traffic cameras scored by Gemini Decision 2 over 459,000
+  extruded buildings.
+coverage:
+  scope: city-of-toronto
+access: source-build-only
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- mwjoffe
+year_published: 2026
+last_updated: '2026-12-23'
+license: MIT
+open_source: true
+data_sources:
+- City of Toronto Traffic Cameras
+- City of Toronto 3D building data
+key_metrics: 336 traffic cameras swept in ~36s; 459,000 extruded 3D buildings; ~$0.05/sweep.
+tags:
+- traffic-cameras
+- computer-vision
+- gemini
+- real-time

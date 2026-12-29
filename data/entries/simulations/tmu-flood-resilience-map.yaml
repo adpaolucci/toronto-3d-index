@@ -1,0 +1,34 @@
+id: tmu-flood-resilience-map
+name: Explore Flood Resilience in Toronto (TMU Spatial)
+category: simulations
+entry_type:
+- web-app
+- research-paper
+url: https://spatial.blog.torontomu.ca/2024/11/26/explore-flood-resilience-in-toronto-an-interactive-mapping-tool/
+summary: Interactive ArcGIS Experience Builder tool combining Topographic Wetness Index (TWI), greenspaces,
+  and stormwater infrastructure to visualize urban flooding susceptibility and natural absorption zones
+  in Toronto.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Toronto Metropolitan University — Spatial Analysis
+year_published: 2024
+last_updated: '2024-11-26'
+tech_stack:
+- ArcGIS Experience Builder
+tags:
+- flooding
+- stormwater
+- twi
+- resilience
+- academic

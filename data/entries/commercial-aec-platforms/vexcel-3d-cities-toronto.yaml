@@ -1,0 +1,35 @@
+id: vexcel-3d-cities-toronto
+name: Vexcel 3D Cities (Toronto)
+category: commercial-aec-platforms
+entry_type:
+- api-tiles
+- mesh-model
+- platform
+url: https://vexceldata.com/products/3d-cities/
+summary: Commercial aerial photogrammetry 3D mesh city model of Toronto packaged in the OGC 3D Tiles Community
+  Standard for digital twins, urban planning, and simulation.
+coverage:
+  scope: gta-gtha
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Vexcel Data Program
+last_updated: '2026-12-18'
+related_urls:
+- label: Vexcel Canada Coverage
+  url: https://vexceldata.com/countries/canada/
+formats:
+- 3D Tiles
+tags:
+- aerial-imagery
+- commercial
+- 3d-tiles
+- photogrammetry

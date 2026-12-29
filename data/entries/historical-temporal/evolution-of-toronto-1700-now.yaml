@@ -1,0 +1,27 @@
+id: evolution-of-toronto-1700-now
+name: The Evolution of Toronto | 3D City Timelapse (1700–Now)
+category: historical-temporal
+entry_type:
+- video-timelapse
+url: https://www.youtube.com/watch?v=J6iIB_KUQZ4
+summary: YouTube 3D city timelapse rewinding modern Toronto back to forest and shoreline and rebuilding
+  from the Toronto Carrying Place through today.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+provenance:
+  discovered_via: youtube
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+year_published: 2026
+last_updated: '2026-11-04'
+tags:
+- timelapse
+- youtube
+- history
+- carrying-place

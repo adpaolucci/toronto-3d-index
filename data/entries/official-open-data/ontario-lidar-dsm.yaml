@@ -1,0 +1,30 @@
+id: ontario-lidar-dsm
+name: Ontario Digital Surface Model (LiDAR-Derived)
+category: official-open-data
+entry_type:
+- dataset
+url: https://geohub.lio.gov.on.ca/maps/mnrf::ontario-digital-surface-model-lidar-derived/about
+summary: Provincial raster digital surface model capturing both ground and above-ground features (buildings,
+  canopy, bridges) derived from Ontario's classified aerial LiDAR point clouds.
+coverage:
+  scope: ontario-provincial
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Government of Ontario — MNRF / Geospatial Ontario
+last_updated: '2026-06-09'
+license: Open Government Licence – Ontario
+tags:
+- dsm
+- surface-model
+- lidar
+- elevation
+- ontario

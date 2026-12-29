@@ -1,0 +1,29 @@
+name: Validate Index
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install validator dependencies
+        run: python -m pip install -r scripts/requirements.txt
+
+      - name: Validate entries against schema and integrity checks
+        run: python scripts/validate.py
+
+      - name: Dry-run catalog generator (no merge conflicts on PRs)
+        run: python scripts/build_catalog.py --out-catalog /tmp/catalog-preview.md

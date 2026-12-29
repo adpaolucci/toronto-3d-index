@@ -1,0 +1,38 @@
+id: envisioning-climate-futures
+name: Envisioning Climate Futures (U of T Flood Modeling)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://web.cs.toronto.edu/news-events/news/envisioning-climate-futures
+summary: Interdisciplinary University of Toronto & OCAD research project converting hydraulic flood models
+  into 3D visualizations comparing climate action vs inaction, including the reconstructed Don River mouth
+  / Port Lands in Toronto and Little Etobicoke Creek.
+coverage:
+  scope: waterfront-portlands
+  area_notes: Port Lands / Don River mouth in Toronto and Little Etobicoke Creek in Mississauga.
+access: academic-request
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Ron Baecker
+- Fanny Chevalier
+- Steve Engels
+- Karan Singh
+- John Danahy
+- U of T / OCAD
+year_published: 2026
+last_updated: '2026-04-21'
+tags:
+- flood-modeling
+- climate
+- port-lands
+- don-river
+- visualization

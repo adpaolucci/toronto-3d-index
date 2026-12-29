@@ -1,0 +1,44 @@
+id: shaping-toronto
+name: Shaping Toronto
+category: interactive-web-maps
+entry_type:
+- web-app
+- simulation
+url: https://shapingtoronto.ca/
+summary: Interactive 3D map of proposed developments across Toronto allowing residents to inspect street-level
+  views, compare sun and shadow impacts by time of day and season, and locate upcoming community consultation
+  meetings.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: news-media
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- John Fewell
+year_published: 2026
+last_updated: 2026-12
+related_urls:
+- label: City of Toronto Open Data Gallery
+  url: https://open.toronto.ca/gallery-item/shaping-toronto/
+- label: TorontoToday Launch Article (Dec 2026)
+  url: https://www.torontotoday.ca/local/city-planning-development/what-could-your-toronto-neighbourhood-look-like-in-the-future-theres-a-3d-map-for-that-13091120
+data_sources:
+- City of Toronto 3D Massing
+- City of Toronto Development Applications
+- Property Boundaries
+- Address Points (Municipal)
+key_metrics: 1,505 developments / 1,945 applications, with 643 3D models at Dec 2026 launch (per TorontoToday).
+tags:
+- development-proposals
+- shadows
+- urban-planning
+- civic-tech
+notes: Some proposed building models are approximations reconstructed from drawings and illustrations
+  when developer 3D submissions are unavailable.

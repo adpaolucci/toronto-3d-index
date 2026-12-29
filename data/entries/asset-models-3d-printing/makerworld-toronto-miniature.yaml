@@ -1,0 +1,32 @@
+id: makerworld-toronto-miniature
+name: Toronto Ontario 3D Miniature (MakerWorld)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://makerworld.com/en/models/102764-toronto-ontario-3d-miniature
+summary: Free 3D-printable miniature city block of downtown Toronto by Jarvizar, including a printable
+  frame and 1 mm water plate sized for modular miniature city displays.
+coverage:
+  scope: downtown-core
+access: free-account
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Jarvizar
+year_published: 2023
+formats:
+- 3MF
+- STL
+tags:
+- 3d-print
+- makerworld
+- miniature
+- frame

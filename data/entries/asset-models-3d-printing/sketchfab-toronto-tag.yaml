@@ -1,0 +1,36 @@
+id: sketchfab-toronto-tag
+name: 'Sketchfab: Toronto 3D Models Hub'
+category: asset-models-3d-printing
+entry_type:
+- mesh-model
+- platform
+url: https://sketchfab.com/tags/toronto
+summary: Community catalog of interactive web-viewable and downloadable 3D models tagged Toronto, spanning
+  downtown scenes (e.g., Yonge & Dundas), CN Tower models, and photogrammetry scans.
+coverage:
+  scope: global-with-toronto
+access: freemium
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Sketchfab Community
+related_urls:
+- label: CN Tower Tag
+  url: https://sketchfab.com/tags/cn-tower
+formats:
+- GLB
+- GLTF
+- OBJ
+- FBX
+tags:
+- sketchfab
+- cn-tower
+- community-models
+- hub

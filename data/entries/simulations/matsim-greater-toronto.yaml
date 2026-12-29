@@ -1,0 +1,39 @@
+id: matsim-greater-toronto
+name: MATSim Greater Toronto Area Scenario
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://matsim.org/gallery/toronto/
+summary: Agent-based regional transportation simulation of the Greater Toronto Area combining a converted
+  EMME/2 road network with travel demand from UTTRI's TASHA household agent scheduling model and public
+  transit integration.
+coverage:
+  scope: gta-gtha
+access: academic-request
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- MATSim Community
+- UTTRI (University of Toronto)
+year_published: 2008
+related_urls:
+- label: UTTRI Research Reports
+  url: https://uttri.utoronto.ca/research/research-reports/
+tech_stack:
+- MATSim
+- EMME/2
+- TASHA
+tags:
+- agent-based
+- transport
+- gtamodel
+- tasha
+- academic

@@ -1,0 +1,41 @@
+id: building-toronto-minecraft
+name: Minecraft Building Toronto Project (BuildingTO.ca)
+category: games-virtual-worlds
+entry_type:
+- game-world
+url: https://inizicraft.net/Toronto.html
+summary: Volunteer 1:1 scale Minecraft Java recreation of Toronto started in April 2017—distinct from
+  BuildTheEarth Canada—featuring building interiors, subway lines, Union Station, CN Tower, and a public
+  server at BuildingTO.ca.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: reddit
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+  social_posts:
+  - https://www.reddit.com/r/toronto/comments/1ij95y7/entering_the_eighth_year_of_building_toronto_in/
+creators:
+- Building Toronto Team / Gamefruitpulp
+year_published: 2017-2026
+related_urls:
+- label: Dynamic Web Map
+  url: http://inizicraft.net/torontomap/
+- label: Community Subreddit (r/MCBuildingToronto)
+  url: https://www.reddit.com/r/MCBuildingToronto/
+- label: 2025 Year in Review (YouTube)
+  url: https://www.youtube.com/watch?v=8ZPRIkpeGi4
+tags:
+- minecraft
+- 1-to-1
+- interiors
+- subway
+- community
+notes: Requires Minecraft Java Edition to connect to BuildingTO.ca. Uses a straightened street grid rather
+  than BTE's Dymaxion projection.

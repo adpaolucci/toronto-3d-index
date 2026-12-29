@@ -1,0 +1,41 @@
+id: toronto-2021-dot-density-3d
+name: Toronto 2021 Dot Density Map (3D View)
+category: interactive-web-maps
+entry_type:
+- web-app
+url: https://schoolofcities.github.io/dot-density/
+summary: Interactive MapLibre dot density map of the 2021 Canadian Census in Toronto (1 dot = 10 people)
+  featuring an experimental 3D View that renders population density as an elevated point cloud landscape
+  across demographics.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Scott McCallum
+- Jeff Allen
+- U of T School of Cities
+year_published: 2025
+last_updated: 2025-09
+related_urls:
+- label: Maps Mania Review
+  url: https://googlemapsmania.blogspot.com/2025/09/the-3d-dot-map.html
+tech_stack:
+- MapLibre
+data_sources:
+- Statistics Canada 2021 Census
+key_metrics: 2,794,356 population represented at 1 dot = 10 people.
+tags:
+- census
+- demographics
+- point-cloud
+- school-of-cities
+- maplibre

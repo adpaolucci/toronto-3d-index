@@ -1,0 +1,309 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/adpaolucci/toronto-3d-index/blob/main/schema/entry.schema.json",
+  "title": "Toronto 3D Index Entry",
+  "description": "Schema for an individual 3D model, map, digital twin, simulation, or related geospatial resource covering Toronto, Ontario, Canada.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "category",
+    "entry_type",
+    "url",
+    "summary",
+    "coverage",
+    "access",
+    "status",
+    "last_verified",
+    "verification",
+    "provenance"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "minLength": 3,
+      "maxLength": 64,
+      "description": "Unique lowercase kebab-case slug matching the YAML filename (without .yaml)."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 140,
+      "description": "Official or widely recognized title of the resource."
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "official-open-data",
+        "interactive-web-maps",
+        "digital-twins",
+        "simulations",
+        "lidar-photogrammetry",
+        "historical-temporal",
+        "underground-indoor-transit",
+        "asset-models-3d-printing",
+        "games-virtual-worlds",
+        "physical-scale-models",
+        "commercial-aec-platforms"
+      ],
+      "description": "Primary category ID; must match the parent folder under data/entries/."
+    },
+    "entry_type": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "dataset",
+          "web-app",
+          "simulation",
+          "digital-twin",
+          "point-cloud",
+          "mesh-model",
+          "3d-print",
+          "game-world",
+          "flight-sim",
+          "physical-model",
+          "video-timelapse",
+          "research-paper",
+          "source-code",
+          "platform",
+          "api-tiles"
+        ]
+      },
+      "description": "One or more artifact types describing this resource."
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https?://[^\\s]+$",
+      "description": "Primary canonical URL (prefer official project website, open data page, or repo)."
+    },
+    "repo_url": {
+      "type": "string",
+      "pattern": "^https?://[^\\s]+$",
+      "description": "Source code repository URL, if distinct from url."
+    },
+    "demo_url": {
+      "type": "string",
+      "pattern": "^https?://[^\\s]+$",
+      "description": "Live interactive demo URL, if distinct from url."
+    },
+    "related_urls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "url"],
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 80
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https?://[^\\s]+$"
+          }
+        }
+      },
+      "description": "Secondary links such as methodology docs, press coverage, mirror downloads, or Open Data gallery items."
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 25,
+      "maxLength": 600,
+      "description": "Concise, neutral, factual 1-3 sentence description of what the resource provides."
+    },
+    "creators": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120
+      },
+      "description": "Author(s), team, municipality, lab, or company."
+    },
+    "year_published": {
+      "oneOf": [
+        { "type": "integer", "minimum": 1980, "maximum": 2100 },
+        { "type": "string", "pattern": "^[0-9]{4}(-[0-9]{4})?$" }
+      ],
+      "description": "Initial publication year or span (e.g., 2026 or '2015-2026')."
+    },
+    "last_updated": {
+      "type": "string",
+      "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$",
+      "description": "Most recent observed update date (YYYY, YYYY-MM, or YYYY-MM-DD)."
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scope"],
+      "properties": {
+        "scope": {
+          "type": "string",
+          "enum": [
+            "city-of-toronto",
+            "downtown-core",
+            "old-toronto",
+            "neighbourhood-corridor",
+            "waterfront-portlands",
+            "landmark-site",
+            "gta-gtha",
+            "ontario-provincial",
+            "global-with-toronto"
+          ]
+        },
+        "area_notes": {
+          "type": "string",
+          "maxLength": 240
+        }
+      }
+    },
+    "access": {
+      "type": "string",
+      "enum": [
+        "free-open",
+        "free-account",
+        "freemium",
+        "paid-commercial",
+        "academic-request",
+        "in-person-free",
+        "in-person-ticketed",
+        "archived-offline",
+        "source-build-only"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "beta-wip",
+        "research-prototype",
+        "archived",
+        "static-snapshot",
+        "unknown"
+      ]
+    },
+    "license": {
+      "type": "string",
+      "maxLength": 140
+    },
+    "open_source": {
+      "type": "boolean"
+    },
+    "tech_stack": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1, "maxLength": 60 }
+    },
+    "formats": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1, "maxLength": 60 }
+    },
+    "data_sources": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1, "maxLength": 120 }
+    },
+    "key_metrics": {
+      "type": "string",
+      "maxLength": 280,
+      "description": "Verified quantitative facts (building counts, scale, tiles, resolution, stars, etc.)."
+    },
+    "tags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+        "maxLength": 40
+      }
+    },
+    "last_verified": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "ISO date when this entry's link and core facts were last checked."
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["method", "confidence"],
+      "properties": {
+        "method": {
+          "type": "string",
+          "enum": [
+            "fetched-page",
+            "github-api",
+            "search-snippet",
+            "community-report",
+            "hands-on-tested"
+          ]
+        },
+        "confidence": {
+          "type": "string",
+          "enum": ["high", "medium", "low"]
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 320
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["discovered_via", "added_by", "added_date"],
+      "properties": {
+        "discovered_via": {
+          "type": "string",
+          "enum": [
+            "web-search",
+            "github",
+            "open-data-portal",
+            "reddit",
+            "x-twitter",
+            "bluesky",
+            "youtube",
+            "tiktok",
+            "instagram",
+            "linkedin",
+            "mastodon",
+            "discord",
+            "academic",
+            "news-media",
+            "community-submission",
+            "other"
+          ]
+        },
+        "added_by": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "added_date": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "social_posts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^https?://[^\\s]+$"
+          },
+          "description": "Source threads, posts, or announcements where this resource was discovered."
+        }
+      }
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 600,
+      "description": "Caveats, limitations, requirements, rebrands, or useful context for users and researchers."
+    }
+  }
+}

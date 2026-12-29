@@ -1,0 +1,45 @@
+id: toronto-3d-twin-gganesan410
+name: Toronto Digital Twin (3D Massing + PMTiles)
+category: interactive-web-maps
+entry_type:
+- web-app
+- source-code
+url: https://github.com/gganesan410/toronto-3d-twin
+summary: Automated MapLibre GL + PMTiles 3D building massing viewer joining City of Toronto 3D Massing
+  with Address Points and Green Roofs permits on Esri Canada and OpenStreetMap basemaps, rebuilt monthly
+  via GitHub Actions.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- gganesan410
+year_published: 2026
+last_updated: '2026-12-24'
+open_source: true
+tech_stack:
+- MapLibre GL 5.6
+- PMTiles
+- Tippecanoe
+- GDAL/ogr2ogr
+- Python
+data_sources:
+- City of Toronto 3D Massing
+- Address Points
+- Building Permits – Green Roofs
+- Esri Canada
+formats:
+- PMTiles
+tags:
+- maplibre
+- pmtiles
+- green-roofs
+- automated-pipeline

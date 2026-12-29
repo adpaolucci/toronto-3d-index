@@ -1,0 +1,55 @@
+id: slop-toronto
+name: Slop Toronto
+category: interactive-web-maps
+entry_type:
+- web-app
+- simulation
+- source-code
+url: https://sloptoronto.ca/
+summary: Open-source 3D browser world of downtown Toronto and the waterfront built on Three.js WebGPU
+  (with WebGL2 fallback) using the engine of mrdoob's Slop New York. Lets users walk, cycle, drive, or
+  ride TTC streetcars and subway segments.
+coverage:
+  scope: downtown-core
+  area_notes: Humber Bay Arch Bridge along Lake Ontario to Sugar Beach, CN Tower, downtown core, Bloor
+    Viaduct, and Yonge/Line 2 subway segments.
+access: free-open
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- John Fewell
+repo_url: https://github.com/johnfewell/slop-toronto
+demo_url: https://sloptoronto.ca/explore
+year_published: 2026
+last_updated: '2026-12-01'
+license: MIT
+open_source: true
+tech_stack:
+- Three.js
+- WebGPU
+- WebGL2
+- TSL
+data_sources:
+- OpenStreetMap
+- City of Toronto 3D Massing
+- City of Toronto Cycling Network
+- Heritage Register
+- Public Art Inventory
+key_metrics: 16 GitHub stars as of Dec 2026; 27 subway stations and 86 entrances modeled; 240 park signs
+  placed.
+tags:
+- threejs
+- webgpu
+- streetcar
+- subway
+- cycling
+- waterfront
+notes: Best viewed in a WebGPU-capable browser (recent Chrome or Edge); falls back to WebGL2 without volumetric
+  clouds.

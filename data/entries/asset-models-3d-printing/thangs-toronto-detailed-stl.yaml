@@ -1,0 +1,33 @@
+id: thangs-toronto-detailed-stl
+name: Detailed Printable Model of Toronto (Thangs / r/toronto)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://than.gs/m/1127876
+summary: Community-built detailed downtown Toronto printable STL model shared on r/toronto (free small
+  edition; additional sizes available from creator).
+coverage:
+  scope: downtown-core
+access: freemium
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+provenance:
+  discovered_via: reddit
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+  social_posts:
+  - https://www.reddit.com/r/toronto/comments/1f3mcv9/my_most_detailed_model_of_toronto_yet_sharing_the/
+creators:
+- jcav258
+year_published: 2024
+formats:
+- STL
+tags:
+- 3d-print
+- stl
+- thangs
+- reddit

@@ -1,0 +1,26 @@
+id: toronto-path-app
+name: Toronto Path App
+category: underground-indoor-transit
+entry_type:
+- web-app
+url: https://torontopathapp.com/
+summary: Interactive 2D and 3D PATH navigation app mapping 170+ underground entry doors and optimizing
+  walking routes to maximize time indoors during Toronto winters.
+coverage:
+  scope: downtown-core
+access: freemium
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+key_metrics: 170+ PATH doors mapped.
+tags:
+- path
+- underground
+- routing
+- 3d-map

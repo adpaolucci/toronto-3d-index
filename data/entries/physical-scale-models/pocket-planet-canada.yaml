@@ -1,0 +1,37 @@
+id: pocket-planet-canada
+name: Pocket Planet Canada (formerly Little Canada)
+category: physical-scale-models
+entry_type:
+- physical-model
+url: https://pocketplanet.ca/toronto/
+summary: North America's largest animated indoor miniature world (45,000 sq ft at 10 Dundas St E), featuring
+  a detailed miniature Toronto zone with animated trains, vehicles, boats, landmarks, and a day-to-night
+  lighting cycle.
+coverage:
+  scope: city-of-toronto
+access: in-person-ticketed
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Pocket Planet Canada
+related_urls:
+- label: Wikipedia Entry
+  url: https://en.wikipedia.org/wiki/Pocket_Planet_Canada
+- label: Destination Toronto Listing
+  url: https://www.destinationtoronto.com/things-to-do/attractions/pocket-planet-canada-15251
+key_metrics: 45,000 sq ft indoor facility; 8 miniature zones.
+tags:
+- miniature
+- physical-model
+- animated
+- little-canada
+- yonge-dundas
+notes: Previously branded as Little Canada (and Our Home and Miniature Land) prior to rebranding to Pocket
+  Planet Canada.

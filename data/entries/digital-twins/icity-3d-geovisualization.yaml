@@ -1,0 +1,34 @@
+id: icity-3d-geovisualization
+name: 'iCity: 3D Geovisualization for Toronto''s Digital Future'
+category: digital-twins
+entry_type:
+- research-paper
+- digital-twin
+url: https://resources.esri.ca/customer-stories/icity-3d-geovisualization-for-toronto-s-digital-future
+summary: University of Toronto iCity initiative creating high-quality 3D geodesign representations of
+  the Waterfront Toronto region to evaluate complete street rulesets, transit scenarios, utilities, and
+  urban form.
+coverage:
+  scope: waterfront-portlands
+access: academic-request
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- University of Toronto (iCity)
+- Esri Canada
+year_published: 2017
+tech_stack:
+- Esri CityEngine
+- ArcGIS 3D
+tags:
+- waterfront
+- geodesign
+- academic
+- cityengine

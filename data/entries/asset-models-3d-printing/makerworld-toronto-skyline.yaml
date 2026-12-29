@@ -1,0 +1,30 @@
+id: makerworld-toronto-skyline
+name: Toronto Skyline 13×19 cm (MakerWorld)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://makerworld.com/en/models/768670-toronto-skyline
+summary: Free compact 3D-printable Toronto skyline square (13 × 19 cm) shared on MakerWorld by TheMiguelBi.
+coverage:
+  scope: downtown-core
+access: free-account
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- TheMiguelBi
+year_published: 2024
+formats:
+- 3MF
+- STL
+tags:
+- 3d-print
+- makerworld
+- skyline

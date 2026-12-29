@@ -1,0 +1,43 @@
+id: toronto-sumo-networks
+name: TorontoSUMONetworks
+category: simulations
+entry_type:
+- simulation
+- source-code
+- dataset
+url: https://github.com/Jahandad-Baloch/TorontoSUMONetworks
+summary: Open-source Eclipse SUMO traffic simulation framework for Toronto (2024 Toronto Open Data Award
+  Student Winner), converting municipal Centreline, traffic counts, and GTFS transit feeds into configurable
+  multimodal networks for MARL and signal-control research.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Jahandad Baloch
+year_published: 2024
+last_updated: '2026-09-18'
+license: MIT
+open_source: true
+tech_stack:
+- Python
+- Eclipse SUMO
+data_sources:
+- City of Toronto Centreline (TCL)
+- Traffic Volumes
+- TTC GTFS
+key_metrics: 2024 Toronto Open Data Award winner (Student Category); 5 GitHub stars as of Dec 2026.
+tags:
+- sumo
+- traffic
+- signal-control
+- marl
+- award-winner

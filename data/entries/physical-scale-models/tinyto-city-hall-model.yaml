@@ -1,0 +1,34 @@
+id: tinyto-city-hall-model
+name: TinyTO — Toronto City Hall Interactive City Model
+category: physical-scale-models
+entry_type:
+- physical-model
+url: https://www.toronto.ca/business-economy/partnerships-sponsorships-donations/partner-2/creating-a-new-state-of-the-art-city-model/
+summary: Physical 1:1250 scale model of downtown Toronto in the City Hall lobby (12 tiles, 4×3 grid, 1.2
+  m × 1.2 m each), updated with Humber College using the City's 3D Massing dataset into an interactive
+  multimedia exhibit.
+coverage:
+  scope: downtown-core
+access: in-person-free
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- City of Toronto
+- Humber College Centres of Innovation Network
+last_updated: '2026-09-14'
+data_sources:
+- City of Toronto 3D Massing
+key_metrics: 1:1250 scale; 12 tiles (4×3 grid), each 1.2 m × 1.2 m (4.8 m × 3.6 m total footprint).
+tags:
+- city-hall
+- physical-model
+- multimedia
+- exhibition
+- tinyto

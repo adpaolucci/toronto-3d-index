@@ -1,0 +1,52 @@
+id: isometric-toronto
+name: Isometric Toronto
+category: interactive-web-maps
+entry_type:
+- web-app
+- digital-twin
+url: https://iso.sloptoronto.ca/
+summary: Seamless isometric illustrated map of the entire City of Toronto generated from Google Photorealistic
+  3D Tiles via Qwen-Image LoRA, overlaid with live TTC streetcars, traffic cameras, Bike Share, ferries,
+  Pearson flights, weather, games/events, and day/night lighting.
+coverage:
+  scope: city-of-toronto
+  area_notes: Full City of Toronto illustrated (Etobicoke to Scarborough); live traffic, trains, names,
+    and search currently cover Old Toronto.
+access: free-open
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- John Fewell
+year_published: 2026
+tech_stack:
+- OpenSeadragon
+- Cesium ion
+- Qwen-Image LoRA
+- Google Gemini
+- Cloudflare Workers
+data_sources:
+- Google Photorealistic 3D Tiles
+- City of Toronto 3D Massing & Open Data
+- Ontario GTA 2023 LiDAR DTM
+- OpenStreetMap / Overture Maps
+- TTC GTFS-Realtime
+- GO/UP Express GTFS
+- adsb.lol
+- Bike Share Toronto
+- Environment and Climate Change Canada
+tags:
+- isometric
+- illustrated
+- live-data
+- ttc
+- weather
+- ai-generated
+notes: Non-commercial fan project; illustration model uses Qwen Research License Agreement. Traffic/transit
+  logic ported from MIT-licensed Slop Toronto.

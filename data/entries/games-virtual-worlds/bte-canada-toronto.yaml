@@ -1,0 +1,38 @@
+id: bte-canada-toronto
+name: BuildTheEarth Canada (Toronto 1:1 Minecraft)
+category: games-virtual-worlds
+entry_type:
+- game-world
+- source-code
+url: https://github.com/BTE-Canada
+summary: Canadian chapter of the global BuildTheEarth project recreating Toronto and Canada at 1:1 scale
+  (1 block = 1 m³) on a modified Dymaxion map projection, with 3,000+ completed builds including the Rogers
+  Centre and downtown landmarks.
+coverage:
+  scope: gta-gtha
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: news-media
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+  social_posts:
+  - https://www.reddit.com/r/toronto/comments/1t0dn1w/downtown_toronto_11_scale_in_minecraft/
+creators:
+- BuildTheEarth Canada
+year_published: 2020-2026
+related_urls:
+- label: TorontoToday Profile (Rogers Centre)
+  url: https://www.torontotoday.ca/local/arts-culture/rogers-centre-other-toronto-landmarks-recreated-to-scale-by-minecraft-group-10138742
+key_metrics: 450+ builders and 3,000+ builds reported by TorontoToday (Jan 2025).
+tags:
+- minecraft
+- build-the-earth
+- 1-to-1
+- rogers-centre
+notes: Separate project from BuildingTO.ca; BTE Canada focuses on geographic alignment across Canada and
+  generally omits building interiors.

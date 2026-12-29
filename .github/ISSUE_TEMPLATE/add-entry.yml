@@ -1,0 +1,72 @@
+name: Suggest a Toronto 3D Resource
+description: Submit a 3D model, map, digital twin, simulation, or dataset of Toronto without opening a PR.
+title: "[Add]: "
+labels: ["new-entry"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Resource Name
+      placeholder: e.g., Harbourfront Gaussian Splat
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Primary URL
+      description: Canonical website, repo, Open Data page, or download link.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Suggested Category
+      options:
+        - official-open-data
+        - interactive-web-maps
+        - digital-twins
+        - simulations
+        - lidar-photogrammetry
+        - historical-temporal
+        - underground-indoor-transit
+        - asset-models-3d-printing
+        - games-virtual-worlds
+        - physical-scale-models
+        - commercial-aec-platforms
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Short Description
+      description: What does it show/simulate, what area of Toronto does it cover, and is it free/open-source/paid?
+    validations:
+      required: true
+  - type: dropdown
+    id: discovered_via
+    attributes:
+      label: Where did you find it?
+      options:
+        - web-search
+        - github
+        - open-data-portal
+        - reddit
+        - x-twitter
+        - bluesky
+        - youtube
+        - tiktok
+        - instagram
+        - linkedin
+        - mastodon
+        - discord
+        - academic
+        - news-media
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Social Post / Demo / Extra Links (optional)
+      description: Include any Reddit thread, X post, YouTube demo, GitHub repo, or caveat notes.

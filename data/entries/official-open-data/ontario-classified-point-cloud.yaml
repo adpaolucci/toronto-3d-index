@@ -1,0 +1,31 @@
+id: ontario-classified-point-cloud
+name: Ontario Classified Point Cloud (LiDAR-Derived)
+category: official-open-data
+entry_type:
+- dataset
+- point-cloud
+url: https://geohub.lio.gov.on.ca/maps/mnrf::ontario-classified-point-cloud-lidar-derived/about
+summary: Provincial classified aerial LiDAR point cloud covering Toronto/GTA and other Ontario regions,
+  forming the primary source data behind Ontario's DTM and DSM elevation products.
+coverage:
+  scope: ontario-provincial
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Government of Ontario — MNRF / Geospatial Ontario
+last_updated: '2026-06-09'
+license: Open Government Licence – Ontario
+tags:
+- point-cloud
+- lidar
+- elevation
+- ontario
+- gta

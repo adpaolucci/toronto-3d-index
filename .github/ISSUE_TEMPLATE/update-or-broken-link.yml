@@ -1,0 +1,32 @@
+name: Report Stale, Broken, or Duplicate Entry
+description: Flag a dead link, outdated info, incorrect license/metric, or duplicate entry in the index.
+title: "[Update]: "
+labels: ["maintenance"]
+body:
+  - type: input
+    id: entry_id
+    attributes:
+      label: Entry ID (or path)
+      placeholder: e.g., toronto-floor-area-ratio-map
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Issue Type
+      options:
+        - Broken / moved URL
+        - Duplicate entry
+        - Outdated status / metrics / year
+        - Incorrect category / scope / license
+        - Missing demo/repo link
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details & Corrected Evidence
+      description: Share what needs updating and include any verified source URLs.
+    validations:
+      required: true

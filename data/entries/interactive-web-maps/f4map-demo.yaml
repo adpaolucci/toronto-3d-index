@@ -1,0 +1,35 @@
+id: f4map-demo
+name: F4map Interactive 3D Map
+category: interactive-web-maps
+entry_type:
+- web-app
+- platform
+url: https://demo.f4map.com/
+summary: Global WebGL 3D map viewer built on OpenStreetMap featuring extruded buildings, detailed landmarks,
+  live sun position, dynamic shadows, real-time weather animations, and navigable views of Toronto.
+coverage:
+  scope: global-with-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- F4
+related_urls:
+- label: F4map Product Site
+  url: https://www.f4map.com/
+tech_stack:
+- WebGL
+data_sources:
+- OpenStreetMap
+tags:
+- osm
+- global-viewer
+- shadows
+- weather

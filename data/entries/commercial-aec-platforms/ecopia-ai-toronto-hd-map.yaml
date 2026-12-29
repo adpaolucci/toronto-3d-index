@@ -1,0 +1,31 @@
+id: ecopia-ai-toronto-hd-map
+name: Ecopia AI High-Precision Digital Map of Toronto
+category: commercial-aec-platforms
+entry_type:
+- dataset
+- digital-twin
+url: https://www.ecopiatech.com/resources/news/ecopia-ai-announces-the-delivery-of-a-high-precision-digital-map-of-the-city-of-toronto-to-support-the-advancement-of-autonomous-vehicles
+summary: High-definition vector digital twin map of the City of Toronto created from high-resolution imagery
+  in partnership with OVIN/OCI to support connected and autonomous vehicle simulation and testing.
+coverage:
+  scope: city-of-toronto
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: news-media
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Ecopia AI
+- OVIN / Ontario Centre of Innovation
+year_published: 2023
+last_updated: '2023-11-28'
+tags:
+- hd-map
+- autonomous-vehicles
+- ovin
+- vector-twin

@@ -1,0 +1,29 @@
+id: shadowmap-global
+name: Shadowmap (3D Sun & Shadow Simulator)
+category: simulations
+entry_type:
+- web-app
+- simulation
+- platform
+url: https://shadowmap.org/
+summary: Global interactive 3D sunlight, shadow, and solar irradiance simulation platform covering Toronto
+  and supporting custom IFC/3D model uploads for urban design and solar studies.
+coverage:
+  scope: global-with-toronto
+access: freemium
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- Shadowmap
+tags:
+- sunlight
+- shadows
+- solar-irradiance
+- ifc

@@ -1,0 +1,69 @@
+# Category definitions for toronto-3d-index.
+# Each entry YAML lives at: data/entries/<category_id>/<entry_id>.yaml
+
+categories:
+  - id: official-open-data
+    name: Official & Open Geospatial Data
+    short_name: Open Data
+    description: Authoritative municipal, provincial, conservation-authority, and federal 3D datasets, LiDAR, elevation models, hillshades, and backbone GIS layers for Toronto and Ontario.
+    order: 1
+
+  - id: interactive-web-maps
+    name: Interactive 3D Web Maps & Viewers
+    short_name: Web Maps
+    description: Browser-based 3D explorers, illustrated isometric maps, proposed-development viewers, density point clouds, and global 3D globes with strong Toronto coverage.
+    order: 2
+
+  - id: digital-twins
+    name: Digital Twins & Real-Time City Dashboards
+    short_name: Digital Twins
+    description: Living or near-real-time digital twins integrating live transit, traffic cameras, flights, bike share, weather, or multi-agent city overlays.
+    order: 3
+
+  - id: simulations
+    name: Simulations & Analytical Models
+    short_name: Simulations
+    description: Traffic, transit, pedestrian, flood, wind, shadow, solar, zoning feasibility, and microclimate simulations grounded in Toronto data.
+    order: 4
+
+  - id: lidar-photogrammetry
+    name: LiDAR, Point Clouds, Photogrammetry & Splats
+    short_name: LiDAR & Splats
+    description: Mobile and aerial LiDAR benchmarks, photogrammetry pipelines, Blender/GIS terrain builds, NeRFs, and 3D Gaussian Splatting datasets or research.
+    order: 5
+
+  - id: historical-temporal
+    name: Historical & Time-Lapse 3D Models
+    short_name: Historical
+    description: Multi-decade and multi-century 3D maps, lost-building reconstructions, corridor massing-change analyses, and 3D urban-evolution timelapses.
+    order: 6
+
+  - id: underground-indoor-transit
+    name: Underground, PATH, Transit & Indoor 3D
+    short_name: Underground & PATH
+    description: Multi-level underground maps of Toronto's PATH network, transit stations, tunnels, and indoor wayfinding tools.
+    order: 7
+
+  - id: asset-models-3d-printing
+    name: Downloadable 3D Assets & Printable Models
+    short_name: Assets & 3D Print
+    description: STL, 3MF, OBJ, GLB, and CAD/Sketchfab models of Toronto skylines, neighbourhoods, and landmarks for rendering or 3D printing.
+    order: 8
+
+  - id: games-virtual-worlds
+    name: Games, Flight Sims & Virtual Worlds
+    short_name: Games & Sims
+    description: "Scale Minecraft builds, Cities: Skylines maps and assets, Microsoft Flight Simulator scenery, and indie games set in 3D Toronto."
+    order: 9
+
+  - id: physical-scale-models
+    name: Physical Scale Models & Exhibitions
+    short_name: Physical Models
+    description: Publicly viewable physical architectural and animated miniature models of Toronto (often linked to digital datasets and multimedia projections).
+    order: 10
+
+  - id: commercial-aec-platforms
+    name: Commercial, AEC & Enterprise Platforms
+    short_name: Commercial & AEC
+    description: Paid or enterprise 3D tiles, HD autonomous-vehicle maps, urban-planning SaaS, and commercial CAD/GIS data platforms covering Toronto.
+    order: 11

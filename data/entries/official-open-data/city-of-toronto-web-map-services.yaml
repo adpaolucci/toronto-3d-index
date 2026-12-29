@@ -1,0 +1,34 @@
+id: city-of-toronto-web-map-services
+name: City of Toronto Web Map Services (Hillshade & Orthoimagery)
+category: official-open-data
+entry_type:
+- dataset
+- api-tiles
+url: https://open.toronto.ca/dataset/web-map-services/
+summary: Municipal web map services providing bare-earth and full-feature 2015 aerial LiDAR hillshades,
+  orthorectified aerial imagery (2005–present), and scanned historic aerial photography from 1931 to 1978.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- City of Toronto
+year_published: 2010-2026
+license: Open Government Licence – Toronto
+formats:
+- WMS
+- WEB
+tags:
+- hillshade
+- lidar
+- orthoimagery
+- historic-aerials
+- elevation
