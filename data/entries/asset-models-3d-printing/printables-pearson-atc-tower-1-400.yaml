@@ -1,0 +1,37 @@
+id: printables-pearson-atc-tower-1-400
+name: Toronto Pearson ATC Tower — 1:400 Scale (Printables)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://www.printables.com/model/938135-toronto-pearson-atc-tower-1400-final
+summary: Free 1:400 diecast-airport-scale 3D-printable model of Toronto Pearson International Airport's
+  (CYYZ) air traffic control tower.
+coverage:
+  scope: landmark-site
+  area_notes: Toronto Pearson International Airport ATC tower (Mississauga / CYYZ).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- WRENCH MONKEY (@TedPhungurai_2173910)
+year_published: 2024
+last_updated: '2024-07-11'
+license: CC BY-NC 4.0
+formats:
+- STL
+key_metrics: 1 file; 224 downloads, 8 likes, 712 views as of Dec 2026.
+tags:
+- 3d-print
+- printables
+- pearson-airport
+- cyyz
+- atc-tower
+- 1-400

@@ -1,0 +1,50 @@
+id: ghost-rivers-toronto
+name: Ghost Rivers of Toronto
+category: interactive-web-maps
+entry_type:
+  - web-app
+  - source-code
+url: https://github.com/leohuang4977/ghost-rivers-toronto
+summary: >-
+  Static scroll-driven MapLibre GL and PMTiles interactive temporal map
+  revealing Toronto's buried creeks and lost rivers as the urban street grid
+  expands over 200 years, keyed to the year each waterway was last depicted on
+  a map.
+coverage:
+  scope: city-of-toronto
+access: source-build-only
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - leohuang4977
+year_published: 2026
+last_updated: '2026-07-07'
+open_source: true
+tech_stack:
+  - Vite
+  - TypeScript
+  - MapLibre GL
+  - PMTiles
+  - Python
+  - GeoPandas
+  - GDAL
+  - Tippecanoe
+formats:
+  - PMTiles
+tags:
+  - lost-rivers
+  - temporal
+  - maplibre
+  - pmtiles
+  - historical
+notes: >-
+  No explicit license detected in repo metadata as of Dec 2026; self-contained
+  static build pipeline. Complements the U of T Lost Rivers GIS dataset in
+  historical-temporal/.

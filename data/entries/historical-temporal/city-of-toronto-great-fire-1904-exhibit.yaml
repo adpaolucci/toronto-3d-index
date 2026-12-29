@@ -1,0 +1,32 @@
+id: city-of-toronto-great-fire-1904-exhibit
+name: The Great Fire of 1904 — City of Toronto Archives Web Exhibit
+category: historical-temporal
+entry_type:
+- dataset
+url: https://www.toronto.ca/explore-enjoy/history-art-culture/online-exhibits/web-exhibits/web-exhibits-significant-events/the-great-fire-of-1904/
+summary: Official City of Toronto Archives web exhibit mapping the April 19, 1904 Great Fire destruction zone onto Charles Goad's April 1904 fire insurance plan (MT 799) paired with numbered, directional pre- and post-fire photographs of Bay, Wellington, Front, and Esplanade.
+coverage:
+  scope: downtown-core
+  area_notes: Wellington St W, Bay St, Front St W, Yonge St, and The Esplanade burn zone in downtown Toronto.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: City of Toronto Archives exhibit page fetched directly (modified April 15, 2021) confirming Goad MT 799 map and archival photo series.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- City of Toronto Archives
+- Charles Edwin Goad (April 1904 fire insurance map)
+last_updated: '2021-04-15'
+tags:
+- great-fire-1904
+- fire-insurance-maps
+- historical-photos
+- archive
+- lost-buildings
+notes: 2D archival fire-extent map and photo survey rather than a 3D model, indexed as primary source evidence referenced by 1904-era historical 3D Toronto reconstructions.

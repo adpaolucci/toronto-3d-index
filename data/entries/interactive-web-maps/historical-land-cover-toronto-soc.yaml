@@ -1,0 +1,52 @@
+id: historical-land-cover-toronto-soc
+name: Evolving City — Historical Land Cover Toronto (1939–2017)
+category: interactive-web-maps
+entry_type:
+  - web-app
+  - source-code
+url: https://schoolofcities.github.io/historical-land-cover-toronto/
+repo_url: https://github.com/schoolofcities/historical-land-cover-toronto
+summary: >-
+  Interactive temporal web map from U of T School of Cities, TRCA, and Mitacs
+  mapping Toronto land cover (forest, grass, built-up, bare ground, water) from
+  1939 to 2017 using convolutional neural networks trained on historical aerial
+  photography.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - Françoise Cardou
+  - Nicholas Sookhan
+  - Jeff Allen
+  - Dan Silver
+  - Scott MacIvor
+  - Marc Cadotte
+  - U of T School of Cities
+last_updated: '2024-11-19'
+license: MIT
+open_source: true
+tech_stack:
+  - SvelteKit
+  - OpenLayers
+  - CNN
+data_sources:
+  - Historical Toronto aerial photographs (1939–2017)
+key_metrics: ~1,800 ha/yr postwar expansion rate measured between 1954 and 1973.
+tags:
+  - school-of-cities
+  - land-cover
+  - temporal
+  - machine-learning
+  - historical
+notes: >-
+  2D temporal land-cover change viewer funded by a School of Cities Urban
+  Challenge Grant, TRCA, and Mitacs.

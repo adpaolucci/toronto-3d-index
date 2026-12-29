@@ -1,0 +1,45 @@
+id: hyperhoods-ontario-toronto
+name: 'Hyperhoods: Ontario / Toronto 3D Browser Open World'
+category: games-virtual-worlds
+entry_type:
+- game-world
+- web-app
+url: https://hyperhoods.com/canada/ontario
+summary: Free WebGL2 browser open-world game generating playable 3D cities live from OpenStreetMap, VIDA/Google/Microsoft
+  building footprints, and Copernicus elevation—covering Toronto (10 landmarks, 24 neighbourhoods, 5 metro
+  lines) alongside 101 other Ontario municipalities.
+coverage:
+  scope: ontario-provincial
+  area_notes: 102 Ontario cities and towns led by Toronto (CN Tower, Scotiabank Arena, Casa Loma, BMO
+    Field, Yonge St), Ottawa, and Niagara Falls.
+access: free-open
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Hyperhoods
+year_published: 2026
+tech_stack:
+- WebGL2
+- OpenFreeMap
+data_sources:
+- OpenStreetMap
+- VIDA Google-Microsoft-OSM Open Buildings
+- Copernicus WorldDEM-30 / Mapterhorn
+key_metrics: 102 Ontario municipalities; Toronto includes 10 mapped places, 24 neighbourhoods, and 5 metro
+  lines.
+tags:
+- browser-game
+- open-world
+- webgl2
+- osm
+- multiplayer
+- ontario
+notes: No account needed for solo play; optional sign-in enables live multiplayer and voice chat (16+).
+  Uses procedural OSM extrusion rather than handcrafted Toronto landmarks.

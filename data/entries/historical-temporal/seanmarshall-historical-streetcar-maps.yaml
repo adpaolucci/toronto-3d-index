@@ -1,0 +1,38 @@
+id: seanmarshall-historical-streetcar-maps
+name: Mapping Toronto's Streetcar Network (1861–2016)
+category: historical-temporal
+entry_type:
+- dataset
+url: https://seanmarshall.ca/2016/12/08/mapping-torontos-streetcar-network-the-horsecar-era-1861-to-1891/
+summary: Three-part historical transit cartography series by Sean Marshall mapping the evolution of Toronto's streetcar routes across the horsecar era (1861–1891), electric Toronto Railway Company era (1891–1921), and TTC era (1921–2016).
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: All three article URLs and Transit Toronto historical system-map archive observed verbatim in search snippets; pages not directly browsed.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Sean Marshall
+year_published: '2016-2017'
+last_updated: '2017-01-16'
+related_urls:
+- label: Part 2 — Age of Electric (1891–1921)
+  url: https://seanmarshall.ca/2016/12/15/mapping-torontos-streetcar-network-the-age-of-electric-1891-to-1921/
+- label: Part 3 — TTC Era (1921–2016)
+  url: https://seanmarshall.ca/2017/01/11/mapping-torontos-street-railways-in-the-ttc-era-1921-2016/
+- label: Transit Toronto Historical TTC System Maps (incl. 1954 & 1961)
+  url: https://transittoronto.ca/spare/0053.shtml
+tags:
+- streetcar
+- ttc
+- historical-maps
+- timeline
+- transit
+notes: 2D historical cartographic reference series indexed while direct Borealis DOI for U of T MDL's Toronto Historical Streetcar Routes (1861–1961) dataset remains unlocated.

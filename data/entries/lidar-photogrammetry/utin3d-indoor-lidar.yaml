@@ -1,0 +1,50 @@
+id: utin3d-indoor-lidar
+name: UTIn3D — University of Toronto Indoor 3D LiDAR Dataset
+category: lidar-photogrammetry
+entry_type:
+- dataset
+- point-cloud
+- research-paper
+- source-code
+url: https://github.com/utiasASRL/UTIn3D
+summary: Indoor robotics 3D LiDAR navigation dataset from the University of Toronto Institute for
+  Aerospace Studies (UTIAS ASRL, ICRA 2022), providing LiDAR frames captured in crowded indoor
+  environments, PointMap ICP localization, and automated dynamic-scene labels.
+coverage:
+  scope: landmark-site
+  area_notes: Crowded indoor building environments collected by UTIAS ASRL in Toronto.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Hugues Thomas
+- Matthieu Gallet de Saint Aurin
+- Jian Zhang
+- Timothy D. Barfoot
+- University of Toronto Institute for Aerospace Studies — ASRL
+year_published: 2022
+last_updated: '2022-07-18'
+related_urls:
+- label: arXiv Preprint (2108.10585)
+  url: https://arxiv.org/pdf/2108.10585.pdf
+license: MIT
+open_source: true
+tech_stack:
+- Python
+key_metrics: UTIn3D_A (~122 GB compressed / ~340 GB uncompressed) and UTIn3D_H (~93 GB / ~243 GB);
+  6 GitHub stars as of Dec 2026.
+tags:
+- indoor-lidar
+- point-cloud
+- robotics
+- uoft
+- utias
+- benchmark
+notes: Dataset archives are hosted on Google Drive with a Python gdown download script in Scripts/download.py.

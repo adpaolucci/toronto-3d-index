@@ -1,0 +1,41 @@
+id: printables-tmu-ilc
+name: TMU International Living/Learning Centre (Printables)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://www.printables.com/model/658591-tmu-international-livinglearning-center
+summary: 3D-printable massing model of Toronto Metropolitan University's International Living/Learning
+  Centre residence extracted from OpenStreetMap geometry and prepared in Blender.
+coverage:
+  scope: landmark-site
+  area_notes: TMU International Living/Learning Centre (downtown Toronto).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Jailenmo
+year_published: 2023
+last_updated: '2023-11-24'
+license: CC BY 4.0
+tech_stack:
+- Blender
+formats:
+- STL
+data_sources:
+- OpenStreetMap
+key_metrics: 1 file; 15 downloads, 2 likes, 202 views as of Dec 2026.
+tags:
+- 3d-print
+- printables
+- tmu
+- osm
+- campus
+notes: Creator notes scale was adjusted informally in Blender.

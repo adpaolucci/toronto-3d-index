@@ -14,7 +14,7 @@ last_verified: '2026-12-28'
 verification:
   method: fetched-page
   confidence: high
-  notes: Verified via official Pocket Planet Toronto page and Wikipedia entry fetched Dec 2026.
+  notes: Verified via official Pocket Planet Toronto page, Wikipedia entry, and Toronto Life behind-the-scenes feature (Feb 2019).
 provenance:
   discovered_via: web-search
   added_by: antigravity-agent
@@ -28,6 +28,8 @@ related_urls:
   url: https://en.wikipedia.org/wiki/Pocket_Planet_Canada
 - label: Destination Toronto Listing
   url: https://www.destinationtoronto.com/things-to-do/attractions/pocket-planet-canada-15251
+- label: Toronto Life Behind-the-Scenes Feature (2019)
+  url: https://torontolife.com/culture/look-inside-torontos-new-miniatures-museum-featuring-eerily-lifelike-replicas-iconic-buildings/
 key_metrics: 45,000 sq ft indoor facility; 1:87 HO scale (CN Tower capped at 14 ft / 4.3 m); 8 zones; 40,000+ figures; 30,000 LEDs in Little Toronto; 200,000+ build hours (35,000+ for Little Toronto).
 tags:
 - miniature
@@ -36,4 +38,4 @@ tags:
 - little-canada
 - yonge-dundas
 - ho-scale
-notes: Opened August 5, 2021 as Little Canada (originally Our Home and Miniature Land); acquired by UK company Pocket Planet and rebranded in 2026. Features a 128-camera 3D photogrammetry booth producing 1:87 3D-printed Pocket Minis. Rogers Centre (5×5 ft) includes working retractable roof; Yonge-Dundas mini zone renamed Little Sankofa Square in Aug 2025.
+notes: Opened August 5, 2021 as Little Canada (originally Our Home and Miniature Land); acquired by UK company Pocket Planet and rebranded in 2026. Features 3D-printed buildings, a 128-camera photogrammetry booth for 1:87 Pocket Minis, Rogers Centre (5×5 ft, ~2,500 hrs, working retractable roof), Distillery District (~500 hrs), St. Lawrence Market with open interior roof, and Little Sankofa Square (renamed Aug 2025).

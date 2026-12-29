@@ -6,24 +6,37 @@ entry_type:
 - simulation
 - platform
 url: https://shadowmap.org/
-summary: Global interactive 3D sunlight, shadow, and solar irradiance simulation platform covering Toronto
-  and supporting custom IFC/3D model uploads for urban design and solar studies.
+summary: Global interactive 3D sunlight, shadow, and solar irradiance simulation platform covering Toronto,
+  supporting real-time time/date sliders, optional Google 3D Buildings, and custom IFC/OBJ/FBX/DAE/GLB
+  uploads for urban design and solar studies.
 coverage:
   scope: global-with-toronto
 access: freemium
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
+  notes: Fetched shadowmap.org homepage confirming global coverage, 500,000+ monthly users, 3D Solar
+    Analytics, SunScore API, and custom 3D upload formats.
 provenance:
   discovered_via: web-search
   added_by: antigravity-agent
   added_date: '2026-12-28'
 creators:
-- Shadowmap
+- Shadowmap Technologies GmbH
+year_published: 2021
+formats:
+- IFC
+- OBJ
+- FBX
+- DAE
+- GLB
+key_metrics: 500,000+ monthly users reported on homepage; SunScore 0–100 API.
 tags:
 - sunlight
 - shadows
 - solar-irradiance
 - ifc
+notes: Launched in 2021 (Explorer, Home, Studio, and API tiers). Includes optional Google Photorealistic
+  3D Buildings layer in covered cities.

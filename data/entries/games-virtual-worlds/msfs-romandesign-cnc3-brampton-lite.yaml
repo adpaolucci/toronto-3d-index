@@ -1,0 +1,39 @@
+id: msfs-romandesign-cnc3-brampton-lite
+name: Roman Design CNC3 Brampton–Caledon Airport Lite (MSFS)
+category: games-virtual-worlds
+entry_type:
+- flight-sim
+url: https://flightsim.to/addon/2222/cnc3-brampton-caledon-airport-toronto-area
+summary: Free MSFS 'lite' scenery for Brampton–Caledon Airport (CNC3) northwest of Toronto with 28 Blender-modeled
+  blue-and-red hangars, custom aprons, helipad, and night lighting (expanded paid Pro edition sold separately).
+coverage:
+  scope: gta-gtha
+  area_notes: Brampton–Caledon Airport (CNC3, Caledon / Peel Region).
+access: free-account
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Roman Design
+year_published: 2020
+last_updated: '2020-10-28'
+related_urls:
+- label: CNC3 Pro Edition (Paid, Flightsim.to Store)
+  url: https://flightsim.to/store/product/cnc3-brampton-caledon-airport
+tech_stack:
+- Blender
+key_metrics: Version 1.3; 106.46 MB; 1K downloads, 5.0/5 across 7 reviews as of Dec 2026.
+tags:
+- msfs
+- flight-sim
+- cnc3
+- brampton
+- blender
+notes: Requires free Flightsim.to account. Community comments note an older modellib.bgl naming conflict
+  risk; remove Lite if installing Pro.

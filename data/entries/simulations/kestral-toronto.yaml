@@ -1,0 +1,56 @@
+id: kestral-toronto
+name: Kestral (Toronto Housing Policy & Feasibility Simulator)
+category: simulations
+entry_type:
+- web-app
+- simulation
+- platform
+url: https://kestral.ca/planner/toronto
+summary: Interactive parcel-level housing policy and development feasibility simulator covering ~453,000
+  Toronto residential parcels (plus Calgary, Halifax, and Vancouver). Tests zoning changes, development
+  charges, interest rates, construction costs, and servicing limits against builder-return and lender
+  tests in seconds.
+coverage:
+  scope: global-with-toronto
+  area_notes: Covers Toronto (~453,000 residential parcels) plus Calgary, Halifax, and Vancouver.
+access: free-open
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Confirmed HTTP 200 on kestral.ca/planner/toronto, kestral.ca/developer/toronto, kestral.ca/planner/about,
+    and Open Data Gallery; fetched methodology and Toronto backtest table.
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Sam Marrello
+- Signalstay Inc.
+year_published: 2026
+related_urls:
+- label: Kestral Toronto Developer Map
+  url: https://www.kestral.ca/developer/toronto
+- label: Kestral Methodology & Backtests
+  url: https://kestral.ca/planner/about
+- label: City of Toronto Open Data Gallery
+  url: https://open.toronto.ca/gallery-item/kestral/
+- label: Sam Marrello Website
+  url: https://sammarrello.ca/
+data_sources:
+- Toronto Open Data Portal
+- CMHC rents & MLI Select rules
+- Statistics Canada CPI
+key_metrics: ~453,000 Toronto residential parcels; Toronto backtest marked Early (16% of 584 permitted
+  sites since 2022 found financeable; 89% were site-specific rezonings outside base by-law).
+tags:
+- zoning
+- housing
+- feasibility
+- urban-growth
+- policy
+- civic-tech
+notes: Free open access to planners and developer maps (account optional for saving profiles). Author
+  honestly flags Toronto as "Early" because most post-2022 homes used site-specific rezonings not yet
+  modeled, and municipal pipe capacity is assumed rather than measured.

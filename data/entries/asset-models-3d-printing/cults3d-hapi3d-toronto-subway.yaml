@@ -1,0 +1,40 @@
+id: cults3d-hapi3d-toronto-subway
+name: 'Hapi3D FlexiRails: The Toronto Subway (Toronto Rocket)'
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://cults3d.com/en/3d-model/game/hapi3d-flexirails-the-toronto-subway
+summary: Articulated print-in-place multicolour 3MF model of the TTC Toronto Rocket (TR) subway trainset
+  by Hapi3D-Official, with a free non-multicolour proof-of-concept preview on Printables.
+coverage:
+  scope: city-of-toronto
+  area_notes: TTC Toronto Rocket subway rolling stock.
+access: paid-commercial
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Hapi3D-Official
+year_published: 2026
+last_updated: '2026-08-18'
+related_urls:
+- label: Free Printables Proof-of-Concept Preview
+  url: https://www.printables.com/model/1887208-hapi3d-flexirails-the-toronto-subway-basic-simple
+license: CULTS PU (No AI)
+formats:
+- 3MF
+key_metrics: 1 file (FlexiRails-TorontoSubway.3mf); US$0.70 as of Dec 2026.
+tags:
+- 3d-print
+- cults3d
+- ttc
+- subway
+- toronto-rocket
+- articulated

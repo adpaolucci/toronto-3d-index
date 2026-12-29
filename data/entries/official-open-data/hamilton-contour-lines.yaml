@@ -1,0 +1,33 @@
+id: hamilton-contour-lines
+name: City of Hamilton 1-Metre Contour Lines
+category: official-open-data
+entry_type:
+- dataset
+url: https://open.hamilton.ca/datasets/contour-lines
+summary: Municipal 1-metre interval elevation contour line dataset covering Hamilton (western GTHA)
+  derived from 2017 DTMs, tagging major and minor contours with height in metres.
+coverage:
+  scope: gta-gtha
+  area_notes: City of Hamilton (western GTHA, spanning Niagara Escarpment and Lake Ontario shoreline).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- City of Hamilton — Open Hamilton
+year_published: 2017
+key_metrics: 221,518 contour line features at 1 m intervals (HEIGHT_IN_METRES and Major/Minor TYPE).
+tags:
+- hamilton
+- gtha
+- contours
+- elevation
+- topography
+notes: Complements Ontario GeoHub's Hamilton-Niagara 2021 LiDAR DTM/DSM and classified point cloud
+  (660 GB).

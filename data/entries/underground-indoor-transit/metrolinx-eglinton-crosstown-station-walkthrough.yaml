@@ -1,0 +1,35 @@
+id: metrolinx-eglinton-crosstown-station-walkthrough
+name: Eglinton Crosstown LRT (Line 5) Station Walkthrough Videos (Metrolinx)
+category: underground-indoor-transit
+entry_type:
+- video-timelapse
+url: https://www.metrolinx.com/en/discover/video-station-walkthrough-brings-eglinton-crosstown-lrt-to-life
+summary: Official Metrolinx and Crosslinx Transit Solutions virtual station walkthrough showcase guiding viewers through underground platforms, stairs, and concourses of Mount Dennis, Keelesdale, and Science Centre stations along the 19 km, 25-stop Eglinton Crosstown LRT.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: 19 km Line 5 Eglinton corridor highlighting Mount Dennis, Keelesdale, and Science Centre stations.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Official Metrolinx article (Dec 22, 2020) fetched directly confirming constructor Crosslinx Transit Solutions and featured stations.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Metrolinx
+- Crosslinx Transit Solutions
+year_published: 2020
+last_updated: '2020-12-22'
+key_metrics: 19 km Line 5 corridor; 25 stations and stops; 3 highlighted walkthrough stations.
+tags:
+- eglinton-crosstown
+- line-5
+- metrolinx
+- station-walkthrough
+- underground
+- transit
+notes: Pre-opening construction-phase walkthroughs published Dec 2020 rather than an interactive 3D browser viewer.

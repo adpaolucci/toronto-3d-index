@@ -1,0 +1,32 @@
+id: block-skyline-toronto-1-4000-kit
+name: Toronto Skyline 1:4,000 Architectural Model Kit (Block Skyline)
+category: physical-scale-models
+entry_type:
+- physical-model
+- 3d-print
+url: https://blockskyline.com/product/toronto-city-building-set/
+summary: Commercial 1:4,000 scale PLA architectural model kit of downtown Toronto featuring modular street/waterfront base tiles and 17 miniature landmarks including CN Tower (13.8 cm), First Canadian Place, Sky Tower, One Bloor West, Aura, Brookfield Place, ROM, Union Station, and Gibraltar Point Lighthouse.
+coverage:
+  scope: downtown-core
+  area_notes: Downtown core, harbourfront, ROM, Billy Bishop Airport terminal, and Gibraltar Point Lighthouse at 1:4,000 scale.
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Official product page fetched directly confirming 1:4,000 scale, 17 landmark models, PLA material, dimensions, and pricing ($19–$79).
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Block Skyline
+key_metrics: 1:4,000 scale; 17 landmarks (CN Tower 13.8 cm, First Canadian Place 8.9 cm, Sky Tower 8.7 cm, One Bloor West 8 cm); Basic 7.9×7.9 in, Mini 3.1×3.1 / 3.9×3.9 in; US$19–$79.
+tags:
+- architectural-model
+- miniature
+- skyline
+- pla
+- commercial-kit
+notes: Commercial physical miniature kit manufactured from corn-derived PLA; includes magnetic (+Mag) and display-case variants.

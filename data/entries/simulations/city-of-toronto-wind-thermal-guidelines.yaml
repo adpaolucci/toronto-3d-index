@@ -5,18 +5,19 @@ entry_type:
 - research-paper
 url: https://www.toronto.ca/city-government/planning-development/application-forms-fees/building-toronto-together-a-development-guide/application-support-material-terms-of-reference/
 summary: Official City of Toronto City Planning Terms of Reference and technical guidelines governing
-  mandatory Pedestrian-Level Wind (CFD/wind tunnel), Sun/Shadow, and 2025 outdoor Thermal Comfort (UTCI)
-  simulation studies for development applications and large-area public realm planning.
+  mandatory Pedestrian-Level Wind (CFD/wind tunnel), Sun/Shadow, Air Quality & Odour, Aeronautical, and
+  2025 outdoor Thermal Comfort (UTCI) studies for development applications and public realm planning.
 coverage:
   scope: city-of-toronto
 access: free-open
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
-  notes: Confirmed HTTP 200 on the Terms of Reference portal and all three linked PDF documents (Wind
-    ToR Guide 2022, Thermal Comfort Guidelines 2025 Part 1, Council Report 2025).
+  notes: Fetched Terms of Reference portal page via google:browse and confirmed HTTP 200 on the portal
+    and all three linked PDF documents (Wind ToR Guide 2022, Thermal Comfort Guidelines 2025 Part 1,
+    Council Report 2025).
 provenance:
   discovered_via: web-search
   added_by: swarm-sim-research
@@ -42,5 +43,5 @@ tags:
 - guidelines
 - municipal
 notes: Updates Toronto's 1990 "Sun, Wind, and Pedestrian Comfort" study. Sets standardized meteorological
-  data sources (Pearson/Billy Bishop), comfort/safety criteria, and Sun/Shadow Study dates (effective
-  June 1, 2022). Pilot-tested on the Weston in Gear and Kennedy Station Area studies.
+  data sources (Pearson/Billy Bishop), comfort/safety criteria, Sun/Shadow Study rules (effective June
+  1, 2022), and Air Quality & Odour / Aeronautical Terms of Reference.

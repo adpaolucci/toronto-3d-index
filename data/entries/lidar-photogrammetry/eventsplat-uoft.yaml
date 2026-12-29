@@ -4,24 +4,33 @@ category: lidar-photogrammetry
 entry_type:
 - research-paper
 url: https://tisl.cs.toronto.edu/publications/EventSplat%3A%203D%20Gaussian%20Splatting%20from%20Moving%20Event%20Cameras%20for%20Real-time%20Rendering
-summary: University of Toronto TISL research publication applying 3D Gaussian Splatting to moving event
-  camera data for real-time novel view synthesis (relevant Toronto 3DGS research baseline).
+summary: University of Toronto Toronto Intelligent Systems Lab (TISL) CVPR 2025 paper introducing 3D
+  Gaussian Splatting initialized via event-to-video priors and spline pose interpolation for fast-moving
+  event cameras, outperforming event-based NeRFs in visual fidelity and rendering speed.
 coverage:
   scope: landmark-site
+  area_notes: Methodological research publication from U of T TISL (not a city-scale Toronto scan).
 access: free-open
 status: research-prototype
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
-  confidence: medium
+  method: fetched-page
+  confidence: high
 provenance:
   discovered_via: academic
   added_by: antigravity-agent
   added_date: '2026-12-28'
 creators:
+- Toshiya Yura
+- Ashkan Mirzaei
+- Igor Gilitschenski
 - University of Toronto — Toronto Intelligent Systems Lab (TISL)
+year_published: 2025
+last_updated: '2025-02'
 tags:
 - gaussian-splatting
 - event-camera
 - academic
 - uoft
+- cvpr
+notes: Published February 2025 for CVPR. Included as a notable Toronto academic 3DGS research baseline.

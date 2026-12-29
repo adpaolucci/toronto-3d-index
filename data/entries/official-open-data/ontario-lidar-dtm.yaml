@@ -30,6 +30,8 @@ related_urls:
   url: https://ws.geoservices.lrc.gov.on.ca/arcgis5/rest/services/Elevation/Ontario_DTM_LidarDerived/ImageServer
 - label: data.ontario.ca Catalog Record
   url: https://data.ontario.ca/dataset/ontario-digital-terrain-model-lidar-derived
+- label: Open Canada Mirror (Direct GTA DTM ZIP Links)
+  url: https://open.canada.ca/data/en/dataset/7c3d7022-2631-45bc-8f6b-f3d51b7779a7
 - label: Ontario Elevation Mapping Program Hub
   url: https://geohub.lio.gov.on.ca/pages/ontario-elevation-mapping-program
 license: Open Government Licence – Ontario

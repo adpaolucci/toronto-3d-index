@@ -1,0 +1,35 @@
+id: toronto-pearson-interactive-terminal-maps
+name: Toronto Pearson (YYZ) Interactive Terminal Maps (LocusLabs)
+category: underground-indoor-transit
+entry_type:
+- web-app
+url: https://maps.torontopearson.com/
+summary: Official multi-level interactive indoor wayfinding map for Toronto Pearson International Airport (YYZ), covering Terminal 1 (Ground, L1–L3), Terminal 3 (L1–L2), and the Infield Concourse with step-by-step curb-to-gate directions powered by LocusLabs.
+coverage:
+  scope: gta-gtha
+  area_notes: Toronto Pearson International Airport (Mississauga, ON) — Terminal 1, Terminal 3, and Infield Concourse interiors.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Both the official GTAA Terminal Maps portal and maps.torontopearson.com fetched directly; LocusLabs asset host confirmed in search snippet.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Greater Toronto Airports Authority (GTAA)
+- LocusLabs
+related_urls:
+- label: GTAA Terminal Maps Portal (PDF + Interactive)
+  url: https://www.torontopearson.com/en/at-the-airport/terminal-maps
+tags:
+- airport
+- pearson
+- yyz
+- indoor
+- wayfinding
+- locuslabs
+notes: Interactive multi-level POI search and curb-to-gate routing across security checkpoints, lounges, gates, and UP Express/ground transportation links.

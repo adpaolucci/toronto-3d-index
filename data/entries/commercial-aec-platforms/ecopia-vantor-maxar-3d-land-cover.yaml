@@ -1,0 +1,44 @@
+id: ecopia-vantor-maxar-3d-land-cover
+name: Ecopia 3D Land Cover Powered by Vantor (formerly Maxar)
+category: commercial-aec-platforms
+entry_type:
+- dataset
+- platform
+url: https://www.ecopiatech.com/resources/news/ecopia-ai-maxar-partner-to-map-the-world-in-3d
+summary: Global satellite-derived 3D vector land cover and building dataset launched
+  by Toronto-headquartered Ecopia AI and Vantor (formerly Maxar Intelligence), extracting
+  >95%-accuracy features from Vantor's 10+ year archive of 30 cm satellite imagery.
+coverage:
+  scope: global-with-toronto
+  area_notes: Global product engineered in Toronto covering 100+ countries; release
+    features sample captures outside Canada without a dedicated Toronto tile sheet.
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified directly via Ecopia AI Sept 17, 2025 Toronto-datelined partnership
+    announcement.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Ecopia AI
+- Vantor (formerly Maxar Intelligence)
+year_published: 2025
+last_updated: '2025-09-17'
+key_metrics: 1B+ features committed globally; >95% geometric accuracy extracted from
+  30 cm satellite imagery across a 10+ year archive.
+tags:
+- vantor
+- maxar
+- ecopia
+- satellite
+- 3d-land-cover
+- digital-twin
+- commercial
+notes: Included because Ecopia AI is Toronto-based and Vantor (formerly Maxar) maintains
+  Canadian trademark filings and global satellite 3D coverage; verify Toronto-specific
+  vintage and delivery format directly with vendor.

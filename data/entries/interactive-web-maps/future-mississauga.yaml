@@ -1,0 +1,62 @@
+id: future-mississauga
+name: Future Mississauga (Interactive 3D Model)
+category: interactive-web-maps
+entry_type:
+  - web-app
+  - simulation
+url: https://futuremississauga.com/
+demo_url: https://futuremississauga.com/explore.html
+summary: >-
+  Independent interactive 3D city model, before-and-after comparisons, and
+  Blender building studies showing existing, under-construction, and proposed
+  developments across 20 Mississauga neighbourhoods alongside GO Transit, the
+  Mississauga Transitway, and the Hazel McCallion Line LRT.
+coverage:
+  scope: gta-gtha
+  area_notes: >-
+    20 Mississauga neighbourhoods including Downtown/Square One, Port Credit,
+    Lakeview, Clarkson, Cooksville, and Streetsville.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: >-
+    Verified homepage, explore.html 3D map metadata, and about.html directly
+    via google:browse and HTTP 200 checks.
+provenance:
+  discovered_via: bluesky
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+  social_posts:
+    - https://bsky.app/profile/danielsultan.bsky.social/post/3mw3ogfgpmc24
+creators:
+  - Daniel Sultan
+year_published: 2026
+last_updated: '2026-12-01'
+related_urls:
+  - label: Compare Views (Before / After)
+    url: https://futuremississauga.com/compare.html
+  - label: About Daniel Sultan
+    url: https://futuremississauga.com/about.html
+  - label: Sources and Credits
+    url: https://futuremississauga.com/sources.html
+tech_stack:
+  - Blender
+data_sources:
+  - City of Mississauga 3D buildings
+  - OpenStreetMap
+  - Metrolinx (Hazel McCallion Line, GO Transit)
+  - Ontario 2023 aerial imagery
+key_metrics: 20 neighbourhoods; 149 researched projects; 627 linked project-source URLs.
+tags:
+  - mississauga
+  - future-skyline
+  - development-proposals
+  - blender
+  - hurontario-lrt
+notes: >-
+  Inspired by Stephen Velasco's Future Model Toronto. Proposed building shapes
+  and transit alignments are illustrative rather than official City or
+  engineering plans.

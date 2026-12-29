@@ -1,0 +1,55 @@
+id: under-toronto-datumsog
+name: Under Toronto (3D Subsurface Infrastructure Map)
+category: interactive-web-maps
+entry_type:
+  - web-app
+  - source-code
+url: https://github.com/datumsOG/under-toronto
+summary: >-
+  3D subsurface web visualization of what lies beneath Toronto's streets:
+  169,592 sewers at measured invert depths (8× vertical exaggeration), 49,418
+  watermains coloured by year laid (oldest in service from 1870), 35,465
+  watermain breaks (1990–2016), and 916 Ontario MTO foundation borehole reports.
+coverage:
+  scope: city-of-toronto
+access: source-build-only
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: >-
+    Verified repository metadata and README via GitHub API; former hosted URL
+    blairz.ca/under/ returned HTTP 302 redirecting to blairz.ca/pulse/ on Dec
+    28, 2026.
+provenance:
+  discovered_via: github
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - Blair Zasitko
+year_published: 2026
+last_updated: '2026-10-13'
+license: MIT
+open_source: true
+tech_stack:
+  - Python
+  - MapLibre GL
+  - WebGL
+data_sources:
+  - City of Toronto Open Data (sewers, watermains, breaks)
+  - Ontario Ministry of Transportation (foundation borehole reports)
+key_metrics: >-
+  169,592 sewers (116,244 measured depth); 49,418 watermains (since 1870);
+  35,465 watermain breaks (1990–2016); 916 MTO borehole reports (~240 MB raw
+  compiled to ~7 MB).
+tags:
+  - underground
+  - subsurface
+  - utilities
+  - sewers
+  - watermains
+  - boreholes
+notes: >-
+  Formerly hosted at blairz.ca/under/, which currently 302-redirects to
+  blairz.ca/pulse/; indexed via canonical MIT GitHub repository.

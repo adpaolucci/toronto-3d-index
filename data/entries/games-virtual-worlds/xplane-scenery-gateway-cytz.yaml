@@ -1,0 +1,34 @@
+id: xplane-scenery-gateway-cytz
+name: 'X-Plane Scenery Gateway: CYTZ Billy Bishop Toronto City'
+category: games-virtual-worlds
+entry_type:
+- flight-sim
+url: https://gateway.x-plane.com/airports/CYTZ/show
+summary: Free community-maintained 3D default airport package for Billy Bishop Toronto City Airport (CYTZ)
+  shipped with X-Plane 12.1.4+ (gates 1–11, GA ramp starts, taxi routes, and APAPI lighting).
+coverage:
+  scope: waterfront-portlands
+  area_notes: Billy Bishop Toronto City Airport (CYTZ) boundary only; excludes downtown buildings.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- FlynBrian
+- X-Plane Gateway Contributors
+last_updated: '2024-09-19'
+key_metrics: Approved 3D Scenery ID 103762 (WED 2.5.2r1); shipped in X-Plane 12.1.4 through 12.4.4-r2.
+tags:
+- x-plane
+- flight-sim
+- cytz
+- billy-bishop
+- community
+notes: Airport boundary only (uses default X-Plane library assets); pair with custom packs for detailed
+  CN Tower/downtown scenery.

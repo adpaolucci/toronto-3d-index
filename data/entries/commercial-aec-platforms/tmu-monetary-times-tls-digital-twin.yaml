@@ -1,0 +1,54 @@
+id: tmu-monetary-times-tls-digital-twin
+name: Monetary Times Heritage Building TLS Digital Twin Basemap (TMU)
+category: commercial-aec-platforms
+entry_type:
+- point-cloud
+- digital-twin
+url: https://www.mdpi.com/2076-3417/16/16/8306
+summary: Peer-reviewed terrestrial laser scanning (TLS) and multi-source fusion framework
+  applied to Toronto's adaptively reused Monetary Times heritage building by TMU Civil
+  Engineering researchers, producing a survey-grade point-cloud-centric digital twin
+  basemap bridging exterior and GNSS-denied interiors.
+coverage:
+  scope: landmark-site
+  area_notes: Monetary Times heritage-listed building, downtown Toronto (TMU campus
+    precinct).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified directly on MDPI Applied Sciences (Vol. 16, Issue 16, 8306; published
+    Aug 20, 2026).
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Mohamed H. Salaheldin
+- Ahmed Shaker
+- Songnian Li
+- Toronto Metropolitan University (Dept. of Civil Engineering)
+year_published: 2026
+last_updated: '2026-08-20'
+license: Open Access (MDPI Applied Sciences)
+tech_stack:
+- Terrestrial Laser Scanning (TLS)
+- Total Station Control Network
+- RANSAC Planar Segmentation
+- Smart Point Cloud (SPC)
+key_metrics: 30.0 mm absolute georeferencing RMSE against total station control; 3.11
+  mm mean relative error; identified up to 29.8 cm deviations vs legacy 2D CAD floor
+  plans.
+tags:
+- tmu
+- heritage
+- scan-to-bim
+- tls
+- point-cloud
+- digital-twin
+- aec
+notes: Published in Applied Sciences Special Issue "Advanced Services for the Architecture,
+  Engineering, and Construction Industry (2nd Edition)"; DOI 10.3390/app16168306.
+  Methodology paper validating survey-grade indoor-outdoor fusion for heritage HBIM/SPC.

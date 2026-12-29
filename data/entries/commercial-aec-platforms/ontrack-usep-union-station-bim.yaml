@@ -1,0 +1,53 @@
+id: ontrack-usep-union-station-bim
+name: Union Station Enhancement Project (USEP) BIM & VR Model (ONTrack Alliance)
+category: commercial-aec-platforms
+entry_type:
+- digital-twin
+url: https://www.renewcanada.net/using-bim-to-explore-design-virtually/
+summary: Federated BIM, Common Data Environment, and interactive public virtual-reality
+  walkthrough created by the ONTrack Alliance (WSP Canada, Kiewit & Alberici JV, Mass.
+  Electric) for Metrolinx and Infrastructure Ontario's Union Station Enhancement Project
+  in downtown Toronto.
+coverage:
+  scope: landmark-site
+  area_notes: Union Station rail platforms, canopies, two new tracks, and subterranean
+    concourse linking York/Bay/VIA concourses, Union Square, and Scotiabank Galleria.
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified directly via ReNew Canada Sept 26, 2023 feature by ONTrack Alliance
+    BIM Lead Jaclyn Squizzato and WSP project page snippet.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- ONTrack Alliance
+- WSP Canada
+- Kiewit & Alberici Joint Venture
+- Mass. Electric Construction Canada
+- Metrolinx
+- Infrastructure Ontario
+year_published: 2023
+last_updated: '2023-09-26'
+related_urls:
+- label: WSP Union Station Enhancement Project Page
+  url: https://www.wsp.com/en-gl/projects/union-station-enhancement-project
+tech_stack:
+- BIM / Common Data Environment (CDE)
+- Virtual Reality Walkthrough
+- 4D Scheduling
+tags:
+- union-station
+- metrolinx
+- go-expansion
+- bim
+- virtual-reality
+- transit
+- wsp
+notes: Canada's first major infrastructure project procured under the alliance contracting
+  model. Live BIM walkthrough was showcased publicly on a large screen inside Union
+  Station during community engagement.

@@ -1,0 +1,51 @@
+id: pomerleau-uoft-academic-wood-tower-bim
+name: University of Toronto Academic Wood Tower — BIM/VDC & Reality Capture (Pomerleau)
+category: commercial-aec-platforms
+entry_type:
+- digital-twin
+- point-cloud
+url: https://pomerleau.ca/en/projects/project/university-toronto-academic-wood-tower
+summary: Construction-phase BIM/VDC, existing-conditions reality capture, IoT moisture
+  monitoring, and AI quality prevention deployed by Pomerleau for the 14-storey, 77
+  m hybrid mass-timber Academic Wood Tower cantilevered over U of T's occupied Goldring
+  Centre in downtown Toronto.
+coverage:
+  scope: landmark-site
+  area_notes: University of Toronto St. George Campus (atop Goldring Centre, adjacent
+    to Munk School and ROM), downtown Toronto.
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified directly on pomerleau.ca project page and corroborated by BIMTA (Oct
+    2026) and Global Construction Review (Jan 2024).
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Pomerleau
+- Patkau Architects
+- MJMA
+- University of Toronto
+year_published: 2024
+last_updated: '2026-10-17'
+related_urls:
+- label: BIMTA Note — BIM in Canada (Oct 2026)
+  url: https://bimta.ca/bim-in-canada
+- label: Global Construction Review (Jan 2024)
+  url: https://www.globalconstructionreview.com/77m-high-timber-and-steel-tower-going-up-in-toronto/
+key_metrics: 14 storeys, 77 m height, 264 prefabricated UnitiWall panels, 350 t steel
+  diaphragm bracing, 92,000 steel-to-timber screws; target completion 2026.
+tags:
+- uoft
+- mass-timber
+- pomerleau
+- bim
+- vdc
+- reality-capture
+- iot
+notes: Specific software brand names for BIM/VDC and AI quality monitoring are not
+  publicly disclosed on the Pomerleau project page (flagged independently by BIMTA).

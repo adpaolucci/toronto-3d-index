@@ -1,0 +1,46 @@
+id: east-eglinton-lrt-noise-vibration-2024
+name: Eglinton East LRT Noise & Vibration Assessment (STAMSON / FTA, Draft 2024)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://www.toronto.ca/wp-content/uploads/2024/09/95c2-240515-East-Eglinton-LRT-Noise-and-Vibration-Assessment-Draft-v.3-Part-1.pdf
+summary: City of Toronto draft operational and construction noise and vibration modelling report for
+  the proposed 18 km, 27-stop Eglinton East Light Rail Transit line in Scarborough, combining STAMSON
+  roadway models, US FTA transit noise/vibration methods, NPC-300 MSF modelling, and 18 field monitoring
+  sites.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: 18 km Eglinton East LRT corridor (Kennedy, Eglinton, Guildwood GO, UTSC, Neilson Road).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+  notes: Confirmed HTTP 200 (8.58 MB PDF, Draft v.3 dated May 15, 2024) and verified scope, STAMSON/FTA/NPC-300
+    methods, and monitoring details via search snippets.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- City of Toronto
+year_published: 2024
+last_updated: '2024-05-15'
+tech_stack:
+- STAMSON
+- US FTA Transit Noise & Vibration Manual
+formats:
+- PDF
+key_metrics: 18 km corridor, up to 27 stops; 18 sound monitoring locations (2023) with unattended 48-h
+  measurements.
+tags:
+- noise
+- vibration
+- acoustics
+- lrt
+- scarborough
+- municipal
+notes: Draft v.3 assessment (May 15, 2024, uploaded Sept 2024). Flags track/wheel squeal treatments and
+  preliminary noise barriers around Military Trail, UTSC Campus, and Neilson Road.

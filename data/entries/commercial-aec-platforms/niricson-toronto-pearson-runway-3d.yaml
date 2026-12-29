@@ -1,0 +1,46 @@
+id: niricson-toronto-pearson-runway-3d
+name: Toronto Pearson Runway 3D Condition Model (Niricson AUTOSPEX)
+category: commercial-aec-platforms
+entry_type:
+- mesh-model
+- digital-twin
+url: https://www.niricson.com/project/toronto-pearson-airport/
+summary: Drone-captured 3D runway surface model and AI-quantified pavement defect
+  map delivered by Niricson to the Greater Toronto Airports Authority (GTAA) at Toronto
+  Pearson International Airport using its DRONIC capture architecture and AUTOSPEX
+  cloud platform.
+coverage:
+  scope: landmark-site
+  area_notes: 60,400 m2 airfield runway at Toronto Pearson International Airport (YYZ),
+    Mississauga / GTA.
+access: paid-commercial
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified directly on niricson.com/project/toronto-pearson-airport/.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Niricson
+- Greater Toronto Airports Authority (GTAA)
+year_published: 2023
+tech_stack:
+- Niricson DRONIC
+- Niricson AUTOSPEX
+key_metrics: 60,400 m2 runway captured by 1 drone in 3.5 hours at 2 mm resolution;
+  1 mm pixel defect maps delivered in 5 weeks (preliminary draft report).
+tags:
+- pearson-airport
+- gtaa
+- yyz
+- drone-photogrammetry
+- airfield
+- digital-twin
+- ai-inspection
+notes: Supports long-term maintenance planning, safety inspections, repair quantity
+  estimation, and Pavement Condition Index (PCI) calculations. Internal GTAA dataset;
+  vendor-published case study.
