@@ -5,23 +5,36 @@ entry_type:
 - research-paper
 - digital-twin
 url: https://www.torontomu.ca/beacon/projects/digital-twins-for-planning-and-construction/
-summary: Toronto Metropolitan University BEACON Lab research program developing decision-support digital
-  twins for urban planning, construction sequencing, and transit capacity analysis in partnership with
-  the TTC and smart-campus 3D modeling.
+summary: Toronto Metropolitan University BEACON Lab research program building decision-support digital
+  twins for facility management, HVAC/electrical/steam energy optimization with the TTC Transit
+  Innovation Yard, and the completed Smart Campus Integration Platform.
 coverage:
   scope: city-of-toronto
 access: academic-request
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
-  confidence: medium
+  method: fetched-page
+  confidence: high
+  notes: Upgraded to fetched-page after reading full TMU BEACON project page on Dec 28, 2026.
 provenance:
   discovered_via: academic
   added_by: antigravity-agent
   added_date: '2026-12-28'
 creators:
 - Toronto Metropolitan University — BEACON
+- Dr. Jenn McArthur
+- Bilal Farooq
+- Songnian Li
+- Ahmed Shaker
+- FuseForward.AI
+- Toronto Transit Commission
+tech_stack:
+- Autodesk Forge
+- AWS TwinMaker
+- Unreal Engine
+- React
+key_metrics: $1.875M NSERC/FuseForward Smart Campus Integration Platform (2019–2024); 18 invention disclosures.
 tags:
 - academic
 - ttc

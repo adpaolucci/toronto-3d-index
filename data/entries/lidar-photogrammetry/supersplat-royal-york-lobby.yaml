@@ -1,0 +1,46 @@
+id: supersplat-royal-york-lobby
+name: Royal York Hotel Lobby — Toronto (SuperSplat 3DGS)
+category: lidar-photogrammetry
+entry_type:
+- web-app
+- point-cloud
+url: https://superspl.at/scene/3c63c64e
+summary: High-resolution public 3D Gaussian Splat preview of Toronto's Fairmont Royal York Hotel lobby
+  on SuperSplat, captured with the Megascapes Omnia2 camera array and trained with spirulae-splat.
+coverage:
+  scope: landmark-site
+  area_notes: Fairmont Royal York Hotel lobby, 100 Front Street West, downtown Toronto.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Megascapes
+year_published: 2026
+last_updated: '2026-12-15'
+related_urls:
+- label: Megascapes Stock Library (Commercial Licensing)
+  url: https://library.getmegascapes.com/
+- label: Megascapes SuperSplat Profile
+  url: https://superspl.at/user/megascapes
+tech_stack:
+- SuperSplat
+- PlayCanvas
+- Spirula Studio
+- spirulae-splat
+key_metrics: 25M splats (656.56 MB).
+tags:
+- gaussian-splatting
+- 3dgs
+- supersplat
+- royal-york
+- downtown
+- interior-scan
+notes: Free to inspect in browser on SuperSplat; raw downloads and commercial licensing are offered
+  separately via the Megascapes Library. Large 656 MB scene requires capable GPU/bandwidth.

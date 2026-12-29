@@ -1,0 +1,45 @@
+id: berardi-wang-toronto-envimet-2016
+name: Church–Yonge Corridor ENVI-met 3D Microclimate Simulation (2016)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://www.mdpi.com/2071-1050/8/8/822
+summary: Open-access Sustainability journal study using 3D ENVI-met 4.0 and RayMan to simulate air temperature,
+  wind speed, mean radiant temperature (MRT), and Physiologically Equivalent Temperature (PET) in Toronto's
+  Garden District / Church–Yonge corridor before and after high-rise tower construction.
+coverage:
+  scope: downtown-core
+  area_notes: Two zones in downtown Toronto's Garden District along the Church–Yonge corridor.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Read full MDPI article (Sustainability 2016, 8(8), 822; DOI 10.3390/su8080822).
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Umberto Berardi
+- Yupeng Wang
+- Ryerson University
+- Xi'an Jiaotong University
+year_published: 2016
+last_updated: '2016-08-19'
+tech_stack:
+- ENVI-met 4.0
+- RayMan
+key_metrics: Validated vs weather stations (R² = 0.75 city centre, 0.88 airport); simulated max daytime
+  PET drop of 17.5 °C (North) and 14.1 °C (South), avg ~1 °C cooler air temp.
+tags:
+- microclimate
+- urban-heat-island
+- envi-met
+- thermal-comfort
+- shading
+- academic
+notes: Simulated typical summer conditions (July 15–17, 2013) with 10 nesting grids; excludes anthropogenic
+  heat emissions from traffic and HVAC.

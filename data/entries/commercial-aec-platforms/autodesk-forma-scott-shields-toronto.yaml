@@ -1,0 +1,47 @@
+id: autodesk-forma-scott-shields-toronto
+name: Autodesk Forma Site Design — Scott Shields Architects (Toronto) Case Study
+category: commercial-aec-platforms
+entry_type:
+- platform
+- simulation
+url: https://www.autodesk.com/blogs/design-with-forma/small-firms-meet-mighty-ambitions-how-adopting-forma-helps-them-maximize-resources-and-win-bigger-projects/
+summary: Published Autodesk Forma Site Design case study showing how Toronto-based
+  Scott Shields Architects uses cloud 3D site context, overshadowing, daylight, wind,
+  and solar energy analyses connected to Revit for high-density residential and mixed-use
+  feasibility studies.
+coverage:
+  scope: city-of-toronto
+  area_notes: Toronto-based 15-person architecture firm applying Forma to GTA high-density
+    mixed-use and master plan projects (up to 2M sq ft).
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified directly on Autodesk Design with Forma blog (March 6, 2025).
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Autodesk
+- Scott Shields Architects
+year_published: 2025
+last_updated: '2025-03-06'
+tech_stack:
+- Autodesk Forma Site Design
+- Autodesk Revit
+- Autodesk Construction Cloud
+key_metrics: 15-person Toronto studio; reported 1-2 days of rework saved per project
+  via Forma-to-Revit sync and capability to compete on 2M sq ft master plans.
+tags:
+- autodesk
+- forma
+- spacemaker
+- solar-analysis
+- wind
+- architecture
+notes: Autodesk Forma incorporates technology from the former Spacemaker platform
+  (acquired by Autodesk in 2020). Commercial SaaS included with Autodesk AEC Collection;
+  vendor-published customer story.

@@ -5,16 +5,19 @@ entry_type:
 - api-tiles
 - platform
 url: https://developers.google.com/maps/documentation/tile/use-renderer
-summary: OGC 3D Tiles streaming API serving Google's photorealistic 3D mesh of Toronto and global cities
-  for integration in CesiumJS, Unreal Engine, deck.gl, and custom web apps (used by Isometric Toronto).
+summary: OGC 3D Tiles (glTF) streaming API serving Google's photorealistic 3D mesh
+  of Toronto and 2,500+ global cities for integration in CesiumJS, Cesium for Unreal,
+  Cesium for Unity, and deck.gl (used by community apps such as Isometric Toronto).
 coverage:
   scope: global-with-toronto
 access: freemium
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
+  notes: Verified renderer docs, usage/billing quotas, and Enterprise SKU pricing
+    directly on developers.google.com.
 provenance:
   discovered_via: web-search
   added_by: antigravity-agent
@@ -22,14 +25,32 @@ provenance:
 creators:
 - Google Maps Platform
 last_updated: '2026-12-16'
+related_urls:
+- label: Photorealistic 3D Tiles Overview
+  url: https://developers.google.com/maps/documentation/tile/3d-tiles
+- label: Map Tiles API Usage and Billing
+  url: https://developers.google.com/maps/documentation/tile/usage-and-billing
+- label: Core Services Pricing List
+  url: https://developers.google.com/maps/billing-and-pricing/pricing
+- label: Cesium Stories Integration Announcement
+  url: https://cesium.com/blog/2023/06/29/google-photorealistic-3d-tiles-cesium-stories/
 formats:
 - 3D Tiles
+- glTF
 tech_stack:
 - CesiumJS
 - Unreal Engine
+- Unity
+- deck.gl
 - OGC 3D Tiles
+key_metrics: Enterprise SKU C6E1-98B2-DBD0; 1,000 free root tileset queries/mo, then
+  US$6.00/1,000 (tiered down to US$2.40 at 5M+/mo); 10,000 root QPD / 12,000 QPM defaults.
 tags:
 - 3d-tiles
 - photogrammetry
 - api
 - cesium
+notes: Timed session tokens allow up to 3 hours of uncharged renderer tile requests
+  per root tileset request. Google's $200 monthly credit ended Feb 28, 2025; EEA billing
+  terms changed July 8, 2025. Visualization-only use (no offline export, caching,
+  or ML feature extraction).

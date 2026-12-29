@@ -1,0 +1,35 @@
+id: goads-atlas-of-toronto-online
+name: Goad's Atlas of Toronto — Online! (Fire Insurance Plans 1880–1924)
+category: historical-temporal
+entry_type:
+- dataset
+url: https://skritch.blogspot.com/2012/04/goads-atlas-of-toronto-online.html
+summary: Free browser-friendly index of Charles E. Goad's scaled Toronto fire insurance atlases (1884, 1890, 1893, 1899, 1903, 1910, 1913, 1924) and insurance plans (1880, 1889), plus Great Fires of 1904 and 1895 features—primary source data for extracting lost-building footprints.
+coverage:
+  scope: old-toronto
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched directly; confirms editions 1880–1924, archival sources, and Great Fire of 1904 bonus section.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Nathan Ng (online compilation)
+- Charles E. Goad Company (original cartography)
+year_published: 2012
+data_sources:
+- Toronto Public Library
+- Library and Archives Canada
+- City of Toronto Archives
+tags:
+- fire-insurance-maps
+- goad
+- historical-maps
+- great-fire-1904
+- lost-buildings
+notes: 2D fire insurance atlas plates (Blogger site) indexed here because building footprints, construction materials, and editions directly underpin 3D historical reconstructions such as Toronto Through Time. Page notes original Photobucket/Dropbox hosts may vary in age; institutional originals remain at TPL, LAC, and City Archives.

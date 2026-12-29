@@ -1,0 +1,50 @@
+id: uoft-near-road-air-quality-dispersion-2021
+name: Toronto Near-Road PM2.5 Emission–Dispersion Model (MOVES + RLINE)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://pubmed.ncbi.nlm.nih.gov/33910134/
+summary: University of Toronto integrated traffic–emission–dispersion modelling chain combining MOVES
+  emissions, the RLINE near-road line-source dispersion model, and Monte Carlo uncertainty analysis to
+  simulate probabilistic PM2.5 concentrations along a major Toronto arterial corridor.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: Major arterial road corridor in Toronto, validated at 18 near-road locations.
+access: academic-request
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched PubMed record (PMID 33910134; Environ Pollut. 2021 Sep 1:284:117145; DOI 10.1016/j.envpol.2021.117145).
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- An Wang
+- Junshi Xu
+- Ran Tu
+- Mingqian Zhang
+- Matthew Adams
+- Marianne Hatzopoulou
+- University of Toronto
+year_published: 2021
+last_updated: '2021-09-01'
+tech_stack:
+- MOVES
+- RLINE
+- Monte Carlo Simulation
+- Computer Vision
+key_metrics: Daytime (7 a.m.–6 p.m.) traffic PM2.5 emissions estimated at 3,400 ± 117 g; upgrading ~55%
+  of trucks cuts near-road PM2.5 by 30%.
+tags:
+- air-quality
+- dispersion
+- pm25
+- traffic
+- emissions
+- academic
+notes: Incorporates input variability and meteorological uncertainty rather than single-number dispersion
+  estimates; tested speed-limit reductions across 18 roadside locations.

@@ -1,0 +1,38 @@
+id: cults3d-ttc-peter-witt-streetcar
+name: Vintage TTC Peter Witt 2890 Streetcar (Cults3D)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://cults3d.com/en/3d-model/various/peter-witt-toronto-streetcar-vintage-ttc-transit-commission-2890-tram-car-train
+summary: Multi-part 3D-printable model of Toronto's historic TTC Peter Witt streetcar (#2890), split into
+  body halves, wheels, and glazing parts with STL, OBJ, and MTL files.
+coverage:
+  scope: city-of-toronto
+  area_notes: Historic TTC Peter Witt streetcar rolling stock.
+access: paid-commercial
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- TrainstoryWalker
+year_published: 2026
+last_updated: '2026-12-04'
+license: CULTS PU (No AI)
+formats:
+- STL
+- OBJ
+- MTL
+key_metrics: 9 files; US$10.83 as of Dec 2026.
+tags:
+- 3d-print
+- cults3d
+- ttc
+- streetcar
+- peter-witt

@@ -1,0 +1,53 @@
+id: toronto-drone-hyperlapse-planner
+name: Toronto Drone Hyperlapse Route Planner
+category: interactive-web-maps
+entry_type:
+  - web-app
+  - source-code
+url: https://abedinio.github.io/toronto-drone-hyperlapse-planner/
+repo_url: https://github.com/abedinio/toronto-drone-hyperlapse-planner
+summary: >-
+  Static browser-based 3D route planner for drone hyperlapse flights over
+  Toronto combining extruded 2026 3D Massing buildings, 2023 LiDAR ground
+  elevation profiles, Canadian drone rule checks (122 m AGL, airports/heliports,
+  parks, VLOS), battery/timing math, and KML/CSV/Litchi exports.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - abedinio
+year_published: 2026
+last_updated: '2026-12-13'
+license: MIT
+open_source: true
+tech_stack:
+  - TypeScript
+  - OpenFreeMap
+  - Photon
+data_sources:
+  - City of Toronto 3D Massing (2026 shapefile)
+  - City of Toronto Triangular Irregular Network (TIN, 2023 LiDAR 2.5 m)
+  - AWS Terrain Tiles (Terrarium)
+  - City of Toronto Green Spaces
+  - OurAirports
+  - OpenStreetMap
+  - Open-Meteo
+tags:
+  - drone
+  - aviation
+  - 3d-massing
+  - lidar
+  - route-planner
+notes: >-
+  Planning aid only; OurAirports may omit some hospital helipads and does not
+  include controlled airspace boundaries. Map renders buildings on a flat plane
+  while clearance calculations use real TIN ground elevations.

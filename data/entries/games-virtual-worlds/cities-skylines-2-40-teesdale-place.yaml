@@ -1,0 +1,34 @@
+id: cities-skylines-2-40-teesdale-place
+name: 'Cities: Skylines II — 40 Teesdale Place Highrise'
+category: games-virtual-worlds
+entry_type:
+- game-world
+url: https://mods.paradoxplaza.com/mods/167969/Windows
+summary: 'Hand-modeled Blender apartment high-rise asset for Cities: Skylines II recreating Toronto''s
+  40 Teesdale Place residential tower with 2K PBR textures.'
+coverage:
+  scope: landmark-site
+  area_notes: 40 Teesdale Place (Scarborough / Oakridge).
+access: free-account
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Double Travis Scott Burger
+year_published: 2026
+last_updated: '2026-11-29'
+tech_stack:
+- Blender
+key_metrics: 95.8k tris; 39.5 MB; 549 subscribers, 19 likes as of Dec 2026.
+tags:
+- cities-skylines-2
+- paradox-mods
+- highrise
+- scarborough
+notes: 'Requires the Cities: Skylines II Bridges & Ports expansion.'

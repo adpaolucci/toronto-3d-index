@@ -30,6 +30,11 @@ tech_stack:
 - TypeScript
 - Mapbox GL JS
 - Vitest
+data_sources:
+- TTC live vehicles
+- City of Toronto road restrictions
+- Red Light Cameras
+- Automated Speed Enforcement Cameras
 key_metrics: 4 GitHub stars as of Dec 2026; integrates 6+ live municipal data sources.
 tags:
 - dashboard

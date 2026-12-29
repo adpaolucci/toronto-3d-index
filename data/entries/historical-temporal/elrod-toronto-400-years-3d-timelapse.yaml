@@ -1,0 +1,40 @@
+id: elrod-toronto-400-years-3d-timelapse
+name: Watch TORONTO Grow for 400 Years — 3D Timelapse (Elrod)
+category: historical-temporal
+entry_type:
+- video-timelapse
+url: https://www.youtube.com/watch?v=1xKGKrD1wMs
+summary: 9-minute 3D historical timelapse on YouTube animating Toronto from the Carrying Place and French fort through the 1793 Town of York, 1813 attack, 1858 Island storm cut, lakefill expansion, 1904 Great Fire, Union Station, New City Hall, CN Tower, and modern skyline.
+coverage:
+  scope: old-toronto
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: YouTube video page fetched directly confirming chapters, open-data credits, and ~42K views (published Oct 25, 2026).
+provenance:
+  discovered_via: youtube
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Elrod (@realelrod)
+year_published: 2026
+last_updated: '2026-10-25'
+data_sources:
+- City of Toronto 3D Massing
+- City of Toronto Heritage Register
+- OpenStreetMap
+- Copernicus DEM
+- Wikimedia Commons historical images
+- Sketchfab CN Tower (nidhi3ds) & Printables City Hall (Jailenmo)
+key_metrics: ~9:19 duration; ~42K views and 310 likes observed Dec 2026.
+tags:
+- timelapse
+- youtube
+- history
+- great-fire-1904
+- shoreline
+- 3d-massing
+notes: Integrates modified open CC landmark assets and City of Toronto 3D Massing with Copernicus terrain.

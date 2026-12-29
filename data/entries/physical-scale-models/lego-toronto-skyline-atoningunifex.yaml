@@ -1,0 +1,32 @@
+id: lego-toronto-skyline-atoningunifex
+name: City of Toronto Skyline — LEGO Architecture-Style MOC (MOC-220320)
+category: physical-scale-models
+entry_type:
+- physical-model
+url: https://rebrickable.com/mocs/MOC-220320/AtoningUnifex/city-of-toronto-skyline/
+summary: Community-designed 966-part LEGO Architecture-style City of Toronto skyline model (MOC-220320) by AtoningUnifex on Rebrickable, filling the gap left by the absence of an official LEGO Architecture Toronto skyline set.
+coverage:
+  scope: downtown-core
+access: free-account
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Basic listing facts confirmed from search snippet (966 parts, Architecture > Skylines, Sep 2025 update); automated scraping not performed per Rebrickable site terms.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- AtoningUnifex
+year_published: 2025
+last_updated: '2025-09-14'
+key_metrics: 966 LEGO parts.
+tags:
+- lego
+- skyline
+- moc
+- physical-model
+- downtown
+notes: Unofficial fan-designed physical build instructions (not an official LEGO Group set). Verified searches confirm no official LEGO Architecture Toronto Skyline set exists as of Dec 2026. Rebrickable requires a free account for downloads and prohibits automated scraping.

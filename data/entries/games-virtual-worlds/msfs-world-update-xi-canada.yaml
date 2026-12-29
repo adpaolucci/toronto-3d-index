@@ -1,0 +1,39 @@
+id: msfs-world-update-xi-canada
+name: 'Microsoft Flight Simulator — World Update XI: Canada (Toronto)'
+category: games-virtual-worlds
+entry_type:
+- flight-sim
+url: https://www.flightsimulator.com/world-update-xi-canada-now-available/
+summary: Free official Microsoft Flight Simulator expansion adding updated DEM, aerial imagery, TIN photogrammetry
+  for Toronto (one of 12 Canadian cities), a Toronto Discovery Flight, and GTA POIs including The One,
+  R.C. Harris Water Treatment Plant, Absolute World, and David Dunlap Observatory.
+coverage:
+  scope: gta-gtha
+  area_notes: Toronto TIN photogrammetry city plus GTA POIs across Mississauga and Richmond Hill.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Microsoft
+- Asobo Studio
+year_published: 2022
+last_updated: '2022-09-29'
+related_urls:
+- label: 'MSFS Forum: WU11 CN Tower Discussion'
+  url: https://forums.flightsimulator.com/t/cn-tower-is-worse-in-world-update-11/546192
+key_metrics: 12 TIN photogrammetry cities and 87 hand-crafted POIs across Canada; 3 discovery flights
+  including Toronto.
+tags:
+- msfs
+- flight-sim
+- photogrammetry
+- official-update
+notes: Requires owning Microsoft Flight Simulator. Community widely criticized WU11's photogrammetry CN
+  Tower degradation, prompting freeware replacements.

@@ -3,24 +3,30 @@ name: Toronto Path App
 category: underground-indoor-transit
 entry_type:
 - web-app
+- platform
 url: https://torontopathapp.com/
-summary: Interactive 2D and 3D PATH navigation app mapping 170+ underground entry doors and optimizing
-  walking routes to maximize time indoors during Toronto winters.
+summary: Interactive 2D and 3D PATH navigation app by Area 43 Labs Inc. mapping 170+ entry doors and optimizing walking routes across downtown Toronto's underground and above-ground pathways to maximize time indoors or minimize distance.
 coverage:
   scope: downtown-core
 access: freemium
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
-  confidence: medium
+  method: fetched-page
+  confidence: high
+  notes: Official site fetched directly; confirms iOS App Store and Google Play availability, 170+ doors claim, and Area 43 Labs Inc. publisher.
 provenance:
   discovered_via: web-search
   added_by: antigravity-agent
   added_date: '2026-12-28'
+creators:
+- Area 43 Labs Inc.
 key_metrics: 170+ PATH doors mapped.
 tags:
 - path
 - underground
 - routing
 - 3d-map
+- ios
+- android
+notes: Covered by Global News, CP24, and CTV News Toronto according to the publisher's site.

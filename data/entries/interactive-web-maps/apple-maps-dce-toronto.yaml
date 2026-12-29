@@ -27,8 +27,14 @@ year_published: 2022
 related_urls:
 - label: 'Coverage: Apple DCE in Canada (Mar 2022)'
   url: https://www.idropnews.com/news/apples-detailed-city-experience-rolls-out-in-canada/183323/
+- label: Apple Maps Web App
+  url: https://maps.apple.com/
+- label: Wikipedia — Apple Maps
+  url: https://en.wikipedia.org/wiki/Apple_Maps
 tags:
 - landmarks
 - apple-maps
 - navigation
 - mobile
+notes: Apple Maps became available on the web at maps.apple.com in July 2024; Apple also released an overhauled
+  Flyover 3D experience with iOS 27 on September 14, 2026 (per Wikipedia).

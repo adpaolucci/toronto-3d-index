@@ -1,0 +1,58 @@
+id: esri-rethinking-retail-arcgis-urban
+name: Rethinking Retail Land Portfolios (Esri Canada / ArcGIS Urban Toronto Study)
+category: commercial-aec-platforms
+entry_type:
+- web-app
+- simulation
+url: https://storymaps.arcgis.com/stories/a3c4474dd6da47e490a9ab8745e33335
+summary: Joint ArcGIS Urban and CityEngine 3D housing-capacity study by the Infrastructure
+  Institute at U of T's School of Cities and Esri Canada modeling hypothetical mixed-use
+  build-outs on 65 underutilized private retail sites across Toronto, including four
+  textured 3D demonstration concepts.
+coverage:
+  scope: city-of-toronto
+  area_notes: 65 candidate retail sites citywide across six major chains; detailed
+    CityEngine 3D scenes at Bloor & Robert, Yonge & Church, Eglinton & Bayview, and
+    Broadview & Westwood.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified full ArcGIS StoryMap content and Esri Canada Aug 2022 thought-leadership
+    interview directly.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Infrastructure Institute (School of Cities, University of Toronto)
+- Esri Canada Education and Research Group
+year_published: 2022
+last_updated: '2022-08-17'
+related_urls:
+- label: Esri Canada Study Interview (Aug 2022)
+  url: https://resources.esri.ca/thought-leadership/growing-housing-supply-a-study-with-the-infrastructure-institute-at-the-school-of-cities
+tech_stack:
+- ArcGIS Urban
+- ArcGIS CityEngine
+- ArcGIS Pro
+- ArcGIS StoryMaps
+data_sources:
+- City of Toronto Open Data (zoning, parcels, buildings, NIA)
+- TRCA Floodplains
+- Metrolinx & TTC transit layers
+key_metrics: 65 sites modeled (narrowed from 300+); estimated 7.35M m2 total floor
+  area (~68,576 residential units, ~6,858 affordable at 10% IZ, ~2M m2 green/amenity/non-residential
+  space).
+tags:
+- esri
+- arcgis-urban
+- cityengine
+- housing
+- zoning
+- 3d-massing
+notes: Evaluates sites owned by The Beer Store, Canadian Tire, Choice REIT, IKEA,
+  Metro, and Sobeys assuming Commercial Residential (CR) zoning envelopes. Interactive
+  3D demonstration concepts are embedded in the StoryMap using CC BY 4.0 CARLA assets.

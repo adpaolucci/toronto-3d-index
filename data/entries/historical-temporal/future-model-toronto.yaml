@@ -1,0 +1,46 @@
+id: future-model-toronto
+name: Future Model Toronto (Stephen Velasco 3D Skyline Projections)
+category: historical-temporal
+entry_type:
+- web-app
+- mesh-model
+url: https://www.stephenvelasco.com/toronto-3d-model
+demo_url: https://www.stephenvelasco.com/downtown-core
+summary: Comprehensive 3D future-skyline visualization project modelling Existing, Under Construction, and Proposed/Approved high-rise developments across Downtown, Midtown, North York, Scarborough, Etobicoke, East York, West Toronto, Markham, and Vaughan, with interactive crossfade and timeline wipe comparisons.
+coverage:
+  scope: gta-gtha
+  area_notes: Covers Toronto urban centres plus Vaughan Metropolitan Centre and Markham growth areas.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Overview, Downtown Core, and Downloads pages fetched directly; CivicTech Toronto talk and CBC News mention observed in search.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Stephen Velasco
+related_urls:
+- label: 3D Massing Files & Downloads
+  url: https://www.stephenvelasco.com/downloads
+- label: Toronto 3D Massing Files Info
+  url: https://www.stephenvelasco.com/3d-massing
+- label: CivicTechTO Hacknight #345 Talk (YouTube)
+  url: https://www.youtube.com/watch?v=JcV0EINzdug
+- label: CBC News Toronto Construction Feature (2023)
+  url: https://www.cbc.ca/news/canada/toronto/construction-development-toronto-2023-1.6685385
+tech_stack:
+- SketchUp
+formats:
+- SKP
+key_metrics: Downtown Core view tracks 27 MTSAs, 170,000+ residential units in development, up to 106 storeys, and 3 under-construction plus 7 proposed/approved 300 m+ supertalls.
+tags:
+- future-skyline
+- development-proposals
+- sketchup
+- massing
+- growth-projections
+notes: Web visualization pages are free to browse. Downloadable SketchUp 3D massing files require requesting Google Drive access and are governed by a restricted development/14-day trial license (no redistribution or publishing during trial).

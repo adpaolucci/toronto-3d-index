@@ -1,0 +1,48 @@
+id: ontario-elevation-mapping-program
+name: Ontario Elevation Mapping Program (OEMP) Hub
+category: official-open-data
+entry_type:
+- platform
+- web-app
+- dataset
+url: https://geohub.lio.gov.on.ca/pages/ontario-elevation-mapping-program
+summary: Official Geospatial Ontario hub coordinating airborne LiDAR acquisitions across Ontario (including
+  the 2026–2030 acquisition plan), hosting the interactive Ontario Lidar Coverage map, technical standards,
+  and links to DTM, DSM, classified point cloud, and PDEM products.
+coverage:
+  scope: ontario-provincial
+  area_notes: Province-wide coverage tracker including Greater Toronto Area LiDAR projects and completed/proposed
+    feature layers.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Government of Ontario — Ministry of Natural Resources / Geospatial Ontario
+related_urls:
+- label: Ontario Lidar Coverage Web Map
+  url: https://mnrf.maps.arcgis.com/apps/mapviewer/index.html?webmap=6abc980bc01c400dbc0d364ed82c7c81
+- label: Completed Lidar Projects FeatureServer
+  url: https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Completed_Lidar_Projects_for_Hub_Page_view_layer/FeatureServer
+- label: Lidar Project Areas in Progress FeatureServer
+  url: https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/View_Layer_-_ElevationHubPage_-_Lidar_Project_Areas/FeatureServer
+license: Open Government Licence – Ontario
+formats:
+- ArcGIS FeatureServer
+- LAZ
+- Raster
+key_metrics: 2026–2030 plan targets 15,000 km²/yr (5 cm and 10 cm vertical accuracy; min 8, 16, or 20
+  pulses/m²).
+tags:
+- oemp
+- lidar
+- elevation
+- ontario
+- coverage-map
+- hub

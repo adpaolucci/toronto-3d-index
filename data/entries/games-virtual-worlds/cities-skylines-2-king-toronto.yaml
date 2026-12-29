@@ -1,0 +1,35 @@
+id: cities-skylines-2-king-toronto
+name: 'Cities: Skylines II — KING Toronto (489–539 King St W)'
+category: games-virtual-worlds
+entry_type:
+- game-world
+url: https://mods.paradoxplaza.com/mods/160891/Any
+summary: 'Custom Cities: Skylines II signature mixed-use asset recreating Bjarke Ingels Group (BIG) and
+  Diamond Schmitt''s stepped glass-block KING Toronto development, including restored King Street heritage
+  row facades, public courtyard, and LODs.'
+coverage:
+  scope: landmark-site
+  area_notes: 489–539 King Street West (Fashion District).
+access: free-account
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- crispyzeltron
+year_published: 2026
+last_updated: '2026-09-28'
+tech_stack:
+- Blender
+key_metrics: 18 × 10 cell lot (440 households); 8.6 MB; 12,618 subscribers, 111 likes as of Dec 2026.
+tags:
+- cities-skylines-2
+- paradox-mods
+- landmark
+- king-west
+notes: Creator explicitly notes asset was 'Created using Claude in Blender'; no DLC or extra mods required.

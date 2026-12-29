@@ -1,0 +1,39 @@
+id: historical-maps-of-toronto-nathan-ng
+name: Historical Maps of Toronto (Nathan Ng)
+category: historical-temporal
+entry_type:
+- dataset
+url: https://oldtorontomaps.blogspot.com/p/index-of-maps.html
+summary: Curated public-access index of significant historical maps of York and Toronto from 1787 to 1902+ (plus annexation and crown-land maps), including Mann, Bouchette, Aitken, Phillpotts, Cane (1842), Boulton (1858), and bird's-eye views—widely referenced when building historical 3D models.
+coverage:
+  scope: old-toronto
+  area_notes: Town of York, early City of Toronto, Yorkville, High Park, and Don River straightening plans (1787–2003).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Complete map index page fetched directly confirming editions, dates, and linked ArcGIS comparison tool.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Nathan Ng
+related_urls:
+- label: Project Home (Historical Maps of Toronto)
+  url: http://oldtorontomaps.blogspot.com/
+- label: Toronto Historic Maps GIS Comparison Tool (ArcGIS)
+  url: https://www.arcgis.com/home/item.html?id=d38469bfb363441d98b21f239adfd0a3
+data_sources:
+- City of Toronto Archives
+- Toronto Public Library
+- Library and Archives Canada
+tags:
+- historical-maps
+- cartography
+- town-of-york
+- archive
+- shoreline
+notes: Primarily 2D scanned historical maps and bird's-eye views (Blogger site), indexed here as a core archival source feeding historical 3D Toronto reconstructions. See also Goad's Atlas of Toronto — Online! by the same compiler.

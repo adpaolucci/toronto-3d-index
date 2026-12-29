@@ -1,0 +1,38 @@
+id: tmu-rapid-transit-temporal-map-1954-2030
+name: Toronto's Rapid Transit System Throughout the Years (1954–2030)
+category: historical-temporal
+entry_type:
+- research-paper
+- video-timelapse
+url: https://spatial.blog.torontomu.ca/2022/11/24/torontos-rapid-transit-system-throughout-the-years-1954-to-2030-creating-an-animated-temporal-map-on-arcgis-pro/
+summary: TMU Master of Spatial Analysis project and tutorial using ArcGIS Pro's time-slider animation to visualize TTC subway and LRT network expansion from 1954 through planned 2030 lines using Metrolinx's Future Regional Transit Network shapefile.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: TMU blog post fetched directly confirming creator, course (SA8905 Fall 2022), methodology, and Metrolinx Open Data source.
+provenance:
+  discovered_via: academic
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Johnson Lumague
+- Toronto Metropolitan University
+year_published: 2022
+last_updated: '2023-01-18'
+tech_stack:
+- ArcGIS Pro
+data_sources:
+- Metrolinx Future Regional Transit Network Shapefile
+- TTC Milestones
+tags:
+- transit
+- ttc
+- timeline
+- arcgis-pro
+- tmu
+notes: Projected future opening dates reflect 2022 Metrolinx schedules (some lines such as Line 5 Eglinton and Line 6 Finch West have since completed or shifted timelines).

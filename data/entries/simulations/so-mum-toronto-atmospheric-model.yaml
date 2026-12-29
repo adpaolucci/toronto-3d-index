@@ -1,0 +1,54 @@
+id: so-mum-toronto-atmospheric-model
+name: SO-MUM (Toronto Coupled 3D Atmospheric Transport & Multimedia Model)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://pubmed.ncbi.nlm.nih.gov/23190380/
+summary: Coupled intraurban atmospheric transport and environmental fate simulation developed by U of
+  T and Environment Canada, linking the 3D mesoscale BLFMAPS meteorological model (to 3,000 m altitude)
+  with the 7-compartment MUM fugacity model on a 5 × 5 km² grid centered on Toronto to model PCB and
+  PBDE emissions and dispersion.
+coverage:
+  scope: gta-gtha
+  area_notes: 95 × 130 km domain (12,350 km²) centered on Toronto (39 cells, 820 km²).
+access: academic-request
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+  notes: Full abstract, authors, grid geometry, and results confirmed via ACS and PubMed search snippets
+    (DOI 10.1021/es3033023; Environ. Sci. Technol. 2013, 47(1):436–445).
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Susan A. Csiszar
+- Sreerama M. Daggupaty
+- Stephanie Verkoeyen
+- Amanda Giang
+- Miriam L. Diamond
+- University of Toronto
+- Environment Canada
+year_published: 2013
+last_updated: '2013-01-02'
+related_urls:
+- label: ACS Environmental Science & Technology
+  url: https://pubs.acs.org/esthag/article/47/1/436/1618557/SO-MUM-A-Coupled-Atmospheric-Transport-and
+tech_stack:
+- BLFMAPS
+- MUM (Multimedia Urban Model)
+- GEM meteorological fields
+key_metrics: 494 cells (19 × 26 grid at 5 × 5 km²); vertical air levels up to 3,000 m; reproduced 12-fold
+  downtown-to-suburb PCB gradient (7–86 pg/m³).
+tags:
+- air-quality
+- atmospheric-transport
+- dispersion
+- emissions
+- mesoscale
+- academic
+notes: Spring 2008 simulation back-calculated 230 kg/yr Σ88PCBs and 28 kg/yr Σ26PBDEs; notes downtown
+  Toronto building volume as a proxy for PBDE mass inventory and emissions.

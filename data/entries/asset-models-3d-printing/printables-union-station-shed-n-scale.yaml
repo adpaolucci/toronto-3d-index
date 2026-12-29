@@ -1,0 +1,41 @@
+id: printables-union-station-shed-n-scale
+name: Toronto Union Station Shed — N Scale (1:160)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://www.printables.com/model/11914-toronto-union-station-shed-n-scale
+summary: Modular N-scale (1:160) 3D-printable model railroad representation of Toronto's historic Union
+  Station bush train shed, designed to span four pairs of tracks and fit 210 × 210 mm FDM beds.
+coverage:
+  scope: landmark-site
+  area_notes: Union Station train shed (model railroading N scale 1:160).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- pbechard
+year_published: 2019
+last_updated: '2019-11-26'
+related_urls:
+- label: Resin Edition (Thingiverse, CC BY-SA)
+  url: https://www.thingiverse.com/thing:6676933
+license: CC BY-NC 4.0
+formats:
+- STL
+key_metrics: 9 files; 387 downloads, 61 likes, 2,469 views on Printables as of Dec 2026.
+tags:
+- 3d-print
+- printables
+- union-station
+- n-scale
+- model-railroad
+notes: Also available as a pre-assembled resin edition on Thingiverse (thing:6676933, June 2024, CC BY-SA)
+  sized for Elegoo Saturn 8K-class printers.

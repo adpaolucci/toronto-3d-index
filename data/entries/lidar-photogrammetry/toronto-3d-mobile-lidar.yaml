@@ -7,10 +7,11 @@ entry_type:
 - research-paper
 url: https://github.com/WeikaiTan/Toronto-3D
 summary: Widely cited large-scale urban roadway mobile LiDAR point cloud dataset collected in Toronto
-  for 3D semantic segmentation benchmarks, with multiple downstream PyTorch/RandLA-Net/ConvPoint/powerline
-  detection projects.
+  for 3D semantic segmentation benchmarks, covering ~1 km of road (~78.3M points, 8 labeled classes,
+  10 attributes) with multiple downstream ML pipelines.
 coverage:
   scope: neighbourhood-corridor
+  area_notes: Approximately 1 km roadway corridor in Toronto near 43.726, -79.417.
 access: academic-request
 status: active
 last_verified: '2026-12-28'
@@ -25,8 +26,14 @@ creators:
 - Weikai Tan et al.
 year_published: 2020
 last_updated: '2025-10-30'
+related_urls:
+- label: CVPRW 2020 Paper (CVF Open Access)
+  url: https://openaccess.thecvf.com/content_CVPRW_2020/html/w11/Tan_Toronto-3D_A_Large-Scale_Mobile_LiDAR_Dataset_for_Semantic_Segmentation_of_CVPRW_2020_paper.html
+- label: arXiv Preprint (2003.08284)
+  url: https://arxiv.org/abs/2003.08284
 open_source: true
-key_metrics: 306 GitHub stars as of Dec 2026.
+key_metrics: ~78.3 million points across ~1 km of road, 8 object classes, 10 attributes; 306 GitHub stars
+  as of Dec 2026.
 tags:
 - mobile-lidar
 - point-cloud

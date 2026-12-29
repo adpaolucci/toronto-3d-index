@@ -1,0 +1,51 @@
+id: buildingpoint-via-rail-tmc-trimble
+name: VIA Rail Toronto Maintenance Centre Modernization (Buttcon / Trimble AR)
+category: commercial-aec-platforms
+entry_type:
+- point-cloud
+- digital-twin
+url: https://buildingpoint.ca/buttcon-via-rail-modernization-project/
+summary: Construction reality-capture and AR BIM overlay case study by Buttcon Limited
+  and BuildingPoint Canada for the modernization of VIA Rail's Toronto Maintenance
+  Centre (Etobicoke), using Trimble Ri, X7 laser scanning, and Trimble Connect AR
+  to validate as-built conditions for 32 new corridor trainsets.
+coverage:
+  scope: landmark-site
+  area_notes: VIA Rail Toronto Maintenance Centre, 1611 Islington Avenue, Etobicoke,
+    Toronto.
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified directly on buildingpoint.ca blog post and case study listing.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- BuildingPoint Canada
+- Buttcon Limited
+- Trimble
+year_published: 2025
+last_updated: '2025-02-06'
+related_urls:
+- label: BuildingPoint Canada Case Study Page
+  url: https://buildingpoint.ca/case-study/case-study-buttcon-modernizes-via-rails-toronto-maintenance-centre/
+tech_stack:
+- Trimble Ri Robotic Total Station
+- Trimble X7 Laser Scanner
+- Trimble Connect AR
+key_metrics: Upgrades including new addition, track replacements, and wheel lathe
+  facility supporting 32 new Quebec City-Windsor corridor trainsets.
+tags:
+- via-rail
+- transit
+- etobicoke
+- trimble
+- laser-scanning
+- augmented-reality
+- bim
+notes: Vendor/distributor case study published by BuildingPoint Canada; qualitative
+  outcomes reported without numeric error-reduction percentages.

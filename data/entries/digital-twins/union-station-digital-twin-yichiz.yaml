@@ -1,0 +1,52 @@
+id: union-station-digital-twin-yichiz
+name: Union Station — Downtown Toronto Digital Twin
+category: digital-twins
+entry_type:
+  - web-app
+  - digital-twin
+  - source-code
+url: https://github.com/YichiZ/toronto-3djs
+summary: >-
+  Zero-asset procedural Three.js 3D reconstruction of Union Station and
+  surrounding downtown Toronto (King to Lake Shore/Gardiner, Lower Simcoe/John
+  to Church), including the Great Hall, walkable PATH, SkyWalk, elevated rail
+  corridor, underground Bay Street streetcar loop, diesel GO/VIA/UP trains, and
+  automated Toronto-accuracy QA checks.
+coverage:
+  scope: downtown-core
+  area_notes: >-
+    King Street to Lake Shore Boulevard / Gardiner Expressway; Lower Simcoe
+    Street (extending to John Street for Rogers Centre) to Church Street.
+access: source-build-only
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - YichiZ
+year_published: 2026
+last_updated: '2026-09-12'
+license: MIT
+open_source: true
+tech_stack:
+  - Three.js
+  - Vite
+  - JavaScript
+  - WebGL2
+tags:
+  - union-station
+  - path
+  - skywalk
+  - gardiner
+  - threejs
+  - procedural
+notes: >-
+  No hosted live demo yet ("coming soon" in README); runs locally via Vite. All
+  geometry is procedural with zero external assets, honoring the 16.7°
+  west-of-north Toronto grid rotation and multi-level PATH/street/viaduct/deck
+  layering.

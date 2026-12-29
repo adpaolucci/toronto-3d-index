@@ -1,0 +1,40 @@
+id: uoft-lost-rivers-gis
+name: Lost Rivers — Disappearing Rivers of Toronto (GIS Dataset)
+category: historical-temporal
+entry_type:
+- dataset
+url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP2/2AHETH
+summary: Open GIS and Google Earth dataset digitized by U of T Map & Data Library in partnership with the Lost Rivers project and Geohistory-Géohistoire Canada, mapping Toronto's buried and disappeared creeks, streams, and historical waterways.
+coverage:
+  scope: city-of-toronto
+  area_notes: Bounding box -79.639 to -79.113 W, 43.580 to 43.855 N (City of Toronto).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Borealis Dataverse dataset page fetched directly confirming Version 3.0, CC BY-NC-SA 4.0 license, files, and download count.
+provenance:
+  discovered_via: academic
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Marcel Fortin (University of Toronto)
+- Lost Rivers Project
+- Geohistory-Géohistoire Canada
+year_published: 2020
+last_updated: '2022-04-27'
+license: CC-BY-NC-SA-4.0
+formats:
+- SHP
+- KMZ
+- GDB
+key_metrics: Version 3.0; 4 public files (5.3 MB ZIP, incl. LR_Toronto_Composite.gdb.tar); 784 downloads observed Dec 2026.
+tags:
+- historical-gis
+- lost-rivers
+- hydrography
+- utoronto
+- borealis
+notes: Foundational historical hydrography layer feeding terrain, watershed, and 3D historical reconstructions of Toronto's buried creeks and ravines.

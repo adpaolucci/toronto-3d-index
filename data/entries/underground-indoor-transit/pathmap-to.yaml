@@ -4,16 +4,16 @@ category: underground-indoor-transit
 entry_type:
 - web-app
 url: https://pathmap.to/
-summary: Interactive multi-level web map of Toronto's underground PATH network supporting Street, -0.5,
-  -1, and -2 floor switching and accessible routing directions.
+summary: Interactive multi-level web map of Toronto's underground PATH network built with Mappedin, supporting Street Level, Underground Level -0.5, -1, and -2 floor switching, start/destination routing, and accessible directions.
 coverage:
   scope: downtown-core
 access: free-open
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
+  notes: Directly fetched pathmap.to confirming floor selector levels (Street, -0.5, -1, -2) and Accessible Directions UI.
 provenance:
   discovered_via: web-search
   added_by: antigravity-agent
@@ -26,3 +26,4 @@ tags:
 - wayfinding
 - accessibility
 - indoor
+- mappedin

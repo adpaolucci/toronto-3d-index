@@ -1,0 +1,59 @@
+id: nrcan-hrdem-mosaic
+name: NRCan HRDEM Mosaic (CanElevation Series)
+category: official-open-data
+entry_type:
+- dataset
+- api-tiles
+- web-app
+url: https://open.canada.ca/data/en/dataset/0fe65119-e96e-4a57-8bfe-9d9245fba06b
+demo_url: https://datacube.services.geo.ca/en/viewer/elevation/index.html
+summary: Seamless, continuous Canada-wide mosaic of the most recent HRDEM airborne LiDAR DTM and DSM
+  datasets (plus hillshade and slope derivatives), served through NRCan's Data Cube via WMS, WCS,
+  STAC collections, and a dynamic extraction tool.
+coverage:
+  scope: ontario-provincial
+  area_notes: Continuous mosaic across covered Canadian regions including southern Ontario, Toronto,
+    and the GTA (referenced to CGVD2013).
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Natural Resources Canada (NRCan) — Geoscience and Earth Monitoring Sector
+year_published: 2020-2026
+last_updated: '2026-11-12'
+related_urls:
+- label: Dynamic Extraction Tool
+  url: https://maps.canada.ca/czs/index-en.html
+- label: HRDEM Mosaic STAC API (1m & 2m)
+  url: https://datacube.services.geo.ca/stac/api/search?collections=hrdem-mosaic-1m,hrdem-mosaic-2m
+- label: WMS GetCapabilities
+  url: https://datacube.services.geo.ca/ows/elevation?service=wms&request=GetCapabilities
+- label: WCS GetCapabilities
+  url: https://datacube.services.geo.ca/ows/elevation?service=wcs&request=GetCapabilities
+license: Open Government Licence – Canada
+formats:
+- WMS
+- WCS
+- STAC API
+- FGDB
+key_metrics: 1 m and 2 m STAC mosaic collections (hrdem-mosaic-1m, hrdem-mosaic-2m), CGVD2013 vertical
+  datum.
+tags:
+- hrdem
+- mosaic
+- canelevation
+- dtm
+- dsm
+- wms
+- wcs
+- stac
+- nrcan
+notes: Unlike project-based HRDEM, the mosaic integrates the newest overlapping datasets into a single
+  continuous elevation surface.

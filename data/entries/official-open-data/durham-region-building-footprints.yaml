@@ -1,0 +1,34 @@
+id: durham-region-building-footprints
+name: Durham Region Building Footprints
+category: official-open-data
+entry_type:
+- dataset
+url: https://opendata.durham.ca/datasets/building-footprints/about
+summary: Regional polygon dataset of approximate building footprint outlines across Durham Region
+  (eastern GTA), digitized from aerial photography (created 2017, updated 2020) for regional urban
+  modeling and extrusion.
+coverage:
+  scope: gta-gtha
+  area_notes: Regional Municipality of Durham (eastern GTA).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Regional Municipality of Durham — GIS Services
+year_published: 2017-2020
+last_updated: '2020-11-30'
+key_metrics: 269,713 building footprint polygon records.
+tags:
+- durham
+- buildings
+- footprints
+- gta
+notes: Uses custom municipal open data license linked on portal; footprints do not carry heights on
+  their own and must be paired with elevation/LiDAR or assumptions for 3D extrusion.

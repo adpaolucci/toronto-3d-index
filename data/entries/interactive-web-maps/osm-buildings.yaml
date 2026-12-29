@@ -1,0 +1,45 @@
+id: osm-buildings
+name: OSM Buildings
+category: interactive-web-maps
+entry_type:
+  - web-app
+  - platform
+  - source-code
+url: https://osmbuildings.org/
+repo_url: https://github.com/OSMBuildings/OSMBuildings
+summary: >-
+  Long-running global 3D building viewer and JavaScript library rendering
+  OpenStreetMap building footprints, heights, and optional OBJ landmark geometry
+  in the browser, including Toronto.
+coverage:
+  scope: global-with-toronto
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - OSM Buildings
+last_updated: '2021-04-29'
+open_source: true
+related_urls:
+  - label: OpenStreetMap Wiki — OSM Buildings
+    url: https://wiki.openstreetmap.org/wiki/OSM_Buildings
+  - label: OSM Buildings Documentation
+    url: https://osmbuildings.org/documentation/
+data_sources:
+  - OpenStreetMap
+key_metrics: 1,017 GitHub stars as of Dec 2026.
+tags:
+  - osm
+  - global-viewer
+  - webgl
+  - library
+notes: >-
+  GitHub API reports NOASSERTION license metadata; classic viewer repository
+  last pushed April 2021, though osmbuildings.org remains live.

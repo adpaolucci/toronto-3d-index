@@ -1,0 +1,34 @@
+id: cities-skylines-ttc-flexity-outlook
+name: 'Cities: Skylines — Bombardier Flexity Outlook Tram (TTC)'
+category: games-virtual-worlds
+entry_type:
+- game-world
+url: https://steamcommunity.com/sharedfiles/filedetails/?id=636690851
+summary: 'Steam Workshop vehicle asset bringing Toronto''s low-floor Bombardier Flexity Outlook streetcar
+  (with trolley pole and pantograph detail) into Cities: Skylines.'
+coverage:
+  scope: city-of-toronto
+  area_notes: TTC streetcar rolling stock.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- JSF-1
+year_published: 2016
+last_updated: '2016-03-02'
+key_metrics: 3.139 MB; 2,390 subscribers, 158 favorites, 61 ratings as of Dec 2026.
+tags:
+- cities-skylines
+- steam-workshop
+- ttc
+- streetcar
+- flexity
+notes: 'Requires Cities: Skylines - Snowfall DLC. Author notes an in-game tram collision artifact compressing
+  the 1st and 2nd articulated sections.'

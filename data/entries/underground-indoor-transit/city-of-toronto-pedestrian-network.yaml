@@ -1,0 +1,50 @@
+id: city-of-toronto-pedestrian-network
+name: City of Toronto Pedestrian Network (pednet)
+category: underground-indoor-transit
+entry_type:
+- dataset
+- source-code
+url: https://open.toronto.ca/dataset/pedestrian-network/
+repo_url: https://github.com/gcc-dav-official-github/dav_cot_walkability
+summary: City of Toronto Open Data topological sidewalk and crosswalk routing network (pednet) created by the Data Analytics and Visualization (DAV) team with Transportation Services, downloadable in GeoJSON, CSV, GeoPackage, and Shapefile for pedestrian accessibility and walkability modelling.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Open Data portal page fetched directly (last refreshed Nov 24, 2026; header text emits 'Retired' due to portal template quirk noted across active open.toronto.ca pages); DAV GitHub repo verified via gh api (14 stars, pushed Sep 2019).
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- City of Toronto (DAV & Transportation Services)
+year_published: 2019
+last_updated: '2026-11-24'
+license: Open Government Licence - Toronto
+open_source: true
+tech_stack:
+- NetworkX
+- Pandana
+- QGIS
+- ArcGIS Pro
+formats:
+- GeoJSON
+- CSV
+- GPKG
+- SHP
+- PDF
+data_sources:
+- City of Toronto Sidewalk Inventory
+- Toronto Centreline (TCL)
+- Traffic signals and crosswalks
+tags:
+- pedestrian-network
+- open-data
+- walkability
+- routing
+- official
+notes: Extracted portal header text includes 'Retired' across active open.toronto.ca dataset pages despite a Nov 24, 2026 refresh timestamp (template/hidden-badge quirk, not confirmed retirement). Models surface sidewalks and crosswalks with topological priority over geographic accuracy and does not include underground multi-level PATH interiors.

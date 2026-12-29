@@ -1,0 +1,60 @@
+id: godsview-ai-toronto
+name: GodsViewAI (Live 3D Globe — Toronto / Pearson)
+category: digital-twins
+entry_type:
+  - web-app
+  - digital-twin
+  - platform
+url: https://godsviewai.com/
+summary: >-
+  Global live 3D intelligence globe combining ADS-B flights (including a 3D
+  approach view at Toronto Pearson International Airport), AIS ships, ~17,000
+  active satellites, weather radar, wildfires, earthquakes, and public cameras,
+  with a dedicated live page for Toronto.
+coverage:
+  scope: global-with-toronto
+  area_notes: Includes a dedicated Toronto dashboard page and 3D ADS-B approach showcase for Toronto Pearson (YYZ).
+access: freemium
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - GodsViewAI
+year_published: 2026
+related_urls:
+  - label: Toronto Live Page
+    url: https://godsviewai.com/place/canada/ontario/toronto
+  - label: Live Globe
+    url: https://godsviewai.com/globe
+tech_stack:
+  - OpenFreeMap
+  - OpenMapTiles
+data_sources:
+  - adsb.lol / OpenSky (ADS-B flights)
+  - AIS ship positions
+  - NASA FIRMS VIIRS
+  - USGS earthquakes
+  - Environment Canada / NWS alerts
+  - CelesTrak
+  - OpenStreetMap
+  - GeoNames / Wikidata
+key_metrics: >-
+  119 live map layers; ~17,000 tracked satellites; 1,285 public cameras within
+  30 km of Toronto reported on the Dec 21, 2026 snapshot.
+tags:
+  - aviation
+  - pearson-yyz
+  - ais
+  - satellites
+  - live-globe
+  - global-viewer
+notes: >-
+  Freemium platform: account required for free preview; full 3D globe, chase/cockpit
+  views, live cameras, and 76+ extra layers require GodsView Plus ($10.99/mo or
+  $99.99/yr as of Dec 2026).

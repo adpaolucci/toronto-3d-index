@@ -1,0 +1,49 @@
+id: toronto-nighttime-noise-surface-2018
+name: Toronto 24-Hour & Nighttime Road Traffic Noise Predictive Surface
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://www.tandfonline.com/doi/full/10.1080/15459624.2018.1442006
+summary: Public Health Ontario and U of T peer-reviewed spatiotemporal noise model built from 767 seasonal
+  monitoring locations (2012–2013), producing a geocoded 24-hour predictive noise surface across Toronto
+  to compare daytime and nighttime road traffic exposure against WHO and Ontario guidelines.
+coverage:
+  scope: city-of-toronto
+access: academic-request
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched PubMed record (PMID 29494283; DOI 10.1080/15459624.2018.1442006) confirming authors,
+    methods, and quantitative results.
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Christopher Drudge
+- James Johnson
+- Elaina MacIntyre
+- Ye Li
+- Ray Copes
+- Stanley Ing
+- Steven Johnson
+- Sunil Varughese
+- Hong Chen
+- Public Health Ontario
+- Dalla Lana School of Public Health (University of Toronto)
+year_published: 2018
+related_urls:
+- label: PubMed Record
+  url: https://pubmed.ncbi.nlm.nih.gov/29494283/
+key_metrics: 767 locations across 3 seasonal campaigns (Jun 2012–Oct 2013); 100% of Toronto exceeded
+  40 dBA during 2:00–2:30 a.m. (mean 57 dBA, range 49–110 dBA).
+tags:
+- noise
+- traffic
+- public-health
+- spatiotemporal
+- academic
+notes: Published in Journal of Occupational and Environmental Hygiene 15(5):389–398 (May 2018).

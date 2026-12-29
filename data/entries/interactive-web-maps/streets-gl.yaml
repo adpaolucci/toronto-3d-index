@@ -1,0 +1,50 @@
+id: streets-gl
+name: Streets GL
+category: interactive-web-maps
+entry_type:
+  - web-app
+  - platform
+  - source-code
+url: https://streets.gl/
+repo_url: https://github.com/StrandedKitty/streets-gl
+summary: >-
+  Open-source global WebGL2 3D map renderer built on OpenStreetMap data featuring
+  deferred physically based shading, terrain LOD, configurable time of day,
+  post-processing (TAA, SSAO, SSR, bloom), Nominatim search, and real-time air
+  traffic, with coverage of Toronto.
+coverage:
+  scope: global-with-toronto
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-maps-twins
+  added_date: '2026-12-28'
+creators:
+  - StrandedKitty
+year_published: 2023
+last_updated: '2025-08-21'
+license: MIT
+open_source: true
+related_urls:
+  - label: OpenStreetMap Wiki — Streets GL
+    url: https://wiki.openstreetmap.org/wiki/Streets_GL
+tech_stack:
+  - WebGL2
+  - OpenStreetMap
+data_sources:
+  - OpenStreetMap
+  - Nominatim
+key_metrics: 1,146 GitHub stars as of Dec 2026.
+tags:
+  - osm
+  - webgl2
+  - global-viewer
+  - open-source
+notes: >-
+  OpenStreetMap Wiki lists Streets GL as unmaintained (last repository push Aug
+  2025); heavy post-processing is not optimized for mobile or low-end GPUs.

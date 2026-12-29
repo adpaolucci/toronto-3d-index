@@ -1,0 +1,42 @@
+id: peel-region-dem
+name: Peel Region Digital Elevation Model (2022)
+category: official-open-data
+entry_type:
+- dataset
+url: https://www.arcgis.com/home/item.html?id=958f033f3bb54e7aa7296c5c925134e2
+summary: Photogrammetrically derived 1-metre raster DEM covering the Regional Municipality of Peel
+  (Mississauga, Brampton, Caledon), built from Spring 2022 breaklines and a 10 m masspoint grid as a
+  32-bit float GeoTIFF.
+coverage:
+  scope: gta-gtha
+  area_notes: Regional Municipality of Peel (Mississauga, Brampton, Caledon), bordering Toronto on the west.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Regional Municipality of Peel
+year_published: 2022
+last_updated: '2025-09-16'
+related_urls:
+- label: Peel Region Open Data Licence v1.0
+  url: https://data.peelregion.ca/pages/license
+license: Open Data Licence for The Regional Municipality of Peel (Version 1.0)
+formats:
+- GeoTIFF
+key_metrics: 1 m spatial resolution, ±50 cm horizontal/vertical accuracy, 1.557 GB GeoTIFF (727 downloads).
+tags:
+- peel
+- mississauga
+- brampton
+- dem
+- elevation
+- gta
+notes: NAD83 UTM Zone 17N (EPSG:26917), vertical datum CGVD28 (EPSG:5713). Peel Region notes it does
+  not hold in-house LiDAR and refers users to Ontario GeoHub for LiDAR-derived DTM/DSM/point clouds.

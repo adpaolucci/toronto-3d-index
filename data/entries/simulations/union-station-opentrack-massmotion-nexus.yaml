@@ -1,0 +1,50 @@
+id: union-station-opentrack-massmotion-nexus
+name: Union Station Integrated Rail & Crowd Simulation (OpenTrack + MassMotion)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://journal.hep.com.cn/urt/EN/10.1007/s40864-021-00162-7
+summary: Coupled railway operations and 3D pedestrian crowd simulation of Toronto's Union Station linking
+  OpenTrack and Oasys MassMotion through the Nexus platform to model two-way interactions between platform
+  crowding, passenger dwell times, and train on-time performance.
+coverage:
+  scope: landmark-site
+  area_notes: Union Station rail corridor and passenger platforms, downtown Toronto.
+access: academic-request
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched full Urban Rail Transit abstract and metadata (Vol. 8, Issue 1, pp. 1–15, 2022; DOI
+    10.1007/s40864-021-00162-7; online Apr 15, 2025).
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Y. S. Pu
+- S. Srikukenthiran
+- E. Morrow
+- A. Shalaby
+- W. Klumpenhouwer
+- University of Toronto
+- Arup Canada
+year_published: 2022
+last_updated: '2025-04-15'
+tech_stack:
+- OpenTrack
+- Oasys MassMotion
+- Nexus
+key_metrics: Increased train and passenger volume scenarios produced a 9% drop in train on-time performance
+  driven by dwell-time variability from platform crowding.
+tags:
+- crowd-simulation
+- rail
+- union-station
+- massmotion
+- opentrack
+- academic
+notes: Builds on Y. S. Pu's 2017 U of T PhD thesis and earlier MassMotion revitalization models; funded
+  by Arup Canada and NSERC.

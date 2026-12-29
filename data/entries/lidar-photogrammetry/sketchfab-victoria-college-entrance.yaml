@@ -1,0 +1,41 @@
+id: sketchfab-victoria-college-entrance
+name: Victoria College Main Entrance Scan (U of T / Scaniverse)
+category: lidar-photogrammetry
+entry_type:
+- mesh-model
+- web-app
+url: https://sketchfab.com/3d-models/victoria-college-main-entrance-0636f478befb431bae3a9cce265059d5
+summary: Downloadable CC Attribution 3D LiDAR/photogrammetry scan of the main entrance to Victoria
+  College at the University of Toronto, captured with an iPhone 13 Pro and Scaniverse by UTSC DPES
+  for an urban heritage geoscience trail.
+coverage:
+  scope: landmark-site
+  area_notes: Victoria College, 91 Charles Street West, University of Toronto.
+access: free-account
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- UTSC Department of Physical & Environmental Sciences (@Daxberger)
+year_published: 2023
+last_updated: '2023-02-04'
+license: CC BY
+tech_stack:
+- Scaniverse
+- Blender
+- Sketchfab
+key_metrics: 116.8k triangles, 61.5k vertices; 43 downloads, 67 views.
+tags:
+- scaniverse
+- lidar
+- photogrammetry
+- uoft
+- heritage
+- sketchfab
+notes: Free browser preview; Sketchfab downloads typically require a free account.

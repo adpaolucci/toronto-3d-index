@@ -1,0 +1,39 @@
+id: statcan-open-database-of-buildings
+name: Statistics Canada Open Database of Buildings (ODB)
+category: official-open-data
+entry_type:
+- dataset
+url: https://www150.statcan.gc.ca/n1/en/catalogue/34260001
+summary: Centralized federal repository harmonizing municipal, regional, and provincial open building
+  footprint shapefiles across Canada (including Ontario/GTA contributors) under the Open Government
+  Licence – Canada.
+coverage:
+  scope: ontario-provincial
+  area_notes: Canada-wide harmonized building footprints from 7 provinces and 1 territory, including
+    Ontario municipal sources.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Statistics Canada
+last_updated: '2025-04-15'
+license: Open Government Licence – Canada
+formats:
+- SHP
+key_metrics: Version 2.0 description cites ~4.4 million building footprints; release 2018001 dated Apr
+  15, 2025.
+tags:
+- statcan
+- buildings
+- footprints
+- canada
+- open-data
+notes: Catalogue page modified Dec 27, 2026 still cites v2.0 (~4.4M) in its summary text alongside the
+  Apr 15, 2025 release entry. Combine with City of Toronto 3D Massing or LiDAR DSM for height extrusion.

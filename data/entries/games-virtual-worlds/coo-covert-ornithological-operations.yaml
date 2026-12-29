@@ -1,0 +1,50 @@
+id: coo-covert-ornithological-operations
+name: Covert Ornithological Operations (COO)
+category: games-virtual-worlds
+entry_type:
+- game-world
+- web-app
+url: https://coo.mx/
+summary: Free multiplayer browser open-world game by Yegor Sak turning ~630 km² of Toronto into a playable
+  3D city where players fly as robotic spy pigeons or hijack vehicles, boats, aircraft, and TTC transit
+  amid real-time traffic, weather, and flights.
+coverage:
+  scope: city-of-toronto
+  area_notes: Full City of Toronto including Scarborough Bluffs, Beaches, High Park, Yorkdale, Pearson,
+    Billy Bishop, Union Station, and Islands.
+access: free-open
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Yegor Sak
+year_published: 2026
+last_updated: '2026-12-26'
+related_urls:
+- label: CBC News Profile (Nov 2026)
+  url: https://www.cbc.ca/news/canada/toronto/grand-theft-auto-inspired-video-game-set-in-toronto-9.7427072
+- label: City of Toronto 3D Massing Gallery
+  url: https://open.toronto.ca/dataset/3d-massing/
+tech_stack:
+- WebGL
+- JavaScript
+data_sources:
+- City of Toronto 3D Massing
+- Real-time traffic, weather, and flight feeds
+key_metrics: 400,000+ landmarks/buildings reported by CBC; 307 mapped TTC subway entrances, 19 marinas,
+  66 cemeteries, 886 places of worship.
+tags:
+- browser-game
+- open-world
+- webgl
+- real-time
+- ttc
+- go-transit
+notes: Requires WebGL; heavy initial download/compile (~23+ MB streamed). Creator disclosed building the
+  initial version in 7 days with concurrent AI workstreams.

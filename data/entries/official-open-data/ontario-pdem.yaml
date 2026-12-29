@@ -1,0 +1,43 @@
+id: ontario-pdem
+name: Ontario Provincial Digital Elevation Model (PDEM)
+category: official-open-data
+entry_type:
+- dataset
+- api-tiles
+url: https://geohub.lio.gov.on.ca/maps/mnrf::provincial-digital-elevation-model-pdem/about
+summary: Seamless province-wide general-purpose ground elevation DEM compiled from best-available Ontario
+  sources, offered in North and South packages for both CGVD28 and CGVD2013 vertical datums plus an
+  ArcGIS ImageServer web service.
+coverage:
+  scope: ontario-provincial
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Government of Ontario — MNRF / Geospatial Ontario
+year_published: 2019
+last_updated: '2023-10-03'
+related_urls:
+- label: ArcGIS ImageServer Endpoint
+  url: https://ws.geoservices.lrc.gov.on.ca/arcgis5/rest/services/Elevation/Ontario_Provincial_DEM/ImageServer
+- label: Ontario Elevation Mapping Program Hub
+  url: https://geohub.lio.gov.on.ca/pages/ontario-elevation-mapping-program
+license: Open Government Licence – Ontario
+formats:
+- Raster
+- ArcGIS ImageServer
+tags:
+- pdem
+- dem
+- elevation
+- terrain
+- ontario
+notes: Designed as a seamless general-purpose ground model rather than hydrologically conditioned; use
+  Ontario LiDAR DTM for highest-resolution Toronto terrain where available.

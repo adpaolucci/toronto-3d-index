@@ -1,0 +1,50 @@
+id: geofabrik-osm-ontario
+name: Geofabrik OpenStreetMap Ontario Extract
+category: official-open-data
+entry_type:
+- dataset
+url: https://download.geofabrik.de/north-america/canada/ontario/index.html
+summary: Daily-updated bulk OpenStreetMap extracts for Ontario (PBF, Shapefile, and GeoPackage), serving
+  as the standard open backbone for Toronto 3D building extrusions, Simple 3D Buildings rendering,
+  transit networks, and SUMO/Blender imports.
+coverage:
+  scope: ontario-provincial
+  area_notes: Full province of Ontario including Toronto (listed as a Simple 3D Buildings demo area on
+    the OSM Wiki).
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Geofabrik GmbH
+- OpenStreetMap Contributors
+last_updated: '2026-12-27'
+related_urls:
+- label: OSM Wiki — Simple 3D Buildings
+  url: https://wiki.openstreetmap.org/wiki/Simple_3D_Buildings
+- label: OSM Wiki — Simple 3D Buildings Demo Areas (Toronto)
+  url: https://wiki.openstreetmap.org/wiki/Simple_3D_Buildings/Demo_areas
+license: ODbL 1.0
+formats:
+- OSM PBF
+- SHP
+- GPKG
+- GeoJSON
+- KML
+key_metrics: ontario-latest.osm.pbf 975 MB; ontario-latest-free.shp.zip 1.9 GB; ontario-latest-free.gpkg.zip
+  2.0 GB (daily builds).
+tags:
+- openstreetmap
+- osm
+- ontario
+- simple-3d-buildings
+- backbone-data
+- pbf
+notes: Extracts omit usernames, user IDs, and changeset IDs for EU data-protection compliance; historical
+  archives span back to 2014.

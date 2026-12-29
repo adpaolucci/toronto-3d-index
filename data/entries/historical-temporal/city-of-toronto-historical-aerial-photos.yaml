@@ -1,0 +1,35 @@
+id: city-of-toronto-historical-aerial-photos
+name: City of Toronto Archives — Historical Aerial Photographs (1947–1992)
+category: historical-temporal
+entry_type:
+- dataset
+url: https://www.toronto.ca/city-government/accountability-operations-customer-service/access-city-information-or-records/city-of-toronto-archives/whats-online/maps/aerial-photographs/
+summary: Online index and browseable archive of aircraft aerial photographs documenting Toronto's changing urban landscape, rivers, ravines, buildings, and shoreline across 28 survey years from 1947 to 1992.
+coverage:
+  scope: city-of-toronto
+  area_notes: Metro/City of Toronto extent across survey years 1947–1992.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: City of Toronto Archives Aerial Photographs portal fetched directly (modified June 10, 2025).
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- City of Toronto Archives
+last_updated: '2025-06-10'
+related_urls:
+- label: Aerial Photographs of Valley Lands (1937–1942)
+  url: https://www.toronto.ca/city-government/accountability-operations-customer-service/access-city-information-or-records/city-of-toronto-archives/whats-online/maps/aerial-photographs-of-valley-lands/
+key_metrics: 28 survey years indexed online (1947–1992).
+tags:
+- aerial-imagery
+- historical-maps
+- archive
+- shoreline
+- urban-growth
+notes: Online viewing is free (desktop recommended); high-resolution print/plate copies must be purchased individually. Widely used as reference imagery for historical 3D Toronto reconstructions (e.g., DataShark, Toronto Through Time).

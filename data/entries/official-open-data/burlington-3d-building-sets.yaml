@@ -1,0 +1,46 @@
+id: burlington-3d-building-sets
+name: City of Burlington Downtown 3D Building Sets (2015 & 2020)
+category: official-open-data
+entry_type:
+- dataset
+- mesh-model
+url: https://navburl-burlington.opendata.arcgis.com/pages/data
+summary: "Municipal 3D building datasets for Burlington's downtown growth area (Halton Region, western GTHA): photo-textured 2015 models from oblique aerial imagery (COLLADA and FGDB Multipatch) and untextured 2020 CityEngine/Pictometry/developer models (AutoCAD and FGDB)."
+coverage:
+  scope: gta-gtha
+  area_notes: Burlington downtown growth area and surrounding residential zone (western GTHA).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- City of Burlington
+year_published: 2015-2020
+last_updated: '2020-10-02'
+related_urls:
+- label: 2015 COLLADA & FGDB Downloads
+  url: https://opendata.burlington.ca/3D/2015/
+- label: 2020 AutoCAD Downloads
+  url: https://opendata.burlington.ca/3D/2020/
+formats:
+- COLLADA
+- FGDB
+- Multipatch
+- DWG
+key_metrics: 2015 COLLADA ZIP 82.8 MB, FGDB ZIP 37.1 MB; 2020 AutoCAD 2013/2018 ZIPs ~62.4–62.5 MB each.
+tags:
+- burlington
+- halton
+- gtha
+- 3d-buildings
+- collada
+- multipatch
+- cad
+notes: Subject to City of Burlington Open Data Terms of Use (termsofuse.pdf in download directories).
+  Both 2015 and 2020 datasets are large and recommended to be subsetted by area of interest.

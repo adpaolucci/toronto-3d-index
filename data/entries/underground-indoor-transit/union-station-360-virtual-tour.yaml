@@ -1,0 +1,33 @@
+id: union-station-360-virtual-tour
+name: A 360° Tour of Union Station (Destination Toronto)
+category: underground-indoor-transit
+entry_type:
+- video-timelapse
+url: https://www.youtube.com/watch?v=nFECMz2NLPQ
+summary: Interactive 360° spherical video virtual tour inside Toronto's Union Station produced by Tourism Toronto (now Destination Toronto), letting viewers pan around Canada's busiest multi-modal transit hub on Front Street West.
+coverage:
+  scope: landmark-site
+  area_notes: Union Station interior, 55/65 Front St W, downtown Toronto.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: YouTube video page fetched directly confirming @DestinationToronto channel, July 10, 2017 date, and ~11K views.
+provenance:
+  discovered_via: youtube
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Destination Toronto (formerly Tourism Toronto)
+year_published: 2017
+last_updated: '2017-07-10'
+key_metrics: ~11K views observed Dec 2026.
+tags:
+- union-station
+- 360-panorama
+- virtual-tour
+- youtube
+- transit
+notes: Pre-dates completion of parts of the Union Station revitalization (Bay Concourse, expanded food courts, and CIBC Square skywalk).

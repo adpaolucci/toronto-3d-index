@@ -6,29 +6,36 @@ entry_type:
 - point-cloud
 url: https://open.toronto.ca/dataset/topographic-mapping-physical-location-of-trees/
 summary: City of Toronto point layer of physical tree locations automatically extracted from aerial LiDAR
-  using custom open-source workflows, useful for 3D urban forestry and canopy visualization.
+  using custom open-source workflows, supporting 3D urban forestry and canopy visualization.
 coverage:
   scope: city-of-toronto
 access: free-open
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
 provenance:
   discovered_via: open-data-portal
   added_by: antigravity-agent
   added_date: '2026-12-28'
 creators:
-- City of Toronto
+- City of Toronto — Information & Technology
 year_published: 2019
+last_updated: '2026-08-07'
 license: Open Government Licence – Toronto
+formats:
+- SHP
+- XLS
 data_sources:
 - City of Toronto aerial LiDAR
+- High-resolution aerial photography
+key_metrics: Tree Point Shapefile 60.9 MB; refreshed quarterly.
 tags:
 - trees
 - urban-canopy
 - lidar
 - topography
-notes: Automated LiDAR extraction may omit trees close to tall buildings or in deep urban shadow; for
-  visualization and analysis rather than legal surveys.
+notes: Automated extraction may omit trees close to tall buildings or in deep shadow; intended for analysis
+  and visualization rather than legal surveys. Portal header text displays the same 'Retired' label quirk
+  seen across active open.toronto.ca datasets in Dec 2026.

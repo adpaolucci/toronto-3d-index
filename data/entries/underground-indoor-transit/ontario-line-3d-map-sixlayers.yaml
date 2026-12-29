@@ -1,0 +1,37 @@
+id: ontario-line-3d-map-sixlayers
+name: Geographically Accurate 3D Map of Toronto's Ontario Line (Six Layers)
+category: underground-indoor-transit
+entry_type:
+- video-timelapse
+url: https://www.youtube.com/watch?v=Q84ZRC-RSGc
+summary: Blender 3D animated visualization by Six Layers tracing Toronto's upcoming Ontario Line subway alignment and station stops over satellite imagery while retaining TTC-style graphic design.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: Ontario Line corridor from Exhibition Place through downtown Toronto to Don Mills/Eglinton.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: YouTube video page fetched directly confirming creator (@SixLayers), Blender workflow, May 29, 2025 publish date, and ~35K views.
+provenance:
+  discovered_via: youtube
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Six Layers (@SixLayers)
+year_published: 2025
+last_updated: '2025-05-29'
+tech_stack:
+- Blender
+- Adobe Premiere Pro
+key_metrics: ~35K views and 373 likes observed Dec 2026.
+tags:
+- ontario-line
+- ttc
+- subway
+- blender
+- youtube
+- 3d-map
+notes: Creator notes alignments were traced over satellite imagery with slight grid smoothing for visual clarity.

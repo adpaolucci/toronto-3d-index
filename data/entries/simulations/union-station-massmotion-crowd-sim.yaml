@@ -1,0 +1,45 @@
+id: union-station-massmotion-crowd-sim
+name: Union Station Pedestrian Crowd Microsimulation (MassMotion, 2016)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://www.worldtransitresearch.info/research/6234/
+summary: High-fidelity 3D agent-based pedestrian microsimulation models of Toronto's Union Station built
+  in Oasys MassMotion to plan station revitalization, calibrated with passenger counts and transit surveys
+  and stress-tested against 2031 transit demand projections.
+coverage:
+  scope: landmark-site
+  area_notes: Union Station intermodal transit hub, downtown Toronto.
+access: academic-request
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+  notes: Verified full abstract and citation (Transportation Research Record 2540:20–29, 2016) via World
+    Transit Research snippet and confirmed HTTP 200.
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Gregory Hoy
+- Erin Morrow
+- Amer Shalaby
+- Arup Canada
+- University of Toronto
+year_published: 2016
+tech_stack:
+- Oasys MassMotion
+key_metrics: 2031 demand stress tests found a 10% inbound passenger surge above projections triggers
+  severe congestion in constrained station sections.
+tags:
+- crowd-simulation
+- pedestrian
+- union-station
+- transit
+- massmotion
+- academic
+notes: Evaluated both during-construction and post-revitalization layouts at Canada's busiest transit
+  facility.

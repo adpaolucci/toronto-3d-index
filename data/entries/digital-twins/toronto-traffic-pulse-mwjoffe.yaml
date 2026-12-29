@@ -27,6 +27,15 @@ year_published: 2026
 last_updated: '2026-12-23'
 license: MIT
 open_source: true
+tech_stack:
+- TypeScript
+- React
+- Vite
+- deck.gl
+- MapLibre GL
+- PMTiles
+- Express
+- SQLite
 data_sources:
 - City of Toronto Traffic Cameras
 - City of Toronto 3D building data

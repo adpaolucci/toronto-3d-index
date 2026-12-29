@@ -5,28 +5,41 @@ entry_type:
 - research-paper
 - digital-twin
 url: https://resources.esri.ca/customer-stories/icity-3d-geovisualization-for-toronto-s-digital-future
-summary: University of Toronto iCity initiative creating high-quality 3D geodesign representations of
-  the Waterfront Toronto region to evaluate complete street rulesets, transit scenarios, utilities, and
-  urban form.
+summary: Five-year ($4.9M) University of Toronto iCity initiative creating LOD 1–2 procedural 3D
+  geodesign representations of the Waterfront Toronto region (incl. Gardiner Expressway piers, Billy
+  Bishop tunnel, and Queens Quay West) to evaluate complete streets, transit scenarios, and shadows.
 coverage:
   scope: waterfront-portlands
 access: academic-request
 status: static-snapshot
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
+  notes: Upgraded to fetched-page after reading full Esri Canada customer story (published Nov 1, 2017).
 provenance:
   discovered_via: academic
   added_by: antigravity-agent
   added_date: '2026-12-28'
 creators:
-- University of Toronto (iCity)
+- University of Toronto (iCity / UTTRI, Dr. Eric J. Miller)
+- OCAD University
+- University of Waterloo
+- Waterfront Toronto
 - Esri Canada
 year_published: 2017
+last_updated: '2017-11-01'
 tech_stack:
 - Esri CityEngine
+- ArcGIS Pro
 - ArcGIS 3D
+- Complete Street Ruleset
+data_sources:
+- City of Toronto 3D Massing
+- City of Toronto Open Data
+- Esri Canada Community Map of Canada
+- Esri Living Atlas of the World
+key_metrics: $4.9M five-year research initiative; LOD 1–2 procedural Waterfront Toronto model.
 tags:
 - waterfront
 - geodesign

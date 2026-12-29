@@ -1,0 +1,42 @@
+id: city-of-toronto-path-official-map
+name: City of Toronto Official PATH Network Map
+category: underground-indoor-transit
+entry_type:
+- dataset
+- platform
+url: https://www.toronto.ca/explore-enjoy/visitor-toronto/path-torontos-downtown-pedestrian-walkway/
+summary: Authoritative City of Toronto reference and downloadable full-network map for downtown Toronto's multi-level underground PATH pedestrian walkway (30+ km, 75+ connected buildings, 6 subway stations), showing connector/branch routes, skywalks, and accessible level-change routes.
+coverage:
+  scope: downtown-core
+  area_notes: Waterfront/Scotiabank Arena north to Downtown Yonge/Atrium, Financial District, and Entertainment District.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: City of Toronto PATH portal fetched directly; Jan 2026 PDF URL observed verbatim in search results.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- City of Toronto
+- Toronto Financial District BIA
+- Steer Davies Gleave (2016–2018 wayfinding redesign)
+last_updated: '2025-01-21'
+related_urls:
+- label: PATH Online Map Full Network PDF (Jan 2026)
+  url: https://www.toronto.ca/wp-content/uploads/2024/01/94dd-PATH-Basemap-2023-12-FINAL.pdf
+- label: Legacy PATH Map PDF (Feb 2021)
+  url: https://www.toronto.ca/wp-content/uploads/2021/03/8d9e-path-map-feb-2021.pdf
+formats:
+- PDF
+key_metrics: 30+ km of walkways; 75+ connected buildings; ~35 corporate owners; 1,200 shops/services (3.7M sq ft retail); 200,000+ business-day commuters; 6 subway stations.
+tags:
+- path
+- underground
+- official
+- accessibility
+- wayfinding
+notes: Static PDF basemap rather than GIS/SHP vector data; no machine-readable 3D CAD/IMDF open-data layer was published by the City as of Dec 2026. Note the portal flags lack of a full text alternative for map content.

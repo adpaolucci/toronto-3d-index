@@ -1,0 +1,36 @@
+id: msfs-flytampa-cyyz-pearson
+name: FlyTampa CYYZ Toronto Pearson International (MSFS 2020/2024)
+category: games-virtual-worlds
+entry_type:
+- flight-sim
+url: https://orbxdirect.com/product/flytampa-cyyz-msfs2024
+summary: Commercial high-fidelity Microsoft Flight Simulator 2020 and 2024 native scenery of Toronto Pearson
+  International Airport (CYYZ), featuring terminal interior models, PBR textures, dynamic lighting, and
+  3D terrain tunnels/bridges.
+coverage:
+  scope: landmark-site
+  area_notes: Toronto Pearson International Airport (CYYZ, Mississauga/Etobicoke border).
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- FlyTampa
+related_urls:
+- label: Orbx MSFS 2020 Edition
+  url: https://orbxdirect.com/product/flytampa-cyyz-msfs
+key_metrics: 'MSFS 2024 native: 1.48 GB download (3.09 GB installed); AUD $24.99 list price on Orbx (free
+  upgrade for MSFS 2020 owners).'
+tags:
+- msfs
+- flight-sim
+- cyyz
+- pearson-airport
+- commercial
+notes: Represents 2021–22 airport layout. Installed via Orbx Central (Windows) or simMarket.

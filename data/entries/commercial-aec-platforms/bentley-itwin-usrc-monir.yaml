@@ -1,0 +1,57 @@
+id: bentley-itwin-usrc-monir
+name: Monir Precision Monitoring — 31 Parliament St / USRC iTwin Digital Twin
+category: commercial-aec-platforms
+entry_type:
+- digital-twin
+url: https://www.bentley.com/en/user-stories/rail-corridor-iot-monitoring-digital-twin/
+summary: Real-time IoT geotechnical digital twin piloted by Monir Precision Monitoring
+  using Bentley iTwin IoT, iTwin Capture, and OpenGround to monitor excavation shoring
+  and rail displacement along Toronto's Union Station Rail Corridor during 31 Parliament
+  Street construction in the Distillery District.
+coverage:
+  scope: landmark-site
+  area_notes: 31 Parliament Street (Distillery District) adjacent to the 6.4 km Union
+    Station Rail Corridor (USRC).
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Bentley Systems user story (Apr 2026) and TAC sponsor spotlight
+    (Dec 2025).
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Monir Precision Monitoring
+- Bentley Systems
+year_published: 2025
+last_updated: '2026-04-17'
+related_urls:
+- label: TAC Article — Protecting Toronto's Busiest Rail Corridor
+  url: https://www.tac-atc.ca/en/whats-happening/news/torontos-busiest-rail-corridor/
+- label: Bentley Case Study PDF
+  url: https://www.bentley.com/globalassets/content/cs-monir-precision-toronto-ltr-en-lr.pdf
+- label: Geo Week News Coverage (Jan 2025)
+  url: https://www.geoweeknews.com/articles/monir-precision-monitoring-leverages-digital-twins-for-toronto-urban-development-project/
+tech_stack:
+- Bentley iTwin IoT
+- Bentley iTwin Capture
+- OpenGround
+- Automated Total Stations
+key_metrics: 41-storey site next to 14 rails / 300,000 daily USRC commuters; reported
+  +40% efficiency, ~3,000 hrs saved (~60%), 6-month timeline reduction, USD $1M scope
+  savings.
+tags:
+- distillery-district
+- union-station
+- rail-corridor
+- iot
+- bentley
+- itwin
+- geotechnical
+notes: Integrates automated monitoring prisms, drone timelapse reality meshes, and
+  subsurface borehole logs migrated from sensemetrics. Proof-of-concept metrics are
+  vendor/contractor-reported.

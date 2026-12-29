@@ -1,0 +1,45 @@
+id: tmu-king-street-soundplan-facade-noise
+name: King Street Pilot 3D Facade Noise Model (SoundPLAN)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://spatial.blog.torontomu.ca/2019/09/03/creating-and-noise-model-and-a-facade-noise-map-of-the-king-street-area-pilot-using-soundplan/
+summary: Ryerson / TMU Master of Spatial Analysis 3D acoustic propagation study modelling road-traffic
+  noise directly onto multi-storey building facades along Toronto's King Street pilot corridor in SoundPLAN,
+  computing receptor points every 2 m on every floor above a digital ground model.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: Downtown Toronto King Street Transit Pilot corridor (sub-area calculation box).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Read full TMU Spatial Analysis blog post detailing inputs, DGM construction, facade point spacing,
+    and compute runtime.
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Cody Connor
+- Toronto Metropolitan University — Master of Spatial Analysis
+year_published: 2019
+last_updated: '2019-09-03'
+tech_stack:
+- SoundPLAN
+data_sources:
+- Toronto Public Health / U of T / Ryerson traffic counts
+- Building and road shapefiles
+key_metrics: 3D facade receptors every 2 m per floor; >16 hours calculation time for the sub-area box.
+tags:
+- noise
+- acoustics
+- soundplan
+- facade-map
+- king-street
+- academic
+notes: SA8905 Fall 2018 geovisualization course project; published Sept 2019. Uses simplified <60 km/h
+  urban road attributes without highway tire-pavement acoustics.

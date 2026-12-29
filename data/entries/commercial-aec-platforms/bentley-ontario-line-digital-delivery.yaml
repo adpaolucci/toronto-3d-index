@@ -1,0 +1,60 @@
+id: bentley-ontario-line-digital-delivery
+name: Ontario Line Digital Delivery & iTwin (Bentley / Mott MacDonald & HDR)
+category: commercial-aec-platforms
+entry_type:
+- digital-twin
+- platform
+url: https://www.tac-atc.ca/en/whats-happening/news/sponsor-spotlight-2024-25-bentley/
+summary: Connected data environment and 4D/5D digital delivery platform built on Bentley
+  ProjectWise, iTwin, SYNCHRO, and LumenRT for Toronto's 15.6 km, 15-station Ontario
+  Line subway program. Winner of the 2024 Bentley Going Digital Award for Enterprise
+  Engineering.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: 15.6 km Ontario Line alignment across downtown and east Toronto (Exhibition/Ontario
+    Place to Ontario Science Centre).
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Transportation Association of Canada Jan 2025 sponsor spotlight,
+    HDR portfolio page, and Oct 2024 Going Digital Awards coverage.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Mott MacDonald
+- HDR
+- Stantec
+- Systra
+- Comtech
+- Bentley Systems
+year_published: 2024
+last_updated: '2025-01-17'
+related_urls:
+- label: HDR Ontario Line Subway Portfolio
+  url: https://www.hdrinc.com/ca/portfolio/ontario-line-subway
+- label: Construction Briefing — 2024 Going Digital Awards
+  url: https://www.constructionbriefing.com/news/bentley-systems-reveals-one-dozen-winners-during-2024-going-digital-awards/8039662.article
+- label: Bentley 2024 Going Digital Awards Release
+  url: https://investors.bentley.com/news-releases/news-release-details/bentley-systems-announces-winners-2024-going-digital-awards/
+tech_stack:
+- Bentley ProjectWise
+- Bentley iTwin
+- SYNCHRO 4D
+- Bentley LumenRT
+key_metrics: 15.6 km track, 15 stations, 28 contracts, 19,000+ deliverables; reported
+  50% faster file access and 60% more efficient constructability/scheduling meetings.
+tags:
+- ontario-line
+- transit
+- bentley
+- itwin
+- 4d-bim
+- digital-twin
+notes: Technical advisory joint venture for Metrolinx and Infrastructure Ontario.
+  Source article on TAC is sponsor-supplied by Bentley Systems; reported efficiency
+  gains are project-team figures rather than independent audits.

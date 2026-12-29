@@ -1,0 +1,43 @@
+id: thingiverse-toronto-islands-lidar
+name: Toronto Islands — LiDAR-Derived 3D Topography (Thingiverse)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://www.thingiverse.com/thing:5342049
+summary: Public-domain (CC0) 3D-printable topographic STL of the Toronto Islands generated from LAZ aerial
+  LiDAR data using Equator Studios' terrain-to-STL workflow.
+coverage:
+  scope: waterfront-portlands
+  area_notes: Toronto Islands.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- drkow
+- Equator Studios (tooling)
+year_published: 2022
+last_updated: '2022-04-05'
+related_urls:
+- label: Equator Studios LiDAR-to-STL Tutorial
+  url: https://equatorstudios.com/how-to-make-3d-printed-topographic-maps-and-terrains/
+license: CC0
+formats:
+- STL
+data_sources:
+- LAZ aerial LiDAR via Equator Studios
+key_metrics: 1 STL file (Toronto_Islands_resized_www.equatorstudios.com.stl).
+tags:
+- 3d-print
+- thingiverse
+- toronto-islands
+- lidar
+- topography
+- cc0

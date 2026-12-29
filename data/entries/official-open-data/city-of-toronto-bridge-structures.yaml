@@ -1,0 +1,39 @@
+id: city-of-toronto-bridge-structures
+name: City of Toronto Bridge Structures
+category: official-open-data
+entry_type:
+- dataset
+url: https://open.toronto.ca/dataset/bridge-structure/
+summary: City of Toronto GIS inventory of bridges and culverts (≥3 m span/opening) and the elevated F.G.
+  Gardiner Expressway, covering structures managed by the City, MTO, TTC, Metrolinx, CNR, CPR, and
+  private owners.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- City of Toronto — Engineering & Construction Services
+last_updated: '2026-12-01'
+license: Open Government Licence – Toronto
+formats:
+- GeoJSON
+- CSV
+- GeoPackage
+- SHP
+key_metrics: 1.3 MB download package (WGS84 and MTM10); updated annually after biennial inspection cycles.
+tags:
+- bridges
+- gardiner
+- infrastructure
+- municipal
+- open-data
+notes: Portal header displays the same 'Retired' label quirk seen across active open.toronto.ca datasets
+  in Dec 2026. Non-City owner inspection data is provided as submitted without City verification.

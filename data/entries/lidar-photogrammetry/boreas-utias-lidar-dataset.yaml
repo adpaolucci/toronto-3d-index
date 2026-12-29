@@ -1,0 +1,51 @@
+id: boreas-utias-lidar-dataset
+name: Boreas & Boreas-RT Autonomous Driving LiDAR Datasets (UTIAS)
+category: lidar-photogrammetry
+entry_type:
+- dataset
+- point-cloud
+- research-paper
+- source-code
+url: https://www.boreas.utias.utoronto.ca/
+repo_url: https://github.com/utiasASRL/pyboreas
+summary: Multi-season and multi-route autonomous driving datasets from the University of Toronto Institute
+  for Aerospace Studies (ASRL), combining 128-beam Velodyne Alpha-Prime LiDAR, FMCW Doppler LiDAR
+  (Boreas-RT), scanning radar, cameras, and cm-level GNSS/INS along routes in Toronto and beyond.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: Repeated route near the University of Toronto / GTA (Boreas) plus 9 challenging road routes
+    totalling 643 km (Boreas-RT, 2026).
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- University of Toronto Institute for Aerospace Studies — ASRL
+year_published: 2022-2026
+last_updated: '2026-12-19'
+related_urls:
+- label: Boreas-RT arXiv Preprint (2602.16870)
+  url: https://arxiv.org/abs/2602.16870
+- label: Hugging Face — Voxel51/boreas-multimodal
+  url: https://huggingface.co/datasets/Voxel51/boreas-multimodal
+license: BSD-3-Clause (pyboreas devkit)
+open_source: true
+tech_stack:
+- Python
+key_metrics: Boreas >350 km multi-season driving; Boreas-RT 60 sequences / 643 km across 9 routes;
+  pyboreas has 128 GitHub stars as of Dec 2026.
+tags:
+- autonomous-driving
+- mobile-lidar
+- point-cloud
+- uoft
+- utias
+- benchmark
+notes: License badge applies to the pyboreas devkit repository; check dataset terms on the Boreas portal
+  before redistribution.

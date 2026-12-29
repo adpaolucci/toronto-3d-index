@@ -18,6 +18,8 @@ last_verified: '2026-12-28'
 verification:
   method: fetched-page
   confidence: high
+  notes: Re-fetched portal page on 2026-12-28 and compared header markup against 10 other active open.toronto.ca
+    datasets; all displayed 'Retired' in extracted header text despite active refreshes.
 provenance:
   discovered_via: open-data-portal
   added_by: antigravity-agent
@@ -26,13 +28,20 @@ creators:
 - City of Toronto — City Planning
 year_published: 2015-2026
 last_updated: '2026-12-09'
+related_urls:
+- label: 3D Views of the Proposal in Context (City Planning PDF)
+  url: https://www.toronto.ca/wp-content/uploads/2024/11/9840-CityPlanning-3D-Views-of-the-Proposal-in-Context-Report-Graphics-Resources-2024.pdf
+- label: Application Support Material Terms of Reference
+  url: https://www.toronto.ca/city-government/planning-development/application-forms-fees/building-toronto-together-a-development-guide/application-support-material-terms-of-reference/
+- label: Open Data Portal Retirement Guidance
+  url: https://open.toronto.ca/docs/staff-guidance/step-5-retiring-or-removing-open-data/
 license: Open Government Licence – Toronto
 formats:
 - SHP
 - Multipatch
 - SKP
 - DWG
-key_metrics: Annual archives 2016–2026; 2026 Multipatch ZIP 253.9 MB, Shapefile ZIP 166.2 MB.
+key_metrics: Annual archives 2016–2026 (no 2024 ZIP listed); 2026 Multipatch ZIP 253.9 MB, Shapefile ZIP 166.2 MB; Tile Locator PDF 17.3 MB.
 tags:
 - buildings
 - massing
@@ -40,6 +49,7 @@ tags:
 - open-data
 - cad
 - sketchup
-notes: The portal header displayed a 'Retired' badge as of December 2026 despite hosting a Dec 9, 2026
-  refresh — contributors should monitor whether City Planning is migrating this dataset to a replacement
-  URL. Not for legal/survey use.
+notes: Extracted text on open.toronto.ca showed a 'Retired' label next to the title across every active
+  dataset inspected in Dec 2026 (including daily-refreshed Development Applications and Property Boundaries),
+  indicating a portal UI/hidden-badge rendering quirk rather than retirement of 3D Massing. Not for legal
+  or survey use.

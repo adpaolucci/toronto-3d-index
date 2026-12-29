@@ -1,0 +1,55 @@
+id: canada-noise-map-toronto
+name: Canada Noise Map (Interactive Toronto Transportation Noise Demo)
+category: simulations
+entry_type:
+- web-app
+- simulation
+- source-code
+url: https://khayoon.github.io/canada-noise-map/
+repo_url: https://github.com/Khayoon/canada-noise-map
+summary: Open-source interactive browser map estimating daytime (LAeq,16h) and nighttime (LAeq,8h) outdoor
+  transportation noise on a ~15 m grid for eight Canadian cities including Toronto, propagating road,
+  rail, aircraft, and site sources with a simplified CNOSSOS-EU formulation.
+coverage:
+  scope: global-with-toronto
+  area_notes: Covers Toronto plus Montréal, Vancouver, Ottawa, Calgary, Kitchener–Waterloo, Halifax,
+    and Victoria.
+access: free-open
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched live web app HTML/methodology via google:browse and curl (HTTP 200), and verified GitHub
+    repository metadata (GPL-3.0, pushed Nov 30, 2026).
+provenance:
+  discovered_via: web-search
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Khayoon
+year_published: 2026
+last_updated: '2026-11-30'
+license: GPL-3.0
+open_source: true
+tech_stack:
+- MapLibre GL JS
+- PMTiles
+- OpenFreeMap
+- Photon
+formats:
+- PMTiles
+data_sources:
+- OpenStreetMap (BBBike extracts)
+key_metrics: ~15 m grid resolution; LAeq,16h (07:00–23:00) and LAeq,8h (23:00–07:00); 8 Canadian cities;
+  0 GitHub stars as of Dec 2026.
+tags:
+- noise
+- acoustics
+- cnossos
+- maplibre
+- pmtiles
+- traffic
+notes: Modelled estimate, not a full CNOSSOS-EU implementation or direct measurement. Buildings, terrain,
+  and noise barriers are NOT modelled individually (shielding uses average attenuation). Also includes
+  a live-traffic region=toronto view link.

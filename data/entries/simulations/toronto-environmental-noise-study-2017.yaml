@@ -1,0 +1,59 @@
+id: toronto-environmental-noise-study-2017
+name: Environmental Noise Study in the City of Toronto (TPH / SoundPLAN)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://www.toronto.ca/wp-content/uploads/2017/11/8f4d-tph-Environmental-Noise-Study-2017.pdf
+summary: Municipal environmental noise study by Ryerson University (Exposcen Lab) and Toronto Public
+  Health combining 227 week-long field measurements at 220 sites with a SoundPLAN road-traffic emission
+  and propagation model and land-use regression (LUR) receptor model to map citywide noise exposure.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched Exposcen Lab publications summary and confirmed HTTP 200 on the TPH PDF and companion
+    reports.
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Tor H. Oiamo
+- Hugh Davies
+- Daniel Rainham
+- Claus Rinner
+- K. Drew
+- K. Sabaliauskas
+- R. Macfarlane
+- Ryerson University (Exposcen Lab)
+- Toronto Public Health
+year_published: 2017
+related_urls:
+- label: Health Impacts of Environmental Noise in Toronto (PDF)
+  url: https://www.toronto.ca/wp-content/uploads/2017/11/8f98-tph-How-Loud-is-Too-Loud-Health-Impacts-Environmental-Noise.pdf
+- label: Noise Action Plan 2019 (PDF)
+  url: https://www.toronto.ca/wp-content/uploads/2019/10/8fb7-Noise-Action-Plan_2019.pdf
+- label: Exposcen Lab Publications
+  url: https://www.exposcen.com/publications
+tech_stack:
+- SoundPLAN
+- GIS
+- Land-Use Regression (LUR)
+formats:
+- PDF
+key_metrics: 227 measurements across 220 sites (Aug 2016–Mar 2017); hybrid SoundPLAN+LUR R² = 0.64
+  (day), 0.71 (night), 0.67 (24-h); 59% of Toronto noise attributed to road traffic.
+tags:
+- noise
+- acoustics
+- soundplan
+- traffic
+- municipal
+- academic
+notes: Companion peer-reviewed paper published in Environmental Pollution 242, 1387–1394 (2018). Basis
+  for Toronto's 2019 Noise Action Plan.

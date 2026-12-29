@@ -1,0 +1,38 @@
+id: downtown-toronto-urban-geowalk-3d
+name: Downtown Toronto — Union Station to the ROM Urban GeoWalk
+category: historical-temporal
+entry_type:
+- web-app
+url: https://storymaps.arcgis.com/stories/a5e8fb0db1b94bc28fb8498dc5d2fd01
+summary: Interactive ArcGIS StoryMaps virtual architectural and geological walking tour by U of T and the Geodiversity Education Foundation covering 8 heritage downtown Toronto buildings (1860–2007), featuring rotatable 3D models, 360° photos, before/after sliders, and audio narration.
+coverage:
+  scope: downtown-core
+  area_notes: Corridor from Union Station via Old Post Office, Birkbeck Building, Old City Hall, Osgoode Hall, Lime Ridge Monument, and Victoria College to the ROM.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: ArcGIS StoryMaps page fetched directly confirming 8 stops, embedded 3D model instructions, 360° photos, and institutional contributors.
+provenance:
+  discovered_via: academic
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Geodiversity Education Foundation
+- University of Toronto (Dept. of Physical and Environmental Sciences)
+- McMaster University (School of Earth, Environment & Society)
+- Canadian Geological Foundation
+tech_stack:
+- ArcGIS StoryMaps
+key_metrics: 8 historic building stops between Union Station (1927) and ROM (founded 1914).
+tags:
+- heritage
+- architecture
+- 3d-model
+- 360-panorama
+- union-station
+- rom
+- utoronto
+notes: Focuses on heritage building stone geology and architecture across Victorian, Beaux-Arts, and modern Crystal additions.

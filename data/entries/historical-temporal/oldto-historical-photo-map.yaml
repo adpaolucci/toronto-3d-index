@@ -1,0 +1,44 @@
+id: oldto-historical-photo-map
+name: OldTO (Revived Historical Photo Map of Toronto)
+category: historical-temporal
+entry_type:
+- web-app
+- source-code
+url: https://www.oldto.org/
+repo_url: https://github.com/sidewalklabs/oldto
+summary: Interactive geocoded historical map of City of Toronto Archives photographs dating back to 1856, originally built by Sidewalk Labs (open-sourced under Apache-2.0) and later revived by Back Lane Studios and expanded by 1RG Labs with 125,000+ digitized images, historic map overlays, and a timeline slider.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: community-report
+  confidence: medium
+  notes: oldto.org was not directly fetchable via browse tool; facts corroborated across Back Lane Studios homepage, blogTO (Nov 2024), and archived sidewalklabs/oldto GitHub API metadata.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Dan Vanderkam / Sidewalk Labs (original)
+- Back Lane Studios & Michael Lenaghan (revival)
+- Andrew Louis / 1RG Labs (expansion)
+year_published: '2018-2026'
+related_urls:
+- label: Back Lane Studios Project Update
+  url: https://backlanestudios.ca/
+- label: blogTO Revival Report (Nov 2024)
+  url: https://www.blogto.com/city/2024/11/oldto-toronto-history-photo-map/
+license: Apache-2.0
+open_source: true
+data_sources:
+- City of Toronto Archives
+key_metrics: 125,000+ digitized images from City of Toronto Archives (per Back Lane Studios); original GitHub repo archived Dec 2022 (30 stars).
+tags:
+- historical-photos
+- timeline
+- archive
+- geocoded
+- sidewalk-labs
+notes: Primarily a 2D geocoded historical photograph and map archive rather than a 3D model, indexed here because it directly feeds temporal/3D historical Toronto reconstructions such as Toronto Through Time.

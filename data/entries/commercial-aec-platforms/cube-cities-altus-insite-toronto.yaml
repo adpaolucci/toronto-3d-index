@@ -1,0 +1,48 @@
+id: cube-cities-altus-insite-toronto
+name: Cube Cities / Altus InSite 3D Office Space Search (Toronto)
+category: commercial-aec-platforms
+entry_type:
+- web-app
+- platform
+url: https://cesium.com/blog/2016/08/03/cube-cities/
+summary: Early commercial real estate CesiumJS 3D web application built by Cube Cities
+  for Altus InSite (migrated from Google Earth API) displaying floor-level available
+  office space across Toronto, Vancouver, Calgary, Montreal, and Ottawa.
+coverage:
+  scope: city-of-toronto
+  area_notes: Covers major downtown office markets in Canada's five largest cities,
+    including Toronto.
+access: archived-offline
+status: archived
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Cesium Aug 2016 blog post and Altus InSite Cube View PDF search
+    snippet.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Cube Cities
+- Altus InSite
+year_published: 2016
+last_updated: '2016-08-03'
+related_urls:
+- label: Altus InSite — About Cube View PDF
+  url: https://www.altusinsite.com/files/docs/About_Cube_View.pdf
+tech_stack:
+- CesiumJS
+- Oracle APEX
+key_metrics: Floor-level office availability coordinates across Toronto, Vancouver,
+  Calgary, Montreal, and Ottawa.
+tags:
+- commercial-real-estate
+- cesium
+- office-space
+- historical
+- archived
+notes: Historical milestone in web-based 3D commercial real estate mapping in Toronto;
+  originally developed on the deprecated Google Earth API before migrating to CesiumJS.
+  Public city links from the 2016 post are archived/historical.

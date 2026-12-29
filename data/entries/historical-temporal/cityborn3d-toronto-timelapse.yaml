@@ -1,0 +1,36 @@
+id: cityborn3d-toronto-timelapse
+name: Toronto | 3D Timelapse (Cityborn3D)
+category: historical-temporal
+entry_type:
+- video-timelapse
+url: https://www.youtube.com/watch?v=gaP2T3EIK2g
+summary: 3D historical evolution timelapse on YouTube animating Toronto from 1793 Town of York through the 1813 Battle of York, Victorian growth, the 1904 Great Fire, Metro era, 1973 tower boom, and 2000s megacity using OpenStreetMap and historical maps.
+coverage:
+  scope: old-toronto
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: YouTube video page fetched directly confirming chapters, data credits, and 7.3K views (published Nov 3, 2026).
+provenance:
+  discovered_via: youtube
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Cityborn3D (@Cityborn3D)
+year_published: 2026
+last_updated: '2026-11-03'
+data_sources:
+- OpenStreetMap
+- Historical maps (per description)
+- Sketchfab CC BY landmark models (CN Tower by gula, Schooner by Tobias.De.Maine)
+key_metrics: ~7.3K views and 66 likes observed Dec 2026; chapters from 1793 to 2000+.
+tags:
+- timelapse
+- youtube
+- history
+- great-fire-1904
+- town-of-york
+notes: Description cautions that building dates are estimated for animation and landmark models are simplified reconstructions.

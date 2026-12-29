@@ -1,0 +1,40 @@
+id: weston-utci-outdoor-comfort-2025
+name: Weston In Gear Planning Study — Outdoor Thermal Comfort Report (UTCI)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://www.toronto.ca/wp-content/uploads/2026/04/8f3b-weston-in-gear-planning-study-thermal-comfort-report.pdf
+summary: City of Toronto and Transsolar microclimate modelling report mapping Universal Thermal Climate
+  Index (UTCI) pedestrian comfort across a 10 m grid (1.5 m height) for the Weston planning study site
+  using future 2050 weather data, integrating air temperature, wind, humidity, and mean radiant temperature.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: Weston planning study site, City of Toronto.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: PDF URL returned HTTP 200 and metadata/text confirmed via search snippets; full PDF body not
+    parsed.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Transsolar Inc.
+- City of Toronto — City Planning
+year_published: 2025
+last_updated: '2025-12-12'
+formats:
+- PDF
+key_metrics: 10 m spatial grid at 1.5 m pedestrian height; future 2050 weather scenario.
+tags:
+- thermal-comfort
+- utci
+- microclimate
+- wind
+- municipal
+notes: Pilot application of Toronto's 2025 Thermal Comfort Guidelines (Revision 1, Dec 12, 2025).

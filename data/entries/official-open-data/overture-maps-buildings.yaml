@@ -1,0 +1,61 @@
+id: overture-maps-buildings
+name: Overture Maps Foundation — Buildings Theme & CLI
+category: official-open-data
+entry_type:
+- dataset
+- source-code
+- api-tiles
+url: https://docs.overturemaps.org/guides/buildings/
+repo_url: https://github.com/OvertureMaps/overturemaps-py
+summary: Monthly global open GeoParquet dataset of conflated building footprints, height/level attributes,
+  and 3D building_part records (combining OpenStreetMap, Esri Community Maps, Microsoft, and Google
+  Open Buildings) with an official Python CLI for Toronto/GTA bbox extraction.
+coverage:
+  scope: global-with-toronto
+  area_notes: Global coverage including Toronto and the GTA; extractable by bounding box via overturemaps-py
+    or S3/Azure GeoParquet.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Overture Maps Foundation
+year_published: 2023-2026
+last_updated: '2026-12-16'
+related_urls:
+- label: Accessing Overture Data Workshop Guide
+  url: https://github.com/OvertureMaps/workshop/blob/main/2-accessing-data.md
+- label: AWS Registry of Open Data (Mapping Tag)
+  url: https://registry.opendata.aws/tag/mapping/
+license: ODbL (dataset); MIT (overturemaps-py CLI)
+open_source: true
+tech_stack:
+- Python
+- GeoParquet
+- Amazon S3
+- Azure Blob Storage
+formats:
+- GeoParquet
+- GeoJSON
+data_sources:
+- OpenStreetMap
+- Esri Community Maps
+- Microsoft ML Building Footprints
+- Google Open Buildings
+key_metrics: Monthly cadence (Dec 16, 2026 release observed); overturemaps-py has 287 GitHub stars as
+  of Dec 2026.
+tags:
+- overture-maps
+- buildings
+- geoparquet
+- gers
+- osm
+- global
+notes: building_part features originate exclusively from OpenStreetMap. Conflation prioritizes OSM
+  over ML-derived roofprints, which carry lower geometric precision in unmapped areas.

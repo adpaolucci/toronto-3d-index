@@ -1,0 +1,38 @@
+id: makerworld-rogers-centre-cn-tower
+name: Rogers Centre with CN Tower (MakerWorld)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://makerworld.com/en/models/2275130-rogers-centre-with-cn-tower-toronto-blue-jays
+summary: Compact 3D-printable display model offering both Rogers Centre alone and paired with the CN Tower,
+  complete with Bambu Studio print profiles including an A1 Mini split-tower variant.
+coverage:
+  scope: landmark-site
+  area_notes: Rogers Centre & CN Tower pairing.
+access: free-account
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Cosmo3D
+year_published: 2026
+last_updated: '2026-01-20'
+license: MakerWorld Exclusive License
+formats:
+- 3MF
+key_metrics: 2 print profiles (standard & A1 Mini split CN Tower); 38 ratings as of Dec 2026.
+tags:
+- 3d-print
+- makerworld
+- rogers-centre
+- cn-tower
+- skydome
+notes: MakerWorld Exclusive License restricts re-uploading/remixing outside MakerWorld terms; reviewers
+  note the domed roof silhouette is stylized.

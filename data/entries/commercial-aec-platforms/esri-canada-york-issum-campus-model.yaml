@@ -1,0 +1,62 @@
+id: esri-canada-york-issum-campus-model
+name: York University Keele Campus 3D Digital Twin (Esri Canada / ISSUM)
+category: commercial-aec-platforms
+entry_type:
+- digital-twin
+- web-app
+- simulation
+url: https://storymaps.arcgis.com/stories/b694f3ae65b346e79437cc542fa7159d
+summary: Multi-year 3D campus digital twin of York University's Keele Campus in north
+  Toronto developed by Esri Canada and York researchers (with industry and academic
+  partners) under the ORF-RE ISSUM initiative, combining Revit BIMs, SketchUp/Blender
+  shells, LiDAR trees, ArcGIS Indoors routing, Unity, and Unreal Engine.
+coverage:
+  scope: landmark-site
+  area_notes: York University Keele Campus, North York, Toronto.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified full timeline, model counts, and partners directly from the Nov
+    2024 ArcGIS StoryMap.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Esri Canada Education and Research Group
+- York University (ISSUM Project)
+- University of Waterloo
+year_published: 2024
+last_updated: '2024-11-13'
+tech_stack:
+- ArcGIS Pro
+- ArcGIS CityEngine
+- ArcGIS Indoors
+- ArcGIS Online
+- Autodesk Revit
+- SketchUp
+- Blender
+- Unity
+- Unreal Engine
+data_sources:
+- City of Toronto Open Data (3D massing & road centrelines)
+- Esri Canada Community Map of Canada
+- York CPDC Master CAD & BIM files
+- 2018 LiDAR
+key_metrics: 12 Revit BIM buildings (LOD 5 interiors), 29 SketchUp + 32 Blender exteriors,
+  75 building CAD floor plans, 5,079 LiDAR-matched trees across 54 genera.
+tags:
+- york-university
+- campus-model
+- esri
+- cityengine
+- revit
+- unity
+- unreal-engine
+- digital-twin
+notes: Industry partners included Trans-Plan, Mircom, Teledyne-Optech, Fugro Roadware,
+  and Exascale Solutions alongside Ontario MTO. Web scene omits trees and BIM interiors
+  for performance.

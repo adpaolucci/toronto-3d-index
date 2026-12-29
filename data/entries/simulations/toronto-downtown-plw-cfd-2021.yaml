@@ -1,0 +1,57 @@
+id: toronto-downtown-plw-cfd-2021
+name: Run-Time and Statistical Pedestrian Level Wind Map for Downtown Toronto
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2021.603836/full
+summary: Peer-reviewed Frontiers in Built Environment study splitting downtown Toronto (~10 km²) into
+  10 tiles and running ANSYS Fluent CFD across 36 wind directions, coupled with Billy Bishop Airport
+  weather records to produce run-time, historical, and statistical pedestrian-level wind fields.
+coverage:
+  scope: downtown-core
+  area_notes: Approximately 10 km² of downtown Toronto divided into 10 simulation tiles.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Read full Frontiers article (DOI 10.3389/fbuil.2021.603836) confirming domain, solver, validation,
+    and climate inputs.
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Jiaxiang Chen
+- Michael Gianfelice
+- Nicole Izukawa
+- Ahmed Elshaer
+- Haitham Aboshosha
+- Ryerson University
+- Lakehead University
+year_published: 2021
+last_updated: '2021-02-04'
+related_urls:
+- label: ResearchGate Record
+  url: https://www.researchgate.net/publication/349027248_Run-Time_and_Statistical_Pedestrian_Level_Wind_Map_for_Downtown_Toronto
+tech_stack:
+- ANSYS Fluent 19.1
+- MATLAB
+- ESDU ABL Model
+data_sources:
+- City of Toronto 3D Massing (2018)
+- Billy Bishop Airport (YTZ) meteorological data (1980–2018)
+- University of Toronto Atmospheric Observatory (TAO)
+key_metrics: 10 tiles across ~10 km²; 36 wind directions (360° in 10° steps); avg 4.1M polyhedral cells
+  per run (16M grid-independence test); within 20% and 5% RMSE for 85% of sampled TAO data.
+tags:
+- wind
+- cfd
+- pedestrian-comfort
+- microclimate
+- academic
+notes: Validated against U of T Atmospheric Observatory (16th floor, McLennan Physical Laboratories).
+  Paper noted a public real-time website was in development; raw data available upon request from authors.
+  Published using Dark Sky API (since discontinued) for historical scaling.

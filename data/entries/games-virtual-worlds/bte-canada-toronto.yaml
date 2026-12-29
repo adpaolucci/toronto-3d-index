@@ -14,8 +14,9 @@ access: free-open
 status: active
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: github-api
   confidence: high
+  notes: GitHub org and repos inspected via gh api; TorontoToday metrics retained from original search snippet.
 provenance:
   discovered_via: news-media
   added_by: antigravity-agent
@@ -28,6 +29,10 @@ year_published: 2020-2026
 related_urls:
 - label: TorontoToday Profile (Rogers Centre)
   url: https://www.torontotoday.ca/local/arts-culture/rogers-centre-other-toronto-landmarks-recreated-to-scale-by-minecraft-group-10138742
+- label: TerraCanada Generator Fork (GitHub)
+  url: https://github.com/BTE-Canada/terracanada
+- label: BTE Canada Website v2 Repo (GitHub)
+  url: https://github.com/BTE-Canada/BTECanadaWebsiteV2
 key_metrics: 450+ builders and 3,000+ builds reported by TorontoToday (Jan 2025).
 tags:
 - minecraft

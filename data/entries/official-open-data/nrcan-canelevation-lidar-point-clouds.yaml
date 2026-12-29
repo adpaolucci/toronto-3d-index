@@ -1,0 +1,53 @@
+id: nrcan-canelevation-lidar-point-clouds
+name: NRCan LiDAR Point Clouds (CanElevation Series)
+category: official-open-data
+entry_type:
+- dataset
+- point-cloud
+- api-tiles
+url: https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947
+summary: Federal airborne LiDAR point cloud archive consolidating NRCan and partner acquisitions (including
+  Ontario GTA blocks) as compressed LAZ 1.4 Cloud Optimized Point Cloud (COPC) files streamable over
+  HTTP and downloadable via S3.
+coverage:
+  scope: ontario-provincial
+  area_notes: Canada-wide partner LiDAR archive covering populated areas including Ontario/GTA projects;
+    UTM NAD83(CSRS) epoch 2010 and CGVD2013.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Natural Resources Canada (NRCan) — CCMEO / GeoBase
+year_published: 2023-2026
+last_updated: '2026-11-26'
+related_urls:
+- label: S3 COPC/LAZ Download Directory
+  url: https://canelevation-lidar-point-clouds.s3.ca-central-1.amazonaws.com/pointclouds_nuagespoints/index.html#pointclouds_nuagespoints/
+- label: ArcGIS REST MapServer (EN)
+  url: https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/lidar_point_cloud_canelevation_en/MapServer
+- label: Project Index Vector Data (GPKG)
+  url: https://canelevation-lidar-point-clouds.s3-ca-central-1.amazonaws.com/pointclouds_nuagespoints/Index_LiDARprojects_projetslidar.gpkg
+license: Open Government Licence – Canada
+formats:
+- COPC
+- LAZ
+- SHP
+- GPKG
+- WMS
+- ArcGIS REST
+tags:
+- lidar
+- point-cloud
+- copc
+- laz
+- canelevation
+- nrcan
+notes: Files are distributed per acquisition project without cross-project integration. COPC octree
+  layout allows direct HTTP streaming and rendering in QGIS, PDAL, and web viewers.

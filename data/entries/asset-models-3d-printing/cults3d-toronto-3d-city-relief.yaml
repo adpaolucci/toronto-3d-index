@@ -1,0 +1,37 @@
+id: cults3d-toronto-3d-city-relief
+name: Toronto 3D City Backlit Relief Map (Cults3D)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://cults3d.com/en/3d-model/architecture/toronto-3d-city
+summary: Compact downtown Toronto skyline and Lake Ontario shoreline relief STL designed to act as a negative-relief
+  backlit lithophane-style print at 8 × 8 cm or scaled up to 18 × 18 cm.
+coverage:
+  scope: downtown-core
+  area_notes: CN Tower, downtown skyline, and Lake Ontario waterfront.
+access: paid-commercial
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Elloutre
+year_published: 2025
+last_updated: '2025-09-16'
+license: CC BY-NC-ND (No AI)
+formats:
+- STL
+key_metrics: 2 STL files; US$0.79; 29 downloads as of Dec 2026.
+tags:
+- 3d-print
+- cults3d
+- relief-map
+- skyline
+- waterfront
+notes: Paid listing despite creator noting personal-use CC BY-NC-ND license.

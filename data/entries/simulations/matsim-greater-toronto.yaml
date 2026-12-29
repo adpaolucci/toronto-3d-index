@@ -16,6 +16,8 @@ last_verified: '2026-12-28'
 verification:
   method: fetched-page
   confidence: high
+  notes: Re-fetched MATSim scenario gallery page confirming fall 2008 start, EMME/2 road network, TASHA
+    demand, and 2011 public transport integration.
 provenance:
   discovered_via: academic
   added_by: antigravity-agent
@@ -37,3 +39,5 @@ tags:
 - gtamodel
 - tasha
 - academic
+notes: Built by two Toronto master's students working with MATSim groups in Berlin and Zurich. For UTTRI's
+  later XTMF-based GTAModel V4 platform, see gtamodel-xtmf-uttri.

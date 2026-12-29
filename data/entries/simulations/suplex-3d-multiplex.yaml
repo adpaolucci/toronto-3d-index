@@ -4,20 +4,23 @@ category: simulations
 entry_type:
 - web-app
 - simulation
+- source-code
 url: https://devpost.com/software/suplex
+repo_url: https://github.com/andrewl746/suplex
+demo_url: https://suplex.andrewli.app/
 summary: Checks any Toronto residential address against Zoning By-law 569-2013 and the City's four free
   pre-approved multiplex designs (released Oct 2026), building the street and proposed multiplex on the
-  lot in 3D via Three.js / react-three-fiber.
+  lot in 3D via Three.js / react-three-fiber alongside ward-level fit vs permit maps.
 coverage:
   scope: city-of-toronto
 access: free-open
 status: research-prototype
 last_verified: '2026-12-28'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
-  notes: Featured in City of Toronto Open Data Gallery; hackathon prototype seeking permanent public hosting
-    per Devpost page.
+  notes: Verified Devpost page, GitHub repo via gh api, and Open Data Gallery entry; demo_url returned
+    HTTP 503 on Dec 29, 2026 UTC with a monthly budget pause notice ("back on the 1st").
 provenance:
   discovered_via: open-data-portal
   added_by: antigravity-agent
@@ -28,25 +31,45 @@ creators:
 - Jayden Chen
 - Simone Tam
 year_published: 2026
-last_updated: '2026-10-17'
+last_updated: '2026-11-17'
+open_source: true
+related_urls:
+- label: City of Toronto Open Data Gallery
+  url: https://open.toronto.ca/gallery-item/suplex/
+- label: Andrew Li Portfolio
+  url: https://www.andrewli.app/
 tech_stack:
 - Python
 - Shapely
+- pyproj
 - GeoPandas
 - FastAPI
 - React
+- TypeScript
+- Vite
 - Three.js
+- react-three-fiber
 - MapLibre GL
+- OpenFreeMap
+- PostgreSQL
 - TimescaleDB
+- Gemini API
 data_sources:
 - City of Toronto 3D Massing
 - Property Boundaries
 - Zoning By-law
 - Building Permits
-key_metrics: Screened 495,456 Toronto lots (421,204 house lots); <50 ms per address check.
+- Address Points (Municipal)
+- City Wards
+key_metrics: Screened 495,456 Toronto lots (421,204 house lots; up to 191,174 or 45.4% may fit a free
+  design vs 1,447 multiplex permits since May 2023); <=43 ms check; 3 GitHub stars.
 tags:
 - zoning
 - multiplex
 - housing
 - threejs
 - civic-tech
+- hackathon
+notes: Built for Hack the Valley 11 (School of Cities challenge). Screening only, not a permit or legal
+  advice; does not yet check site-specific zoning exceptions, heritage, or trees. Hosted demo on Fly.io
+  pauses after hitting its monthly hosting budget. No explicit license declared in the GitHub repository.

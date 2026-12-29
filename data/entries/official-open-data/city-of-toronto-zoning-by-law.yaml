@@ -1,0 +1,42 @@
+id: city-of-toronto-zoning-by-law
+name: City of Toronto Zoning By-law 569-2013 Spatial Data
+category: official-open-data
+entry_type:
+- dataset
+url: https://open.toronto.ca/dataset/zoning-by-law/
+summary: Geospatial layers for Toronto Zoning By-law 569-2013 including Zoning Area polygons plus Height,
+  Lot Coverage, Building Setback, Policy Area/Road, Parking Zone, Rooming House, and Priority Retail
+  Street overlays used for 3D zoning-envelope modeling.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- City of Toronto — City Planning
+last_updated: '2026-11-23'
+license: Open Government Licence – Toronto
+formats:
+- GeoJSON
+- CSV
+- GeoPackage
+- SHP
+- TXT
+key_metrics: Zoning Area 51.5 MB; Height Overlay 16.5 MB; Lot Coverage Overlay 9.4 MB; Building Setback
+  Overlay 317.4 KB.
+tags:
+- zoning
+- height-limits
+- envelopes
+- planning
+- municipal
+notes: City warns mapped layers must be interpreted alongside the Zoning By-law text and contain amendments
+  up to June 18, 2023 plus static appealed-section shapefiles. Portal header shows the same 'Retired'
+  label quirk seen across active open.toronto.ca datasets in Dec 2026.

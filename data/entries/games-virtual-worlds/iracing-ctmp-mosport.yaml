@@ -1,0 +1,33 @@
+id: iracing-ctmp-mosport
+name: iRacing — Canadian Tire Motorsport Park (Mosport)
+category: games-virtual-worlds
+entry_type:
+- game-world
+- simulation
+url: https://www.iracing.com/tracks/canadian-tire-motorsport-park/
+summary: Official commercial sim-racing digital recreation of Canadian Tire Motorsport Park's 2.459-mile,
+  10-turn Grand Prix road course east of Toronto for iRacing, used in Porsche Esports Supercup and eNASCAR
+  events.
+coverage:
+  scope: gta-gtha
+  area_notes: Canadian Tire Motorsport Park, Bowmanville (~50 miles / 75 km east of Toronto).
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- iRacing
+key_metrics: 2.459 mi (3.96 km), 10-turn Grand Prix circuit.
+tags:
+- iracing
+- racing-sim
+- mosport
+- ctmp
+- commercial
+notes: GTA-adjacent (~50 miles east of Toronto); requires paid iRacing membership and track content.

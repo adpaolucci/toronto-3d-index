@@ -1,0 +1,38 @@
+id: turbosquid-toronto-hub
+name: 'TurboSquid: Toronto 3D Models Hub'
+category: asset-models-3d-printing
+entry_type:
+- mesh-model
+- platform
+url: https://www.turbosquid.com/Search/3D-Models/toronto
+summary: Commercial and free 3D asset catalog offering 300+ Toronto models—including downtown cityscapes,
+  scans, and landmarks—for film, VFX, games, and visualization in FBX, OBJ, Blender, and Maya formats.
+coverage:
+  scope: global-with-toronto
+  area_notes: Toronto cityscapes, downtown blocks, and landmarks.
+access: freemium
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- TurboSquid Contributors
+formats:
+- FBX
+- OBJ
+- BLEND
+- MAX
+- C4D
+- MA
+key_metrics: 300+ free and premium Toronto 3D models reported in search metadata.
+tags:
+- turbosquid
+- marketplace
+- hub
+- cityscape
+- mesh-model

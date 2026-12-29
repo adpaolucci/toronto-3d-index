@@ -1,0 +1,45 @@
+id: cgtrader-toronto-hub
+name: 'CGTrader: Toronto 3D Models Marketplace Hub'
+category: asset-models-3d-printing
+entry_type:
+- mesh-model
+- 3d-print
+- platform
+url: https://www.cgtrader.com/3d-models/toronto
+summary: Commercial and free 3D asset marketplace index for Toronto cityscapes, architectural landmarks,
+  and terrain tiles in Blender, 3ds Max, FBX, OBJ, Rhino, and STL formats.
+coverage:
+  scope: global-with-toronto
+  area_notes: Toronto cityscapes (e.g., 25 × 25 km and 50 × 50 km tiles), Pearson YYZ, and landmarks.
+access: freemium
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+  notes: Hub confirmed via search snippet; two linked cityscape listings directly fetched.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- CGTrader Contributors
+related_urls:
+- label: Toronto 25×25 km OSM City Model (JindaArch, $5)
+  url: https://www.cgtrader.com/3d-models/exterior/cityscape/toronto-canada-in-25-km-x-25-km-city-and-urban
+- label: Toronto City DEM-Tiled Model (elickcity, $95)
+  url: https://www.cgtrader.com/3d-models/exterior/cityscape/toronto-city-b67c05a3-53e1-4a02-906c-9aaae212106d
+formats:
+- BLEND
+- FBX
+- OBJ
+- MAX
+- STL
+tags:
+- cgtrader
+- marketplace
+- hub
+- cityscape
+- mesh-model
+notes: Quality varies by seller; individual cityscape listings are commonly derived from OSM/DEM data
+  and marked non-3D-printable.

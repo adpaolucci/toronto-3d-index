@@ -1,0 +1,64 @@
+id: sidewalk-labs-pmx-quayside
+name: Sidewalk Labs Proto-Model X (PMX) Mass-Timber Digital Proof-of-Concept
+category: commercial-aec-platforms
+entry_type:
+- digital-twin
+- mesh-model
+url: https://www.smartcitiesworld.net/news/sidewalk-labs-unveils-digital-twin-and-lego-vision-for-35-storey-timber-building-5016
+summary: Cloud-hosted Revit and BIM 360 digital proof-of-concept ("PMX") developed
+  by Sidewalk Labs and AEC partners for a proposed 35-storey modular mass-timber tower
+  at Toronto's Quayside waterfront, modelling structural wind sway, exoskeleton bracing,
+  and kit-of-parts flooring cassettes.
+coverage:
+  scope: waterfront-portlands
+  area_notes: Proposed Quayside smart-city district, Eastern Waterfront, Toronto (project
+    withdrawn May 2020).
+access: archived-offline
+status: archived
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via SmartCitiesWorld (Feb 10, 2020) and corroborated by Dezeen (Feb
+    13, 2020) and AllThingsUrban (Dec 2026).
+provenance:
+  discovered_via: news-media
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- Sidewalk Labs
+- Gensler
+- Michael Green Architecture
+- CadMakers
+- Aercoustics
+- Aspect Structural Engineers
+- Atelier Ten
+- Integral Group
+- JE Dunn Construction
+- RDH
+- Sweco
+- Vortex Fire
+year_published: 2020
+last_updated: '2020-02-10'
+related_urls:
+- label: Dezeen Coverage — 35-Storey Timber Tower Model
+  url: https://www.dezeen.com/2020/02/13/proto-model-sidewalk-labs-timber-tower-construction-prototype/
+- label: Waterfront Toronto MIDP Vol. 3 PDF (Generative Design)
+  url: https://www.waterfrontoronto.ca/sites/default/files/2022-09/Master%20Innovation%20and%20Development%20Plan%20-%20Volume%203%20The%20Partnership%20%28Accessible%29.pdf
+tech_stack:
+- Autodesk Revit
+- Autodesk BIM 360
+key_metrics: 35 storeys, 2.5x lighter than concrete equivalent, 10-inch timber core
+  with diagonal exoskeleton, 70-ton steel tuned mass damper, 8,450 sq ft floor plates.
+tags:
+- quayside
+- waterfront
+- sidewalk-labs
+- mass-timber
+- revit
+- bim
+- unbuilt
+- archived
+notes: Sidewalk Labs withdrew from Quayside on May 7, 2020; Waterfront Toronto later
+  selected Dream Unlimited and Great Gulf Group (2022) to redevelop Quayside. Sidewalk's
+  separate generative design planning tool (Delve) moved into Google in late 2021.

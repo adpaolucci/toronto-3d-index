@@ -1,0 +1,43 @@
+id: tsw-cn-oakville-subdivision
+name: 'Train Sim World: CN Oakville Subdivision (Hamilton–Oakville)'
+category: games-virtual-worlds
+entry_type:
+- game-world
+- simulation
+url: https://store.steampowered.com/app/3662350/Train_Sim_World_6_Canadian_National_Oakville_Subdivision_Hamilton_Oakville_Route_AddOn/
+summary: Official Unreal Engine 4 rail-simulation route recreating 41 km of Canadian National's Oakville
+  Subdivision along Lake Ontario between Hamilton and Oakville (western GTHA commuter corridor), with
+  a popular community pack adding 88 playable GO Transit services.
+coverage:
+  scope: gta-gtha
+  area_notes: 41 km (24 mi) CN Oakville Subdivision corridor between Hamilton and Oakville (excludes Union
+    Station).
+access: paid-commercial
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Dovetail Games
+year_published: 2020
+last_updated: '2025-08-26'
+related_urls:
+- label: Toronto Commuter 2024 GO Transit Timetable Mod
+  url: https://www.trainsimcommunity.com/mods/c3-train-sim-world/c111-timetables/i4345-toronto-commuter-2024-timetable-enhancement-pack-v13
+tech_stack:
+- Unreal Engine 4
+- SimuGraph
+key_metrics: 41 km route; 2.4 GB download; $24.99 regular price (Steam TSW6 compatibility release).
+tags:
+- train-sim-world
+- go-transit
+- cn-rail
+- oakville
+- gtha
+notes: Covers western GTHA (Hamilton–Oakville) rather than downtown Toronto. Base game ships CN freight
+  only; community Toronto Commuter 2024 pack adds GO Transit/VIA liveries and timetable.

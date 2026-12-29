@@ -1,0 +1,64 @@
+id: gtamodel-xtmf-uttri
+name: GTAModel V4 / TASHA & XTMF (UTTRI Travel Modelling Group)
+category: simulations
+entry_type:
+- simulation
+- source-code
+- platform
+url: https://tmg.utoronto.ca/doc/1.4/gtamodel/index.html
+repo_url: https://github.com/TravelModellingGroup/XTMF
+summary: Flagship activity-based regional travel demand simulation for the Greater Toronto Area developed
+  by U of T's Travel Modelling Group (UTTRI). Built on the TASHA household agent scheduler inside the
+  open-source eXtensible Travel Modelling Framework (XTMF), representing five daily periods with Emme,
+  Aimsun, and VISUM integrations.
+coverage:
+  scope: gta-gtha
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Fetched TMG GTAModel documentation and inspected TravelModellingGroup/XTMF and XTMF2 repos via
+    gh api (both GPL-3.0, active Nov 2026).
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Travel Modelling Group (TMG)
+- UTTRI (University of Toronto)
+- Matthew J. Roorda
+last_updated: '2026-11-30'
+license: GPL-3.0
+open_source: true
+related_urls:
+- label: Travel Modelling Group Homepage
+  url: https://tmg.utoronto.ca/
+- label: XTMF2 Repository (GitHub)
+  url: https://github.com/TravelModellingGroup/XTMF2
+- label: V4.0 Population Synthesis (GitHub)
+  url: https://github.com/TravelModellingGroup/V4.0PopulationSynthesis
+- label: TMGToolbox for Emme (GitHub)
+  url: https://github.com/TravelModellingGroup/TMGToolbox
+tech_stack:
+- C#
+- .NET 9.0
+- XTMF
+- TASHA
+- Emme
+- Aimsun
+- PTV VISUM
+- Python
+key_metrics: XTMF 24 GitHub stars and XTMF2 5 stars as of Dec 2026; 5 daily time periods (AM, Mid-day,
+  PM, Evening, Overnight).
+tags:
+- agent-based
+- transport
+- gtamodel
+- tasha
+- xtmf
+- academic
+notes: XTMF framework code (repo created Nov 2014) and XTMF modules are GPL-3.0 open-source. The calibrated
+  GTAModel regional parameters/inputs are University of Toronto property freely licensed to TMG funding
+  agencies. XTMF2 / TASHA2 (for GTAModel V5) are under active development.

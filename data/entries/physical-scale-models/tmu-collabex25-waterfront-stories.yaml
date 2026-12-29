@@ -1,0 +1,40 @@
+id: tmu-collabex25-waterfront-stories
+name: Waterfront Stories — TMU CollabEx25 (1:25 Gardiner Scale Models)
+category: physical-scale-models
+entry_type:
+- physical-model
+url: https://www.torontomu.ca/architectural-science/stories-events/2025/01/exhibition--collaborative-exercise-2025/
+summary: Public architectural exhibition by Toronto Metropolitan University's Department of Architectural Science in partnership with The Bentway Conservancy, presenting 1:25 physical scale models by 160 students reimagining community spaces beneath Toronto's Gardiner Expressway.
+coverage:
+  scope: waterfront-portlands
+  area_notes: Gardiner Expressway underpass corridor near Toronto's waterfront; exhibited at TMU Paul H. Cocker Gallery (325 Church St).
+access: archived-offline
+status: archived
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Both the TMU Department of Architectural Science event page and The Bentway Conservancy story (Feb 11, 2025) fetched directly.
+provenance:
+  discovered_via: academic
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Toronto Metropolitan University (Department of Architectural Science)
+- The Bentway Conservancy
+- Terri Peters
+- Yaxin Jiang
+year_published: 2025
+last_updated: '2025-02-11'
+related_urls:
+- label: The Bentway — Waterfront Stories Feature
+  url: https://thebentway.ca/stories/waterfront-stories-tmu-collaborative-studio/
+key_metrics: 1:25 physical scale models; 160 undergraduate students across 10 paired cluster themes.
+tags:
+- tmu
+- bentway
+- gardiner-expressway
+- physical-model
+- exhibition
+- architecture
+notes: Completed 2025 public exhibition shown at Paul H. Cocker Gallery (Jan 9–21 and Apr 30–May 1, 2025); indexed as a documented university physical city-model exhibit.

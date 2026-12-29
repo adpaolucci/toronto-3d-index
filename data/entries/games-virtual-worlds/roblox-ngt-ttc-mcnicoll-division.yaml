@@ -1,0 +1,35 @@
+id: roblox-ngt-ttc-mcnicoll-division
+name: NGT | TTC McNicoll Division (Roblox)
+category: games-virtual-worlds
+entry_type:
+- game-world
+url: https://www.roblox.com/games/11403486757/NGT-TTC-McNicoll-Division
+summary: Actively developed Roblox free-drive bus simulator modeled after northeast Toronto (Scarborough
+  / McNicoll Garage service area), featuring over a dozen TTC buses and routes.
+coverage:
+  scope: neighbourhood-corridor
+  area_notes: Northeast Toronto / Scarborough (TTC McNicoll Division bus routes).
+access: free-account
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- TTC | nextGEN Technologies
+- BryceGamingPlays
+- RyzenNav
+- TheBrimleyTRP
+last_updated: '2026-12-24'
+key_metrics: v7.6.7; 899.3K+ visits, 2,754 favorites, server size 30 as of Dec 2026.
+tags:
+- roblox
+- ttc
+- bus
+- scarborough
+- transit-sim
+notes: Requires free Roblox account and joining the TTC | nextGEN Technologies Roblox group to play.

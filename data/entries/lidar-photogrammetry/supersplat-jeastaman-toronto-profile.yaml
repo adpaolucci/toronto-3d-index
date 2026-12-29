@@ -1,0 +1,39 @@
+id: supersplat-jeastaman-toronto-profile
+name: Justin Eastman SuperSplat Collection (Casa Loma & Roundhouse)
+category: lidar-photogrammetry
+entry_type:
+- web-app
+- point-cloud
+url: https://superspl.at/user/jeastaman
+summary: SuperSplat creator profile by Justin Eastman (@jeastaman) hosting public 3D Gaussian Splat
+  captures of Toronto landmarks including Casa Loma (two scenes) and the Roundhouse Train Yard, plus
+  other Southern Ontario sites.
+coverage:
+  scope: landmark-site
+  area_notes: Includes Casa Loma and Roundhouse Train Yard in Toronto, plus Hamilton and Niagara sites.
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- Justin Eastman (@jeastaman)
+tech_stack:
+- SuperSplat
+- PlayCanvas
+key_metrics: Casa Loma - Toronto Ontario (1K views), Toronto - Casa Loma (198 views), Toronto - RoundHouse
+  Train Yard (234 views).
+tags:
+- gaussian-splatting
+- 3dgs
+- supersplat
+- casa-loma
+- roundhouse
+- landmarks
+notes: Individual scene URLs were not returned by search indexing, so this entry links directly to
+  the verified creator gallery profile.

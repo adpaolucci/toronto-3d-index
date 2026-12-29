@@ -1,0 +1,59 @@
+id: metascapes-toronto-waterfront-unreal
+name: Toronto Waterfront Digital Twin in Unreal Engine (MetaScapes / Roberto Filip)
+category: commercial-aec-platforms
+entry_type:
+- digital-twin
+- mesh-model
+url: https://robertofilip.com/toronto-waterfront-digital-twin
+summary: Technical case study of a cloud-streamed, 1:1-scale Unreal Engine 4/5 digital
+  twin covering ~2 km2 of Toronto's waterfront starting at The HUB (30 Bay Street),
+  featuring 400+ hand-modeled Toronto assets, Houdini Gardiner Expressway pillars,
+  Cesium 3D Tiles background, and live Toronto Open Data/traffic camera feeds.
+coverage:
+  scope: waterfront-portlands
+  area_notes: Approx. 2 km2 centred on 30 Bay Street / Harbour Street and Toronto's
+    central waterfront corridor.
+access: archived-offline
+status: archived
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified full technical breakdown, engine evolution, and company status directly
+    on robertofilip.com/toronto-waterfront-digital-twin.
+provenance:
+  discovered_via: web-search
+  added_by: swarm-aec-commercial
+  added_date: '2026-12-28'
+creators:
+- MetaScapes (formerly 3D CityScapes)
+- Roberto Filip
+year_published: '2020-2023'
+last_updated: '2023-08'
+tech_stack:
+- Unreal Engine 4
+- Unreal Engine 5
+- Houdini Engine
+- Cesium 3D Tiles
+- PureWeb
+- CoreWeave
+data_sources:
+- City of Toronto Open Data (building metadata, POIs, traffic cams)
+- OpenStreetMap
+- LiDAR & Photogrammetry reference
+- Weather.com API
+key_metrics: ~2 km2 at 1:1 scale; 400+ Toronto-specific assets; 20-25 peak contributors;
+  7.2-7.8 GB packaged app; 30-40 FPS cloud-streamed / 60 FPS local RTX 3090 (Aug
+  2023 production figures).
+tags:
+- waterfront
+- unreal-engine
+- houdini
+- cesium
+- gardiner-expressway
+- digital-twin
+- archived
+notes: MetaScapes (3D CityScapes) received a 2020 Epic MegaGrant prior to Toronto
+  production and was an Unreal Authorized Service Partner; Epic Games reviewed the
+  project in August 2023 for a showcase that was not completed after the company ceased
+  active operations.

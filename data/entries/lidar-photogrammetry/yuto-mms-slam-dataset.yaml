@@ -1,0 +1,54 @@
+id: yuto-mms-slam-dataset
+name: YUTO MMS Urban Mobile Mapping & SLAM Dataset
+category: lidar-photogrammetry
+entry_type:
+- dataset
+- point-cloud
+- research-paper
+url: https://ausmlab.com/yutomms/
+repo_url: https://github.com/ausmlab/yutomms
+summary: Four-sequence urban mobile mapping SLAM dataset acquired by York University's AUSM Lab using
+  a Teledyne Optech Maverick rig (tilted Velodyne HDL-32E LiDAR, Ladybug 5 panoramic camera, GNSS/IMU)
+  across York University Keele Campus (Toronto) and Vaughan.
+coverage:
+  scope: gta-gtha
+  area_notes: York University Keele Campus (Toronto) and Teledyne Optech headquarters (City of Vaughan).
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: swarm-opendata-geo
+  added_date: '2026-12-28'
+creators:
+- AUSM Lab — York University (Yujia Zhang, SeyedMostafa Ahmadi, Jungwon Kang, Zahra Arjmandi, Gunho Sohn)
+year_published: 2024
+last_updated: '2024-08-07'
+related_urls:
+- label: Hugging Face Repackaging (Voxel51/yuto-mms-multimodal)
+  url: https://huggingface.co/datasets/Voxel51/yuto-mms-multimodal
+- label: Zenodo Record — Sequence D Images Part 1
+  url: https://zenodo.org/records/10570781
+- label: AUSM Lab Datasets Index
+  url: https://ausmlab.com/datasets/
+open_source: true
+formats:
+- BIN
+- JPG
+- CSV
+- MCAP
+key_metrics: 4 sequences (~133.8 GB total across 15 Zenodo records; A 3.8 GB, B 45.6 GB, C 59.2 GB,
+  D 25.2 GB); 51,434 LiDAR scans and 24,360 panoramic images.
+tags:
+- mobile-lidar
+- slam
+- panoramic
+- york-university
+- vaughan
+- point-cloud
+notes: Website lists total route length as 20.1 km while GitHub README sums to 18.9 km. Third-party
+  Voxel51 audit flags a license discrepancy (website/README cite CC BY-NC-SA 4.0 vs CC BY 4.0 in Zenodo
+  headers), so verify terms before redistributing. No semantic labels included.

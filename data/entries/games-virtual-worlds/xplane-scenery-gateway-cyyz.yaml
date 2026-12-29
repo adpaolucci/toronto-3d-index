@@ -1,0 +1,34 @@
+id: xplane-scenery-gateway-cyyz
+name: 'X-Plane Scenery Gateway: CYYZ Toronto Pearson Intl'
+category: games-virtual-worlds
+entry_type:
+- flight-sim
+url: https://gateway.x-plane.com/airports/CYYZ/show
+summary: Free community-maintained 3D default airport package for Toronto Pearson International (CYYZ)
+  hosted on Laminar Research's X-Plane Scenery Gateway, shipped with X-Plane 12.3+ including Bombardier
+  apron, ATC flows, taxi routes, and ground vehicles.
+coverage:
+  scope: landmark-site
+  area_notes: Toronto Pearson International Airport (CYYZ).
+access: free-open
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Julien Coquel (atag5)
+- X-Plane Gateway Contributors
+last_updated: '2025-07-31'
+key_metrics: Approved 3D Scenery ID 107559 (WED 2.6r2); included in X-Plane 12.3.0 through 12.4.4-r2.
+tags:
+- x-plane
+- flight-sim
+- cyyz
+- pearson-airport
+- community
+notes: Uses default X-Plane library assets; free download/built into X-Plane Desktop.

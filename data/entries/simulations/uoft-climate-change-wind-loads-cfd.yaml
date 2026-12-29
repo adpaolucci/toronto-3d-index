@@ -1,0 +1,57 @@
+id: uoft-climate-change-wind-loads-cfd
+name: Climate Change Wind Load CFD Workflow (Downtown Toronto Test Case)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://www.tandfonline.com/doi/full/10.1080/07055900.2022.2061412
+summary: Open-access Atmosphere-Ocean study pairing statistically downscaled global climate model wind
+  projections (1981–2100) with OpenFOAM steady-RANS CFD around a 135 m downtown Toronto high-rise and
+  350 m urban surroundings to compare future wind loads against NBCC 2015 design standards.
+coverage:
+  scope: downtown-core
+  area_notes: 135 m test building in downtown Toronto with 350 m radial urban surroundings.
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Fetched full Taylor & Francis article (DOI 10.1080/07055900.2022.2061412; Atmosphere-Ocean 60(2):124–140).
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Alfonso S. Teran
+- Shreya Agrawal
+- Hamidreza Naderian
+- Jack K. Wong
+- Jie Song
+- Oya Mercan
+- Paul J. Kushner
+- Jamil Mardukhi
+- Xuebin Zhang
+- University of Toronto
+- Environment and Climate Change Canada
+year_published: 2022
+last_updated: '2022-05-03'
+tech_stack:
+- OpenFOAM v18.12
+- simpleFoam (k-ω SST RANS)
+- SnappyHexMesh
+- AutoCAD
+data_sources:
+- CMIP global climate models (downscaled)
+- National Building Code of Canada (2015)
+key_metrics: 135 m building at 1:400 scale; 10.8M hexahedral cells (M2 mesh); run across 1981–2010,
+  2021–2050, and 2071–2100 wind scenarios on Compute Canada HPC.
+tags:
+- wind
+- cfd
+- openfoam
+- climate-change
+- structural
+- academic
+notes: Also analyzes projected design wind speeds for Vancouver. Demonstrates divergent GCM projections
+  (some showing lower, some higher 2071–2100 wind loads for Toronto).

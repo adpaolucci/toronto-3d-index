@@ -1,0 +1,40 @@
+id: printables-toronto-tag
+name: 'Printables: Toronto 3D Printable Models Hub'
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+- platform
+url: https://www.printables.com/tag/toronto
+summary: Community tag hub on Printables aggregating free and Club-exclusive 3D-printable models tagged
+  Toronto, including CN Tower builds, city miniatures, Pearson ATC tower, ROM, and sports memorabilia.
+coverage:
+  scope: global-with-toronto
+  area_notes: Community uploads spanning downtown landmarks, Greater Toronto (e.g., Mississauga Absolute
+    World, Pearson ATC), and non-spatial logos.
+access: freemium
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: swarm-assets-games
+  added_date: '2026-12-28'
+creators:
+- Printables Community
+related_urls:
+- label: Toronto Canada Tag
+  url: https://www.printables.com/tag/torontocanada
+formats:
+- STL
+- 3MF
+tags:
+- printables
+- 3d-print
+- hub
+- cn-tower
+- community-models
+notes: Mixes architectural/city models with sports logos and coasters; filter or check individual landmark
+  entries for spatial accuracy.

@@ -1,0 +1,38 @@
+id: model-railroad-club-of-toronto
+name: Model Railroad Club of Toronto (Central Ontario Railway)
+category: physical-scale-models
+entry_type:
+- physical-model
+url: https://www.modelrailroadclub.com/
+summary: Historic O-scale (1:48) model railroad layout founded in 1938 portraying the fictionalized late-1950s Central Ontario Railway, towns, and ports; housed at 11 Curity Ave (East York) after relocating from Liberty Village in 2013, with annual public show days.
+coverage:
+  scope: city-of-toronto
+  area_notes: Physically located at 11 Curity Ave, East York, Toronto; depicts central Ontario railway scenes (formerly housed at Union Station and 171 East Liberty St).
+access: in-person-ticketed
+status: active
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Wikipedia article fetched directly confirming history, Curity Ave relocation, and Dec/Feb/Family Day public show days; official site observed in search results (blocked by browse tool; HTTPS verified HTTP 200 by verifier).
+provenance:
+  discovered_via: web-search
+  added_by: swarm-history-path
+  added_date: '2026-12-28'
+creators:
+- Model Railroad Club of Toronto
+year_published: '1938-2026'
+related_urls:
+- label: Wikipedia Entry
+  url: https://en.wikipedia.org/wiki/The_Model_Railroad_Club_of_Toronto
+- label: Official Club History Page
+  url: http://www.modelrailroadclub.com/about.html
+key_metrics: Founded 1938; O scale (1:48); public open houses held annually in December, February, and on Family Day.
+tags:
+- model-railroad
+- o-scale
+- miniature
+- physical-model
+- east-york
+- liberty-village
+notes: Rebuilt at roughly two-thirds the size of the original Liberty Village basement layout after its 2013 move. Check the club website for public show ticket/schedule dates; founder/club president David MacLean later helped initiate Little Canada (now Pocket Planet Canada).

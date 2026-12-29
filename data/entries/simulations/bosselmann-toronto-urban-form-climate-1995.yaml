@@ -1,0 +1,47 @@
+id: bosselmann-toronto-urban-form-climate-1995
+name: Urban Form and Climate — Case Study, Toronto (1995)
+category: simulations
+entry_type:
+- simulation
+- research-paper
+url: https://www.tandfonline.com/doi/abs/10.1080/01944369508975635
+summary: Landmark joint study by the Berkeley Environmental Stimulation Laboratory and U of T's Centre
+  for Landscape Research analyzing cumulative effects of downtown Toronto development on street-level
+  sun, shadows, wind tunnel conditions, and pedestrian thermal comfort.
+coverage:
+  scope: downtown-core
+  area_notes: Central Area of downtown Toronto.
+access: academic-request
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+  notes: Verified title, authors, abstract, and publication details (J. Am. Plan. Assoc. 61(2):226–239)
+    via Taylor & Francis, eScholarship, and ResearchGate search snippets.
+provenance:
+  discovered_via: academic
+  added_by: swarm-sim-research
+  added_date: '2026-12-28'
+creators:
+- Peter Bosselmann
+- Edward Arens
+- Klaus Dunker
+- Robert Wright
+- UC Berkeley Environmental Stimulation Laboratory
+- University of Toronto — Centre for Landscape Research
+year_published: 1995
+related_urls:
+- label: UC eScholarship Record
+  url: https://escholarship.org/uc/item/5c3460r1
+- label: ResearchGate Record
+  url: https://www.researchgate.net/publication/233040235_Urban_Form_and_Climate_Case_Study_Toronto
+tags:
+- shadows
+- wind
+- thermal-comfort
+- wind-tunnel
+- urban-design
+- academic
+notes: Foundational historical study supporting Toronto's sunlight-preservation and pedestrian wind comfort
+  planning policies following May 1993 City Council implementation measures.
