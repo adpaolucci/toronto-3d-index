@@ -1,0 +1,42 @@
+id: school-of-cities-trees-toronto
+name: Toronto Trees Dot Map (~1.25M LiDAR-Extracted Trees)
+category: interactive-web-maps
+entry_type:
+- web-app
+- source-code
+url: https://schoolofcities.github.io/trees-toronto/dot-map
+summary: Browser visualization rendering roughly 1.25 million Toronto tree points from the City's aerial
+  LiDAR-derived physical tree dataset using Tippecanoe, PMTiles, and MapLibre.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: static-snapshot
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+repo_url: https://github.com/schoolofcities/trees-toronto
+year_published: 2025
+last_updated: '2025-04-30'
+creators:
+- U of T School of Cities
+open_source: true
+tech_stack:
+- Tippecanoe
+- PMTiles
+- MapLibre GL
+data_sources:
+- City of Toronto Topographic Mapping – Physical Location of Trees
+formats:
+- PMTiles
+key_metrics: ~1.25 million trees rendered in-browser.
+tags:
+- trees
+- urban-canopy
+- lidar
+- pmtiles
+- school-of-cities

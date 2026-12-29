@@ -1,0 +1,36 @@
+id: sightline-3d-photos
+name: Sightline (3D City Viewer & Photo Pose Reconstruction)
+category: interactive-web-maps
+entry_type:
+- web-app
+- source-code
+url: https://sightline-theta.vercel.app
+summary: Astro web app pairing curated street photographs with opt-in CesiumJS 3D city maps for Toronto
+  and San Francisco, plus an offline camera-pose reconstruction toolkit.
+coverage:
+  scope: global-with-toronto
+  area_notes: Covers Toronto and San Francisco.
+access: free-open
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+repo_url: https://github.com/Yangston/Sightline
+creators:
+- Yangston
+year_published: 2026
+last_updated: '2026-10-15'
+open_source: true
+tech_stack:
+- Astro
+- CesiumJS
+tags:
+- cesium
+- photography
+- camera-pose
+- 3d-viewer

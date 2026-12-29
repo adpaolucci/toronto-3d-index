@@ -1,0 +1,37 @@
+id: 6ixthsense-toronto
+name: 6ixth Sense (3D Construction & Traffic Impact Analyzer)
+category: simulations
+entry_type:
+- web-app
+- simulation
+- source-code
+url: https://github.com/abishanB/6ixthSense
+summary: Hackathon-winning 3D downtown Toronto planning tool allowing users to place custom buildings
+  or footprints, toggle road closures, recompute traffic volume/delay impacts, and generate AI construction
+  regulation reports.
+coverage:
+  scope: downtown-core
+access: source-build-only
+status: research-prototype
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- abishanB et al.
+year_published: 2026
+last_updated: '2026-05-11'
+related_urls:
+- label: Devpost Showcase
+  url: https://devpost.com/software/urbaninsights-vwfeth
+open_source: true
+key_metrics: Google Developer Groups McMaster Hackathon Winner; 2 GitHub stars.
+tags:
+- urban-planning
+- traffic
+- road-closures
+- hackathon

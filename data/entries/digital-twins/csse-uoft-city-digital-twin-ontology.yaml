@@ -1,0 +1,34 @@
+id: csse-uoft-city-digital-twin-ontology
+name: City Digital Twin Ontology (U of T Urban Data Research Centre)
+category: digital-twins
+entry_type:
+- dataset
+- source-code
+url: https://github.com/csse-uoft/city-digital-twin-ontology
+summary: Standards-based knowledge graph, OWL ontologies, and Toronto Common Data Model mappings developed
+  at University of Toronto's Urban Data Research Centre to unify municipal building, road network, census,
+  administrative, and amenity data.
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: beta-wip
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+creators:
+- University of Toronto — Urban Data Research Centre (CSSE)
+last_updated: '2026-12-08'
+open_source: true
+formats:
+- OWL
+tags:
+- ontology
+- knowledge-graph
+- digital-twin
+- uoft
+- data-model
